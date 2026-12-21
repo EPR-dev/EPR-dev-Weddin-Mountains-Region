@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "contentStatus": "client-supplied",
+  "project": {
+    "name": "Weddin Mountains Region",
+    "clientOrganisation": "Weddin Shire Council",
+    "type": "tourism-destination",
+    "websiteUrl": "https://visitweddin.com.au",
+    "description": "Visitor information for Grenfell, Bimbi, Caragabal, Greenethorpe and Quandialla, imported from the 2023 Weddin Mountains Region Visitor Guide. Places are listed without invented coordinates.",
+    "region": "Weddin Mountains Region, NSW"
+  },
+  "geography": {
+    "status": "unlocated",
+    "reason": "The 2023 visitor guide maps are labelled for general information and do not supply verified coordinates. The interactive map stays off until a verified dataset is supplied."
+  },
+  "languages": {
+    "supported": [
+      "en-AU"
+    ],
+    "default": "en-AU"
+  },
+  "timeZone": "Australia/Sydney",
+  "branding": {
+    "guide": {
+      "title": "2023 Weddin Mountains Region Visitor Guide",
+      "organisation": "Weddin Shire Council",
+      "version": "2023",
+      "notes": "No separate brand guide, official logo file, or licensed font files were supplied. The visitor guide photographs remain copyright Weddin Shire Council and/or the named photographers and are not republished here. Colours are starter tokens, not copied from another client."
+    },
+    "logoSrc": "/logo.svg",
+    "logoAlt": "Weddin Mountains Region wordmark for this visitor shell",
+    "colours": {
+      "background": "#F3F6F2",
+      "surface": "#FFFFFF",
+      "text": "#1C2820",
+      "mutedText": "#4E5C52",
+      "primary": "#1F5C45",
+      "primaryText": "#FFFFFF",
+      "secondary": "#E7C56A",
+      "accent": "#C4783A",
+      "focus": "#1F4E79",
+      "danger": "#8C2F2F"
+    },
+    "typography": {
+      "headingFamily": "system-ui, sans-serif",
+      "bodyFamily": "system-ui, sans-serif",
+      "fontStylesheet": null
+    },
+    "radius": "0.5rem"
+  },
+  "contact": {
+    "email": "info@visitweddin.com.au",
+    "phone": "02 6343 2059",
+    "address": "Grenfell Visitor Information Centre, 88 Main St, Grenfell NSW 2810"
+  },
+  "map": {
+    "providerId": "none",
+    "displayName": "No basemap until verified coordinates are supplied",
+    "tileUrl": null,
+    "attributionHtml": null,
+    "attributionRequired": false,
+    "offlineTilesPermitted": false,
+    "developmentOnly": false,
+    "headerPhoto": {
+      "status": "missing",
+      "reason": "The visitor guide photographs are copyright and were not supplied as publishable image files for this project."
+    }
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "places",
+      "label": "Places",
+      "href": "/places"
+    },
+    {
+      "id": "trails",
+      "label": "Trails",
+      "href": "/trails"
+    },
+    {
+      "id": "events",
+      "label": "Events",
+      "href": "/events"
+    },
+    {
+      "id": "passport",
+      "label": "Passport",
+      "href": "/passport"
+    },
+    {
+      "id": "favourites",
+      "label": "Favourites",
+      "href": "/favourites"
+    },
+    {
+      "id": "offline",
+      "label": "Offline",
+      "href": "/offline"
+    }
+  ],
+  "features": {
+    "interactiveMap": false,
+    "locationDirectory": true,
+    "categoryFilters": true,
+    "gpsLocation": false,
+    "search": true,
+    "digitalPassport": true,
+    "walkingTrails": true,
+    "drivingTrails": true,
+    "events": true,
+    "workshops": false,
+    "itineraryBuilder": true,
+    "qrCodes": true,
+    "offlineDownloads": true,
+    "storytelling": false,
+    "analytics": false,
+    "multilingual": false,
+    "externalBookingLinks": true,
+    "favourites": true,
+    "accessibilityFilters": true
+  },
+  "analytics": {
+    "enabled": false,
+    "providerId": "none"
+  },
+  "offline": {
+    "enabled": true,
+    "cacheAppShell": true,
+    "allowBasemapDownload": false
+  },
+  "privacy": {
+    "collectPersonalInformation": false,
+    "requireAccount": false,
+    "storePreciseVisitorLocation": false
+  },
+  "publication": {
+    "authorised": false
+  },
+  "search": {
+    "title": "Weddin Mountains Region",
+    "description": "Places, town walk, and practical visitor information from the 2023 Weddin Mountains Region Visitor Guide."
+  },
+  "social": {
+    "title": "Weddin Mountains Region",
+    "description": "Unlocated visitor shell using the 2023 Weddin Mountains Region Visitor Guide.",
+    "imageSrc": null
+  },
+  "accessibility": {
+    "statement": "This visitor shell aims to support keyboard and screen-reader use. Access information from the 2023 visitor guide is incomplete, so unknown access is not treated as accessible. This is not a certified accessibility audit.",
+    "contactEmail": "info@visitweddin.com.au"
+  },
+  "data": {
+    "locations": "data/locations.json",
+    "trails": "data/trails.json",
+    "events": "data/events.json",
+    "passport": "data/passport.json"
+  }
+}

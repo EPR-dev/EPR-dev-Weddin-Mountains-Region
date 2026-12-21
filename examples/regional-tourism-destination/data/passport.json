@@ -1,0 +1,28 @@
+{
+  "contentStatus": "fictional",
+  "campaigns": [
+    {
+      "id": "cedar-ranges-stamps",
+      "name": "Cedar Ranges stamps",
+      "description": "Fictional local passport campaign.",
+      "storage": "local",
+      "allowManualStamps": false,
+      "stamps": [
+        {
+          "id": "stamp-lookout",
+          "name": "Lookout stamp",
+          "method": "qr",
+          "qrSlug": "cedar-lookout"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "first-stamp",
+          "requiredCount": 1,
+          "label": "First fictional stamp"
+        }
+      ],
+      "contentStatus": "fictional"
+    }
+  ]
+}

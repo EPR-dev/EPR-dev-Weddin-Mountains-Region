@@ -1,0 +1,9 @@
+{
+  "name": "Legend & Layer Core",
+  "short_name": "LL Core",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#1f4e46",
+  "lang": "en-AU"
+}

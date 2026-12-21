@@ -1,0 +1,3831 @@
+{
+  "contentStatus": "client-supplied",
+  "locations": [
+    {
+      "id": "weddin-mountains-region",
+      "name": "Weddin Mountains Region",
+      "category": "region",
+      "description": "The Weddin Mountains Region takes in Grenfell and the surrounding rural villages of Bimbi, Caragabal, Greenethorpe, and Quandialla. The guide describes quintessential country Australia, outdoor adventures, and authentic local hospitality. The Weddin Mountains jut from surrounding agricultural plains. The region is described as less than a half day drive from Sydney and around two hours from Canberra, Dubbo, Bathurst and Wagga. Coaches run from passenger train networks out of Dubbo, Cootamundra, Bathurst and Lithgow. Printed general information lists elevation 390 meters and population 3,600. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "wander-weddin",
+        "wiradjuri",
+        "gold",
+        "henry-lawson"
+      ],
+      "interpretiveContent": "Acknowledgement of Country: We proudly acknowledge the Wiradjuri people as the traditional owners and custodians of the land on which we meet, work and live in the Weddin Mountains Region. We pay our respect to their Elders past, present and emerging and extend that respect to all Aboriginal and Torres Strait Islander peoples."
+    },
+    {
+      "id": "grenfell",
+      "name": "Grenfell",
+      "category": "village",
+      "description": "Grenfell is the largest town and the hub of the Weddin Mountains Region, known for warm country charm, annual events and silo artwork. Visitors use Grenfell as a base to explore Caragabal, Quandialla, Bimbi and Greenethorpe. The town has a rich history in bushranging, gold mining and agriculture. Grenfell is an RV Friendly Town. The guide notes Grenfell has one of the few curved Main Streets in Australia. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell, Weddin Mountains Region",
+      "tags": [
+        "rv-friendly",
+        "hub"
+      ],
+      "relatedLocationIds": [
+        "grenfell-visitor-information-centre",
+        "historic-main-street"
+      ]
+    },
+    {
+      "id": "bimbi",
+      "name": "Bimbi",
+      "category": "village",
+      "description": "Bimbi lies on the road between Grenfell and Quandialla and is described as the place of many birds. It is Number 13 on the Bird Trail. The guide says Bimbi provides habitat for the Eastern Yellow Robin, Double-Barred and Zebra Finch. Bimbi was proclaimed in 1888 on the banks of Sandy Creek, later renamed Burrangong Creek. When the railway bypassed the village around 1912, buildings were moved to Quandialla, Bribbaree and Thuddungra. Only about ten buildings remain. Former residents named in the guide include Banjo Patterson and Lt Col Horace Clowes Brinsmead OBE MC. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "bird-trail",
+        "heritage"
+      ],
+      "relatedLocationIds": [
+        "old-bimbi-post-office",
+        "bimbi-heritage-panels",
+        "old-bimbi-sawmill",
+        "bimbi-1915-house-old-police-station",
+        "bimbi-war-memorials",
+        "hipcamp-ben-hall-creek"
+      ]
+    },
+    {
+      "id": "caragabal",
+      "name": "Caragabal",
+      "category": "village",
+      "description": "Caragabal is a small rural village located 43km west of Grenfell on the Mid-Western Highway, towards West Wyalong. Originally known as Gibson Run, it became the outlet for the Bland, where wheat was loaded on the railway for transport to Sydney. The village is close to the Weddin Mountains National Park. The park under the gum trees has informative signs written by locals, toilets, and a sheltered picnic area with free barbecues. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "railway",
+        "bird-art"
+      ],
+      "amenities": [
+        "toilets",
+        "sheltered picnic area",
+        "free barbecues"
+      ],
+      "relatedLocationIds": [
+        "caragabal-bird-art",
+        "caragabal-historical-signs",
+        "royal-hotel-caragabal",
+        "little-caragabal-state-forest",
+        "caragabal-park"
+      ]
+    },
+    {
+      "id": "greenethorpe",
+      "name": "Greenethorpe",
+      "category": "village",
+      "description": "Greenethorpe is a small village on the eastern side of the region between Grenfell, Young and Cowra. The guide describes scenic rural landscape, a quaint village and local pub, and nearby Iandra Castle during open days. Late winter or spring is noted for canola fields and green crops. The village is named after George Henry Greene. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "iandra",
+        "canola"
+      ],
+      "relatedLocationIds": [
+        "iandra-castle",
+        "greenethorpe-soldiers-memorial-hall",
+        "greenethorpe-history-rooms",
+        "greenethorpe-cafe",
+        "shamrock-hotel",
+        "greenethorpe-community-resources"
+      ]
+    },
+    {
+      "id": "quandialla",
+      "name": "Quandialla",
+      "category": "village",
+      "description": "Quandialla is a rural village in the southwest corner of the Weddin Shire, set in the shadow of the Weddin Mountains National Park. Established in 1914, it was a product of the railway. The village is distinguished by imposing grain silos, the north/south rail line, and an active local community. The historic main street is famous for appearing in the Logie winning Australian mini-series 1915. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "1915",
+        "railway"
+      ],
+      "relatedLocationIds": [
+        "bland-hotel",
+        "quandialla-showground",
+        "quandialla-bowling-club",
+        "fettlers-and-settlers-wall",
+        "quandialla-soldiers-memorial-hall",
+        "blamey-park",
+        "quandialla-pool"
+      ]
+    },
+    {
+      "id": "grenfell-visitor-information-centre",
+      "name": "Grenfell Visitor Information Centre",
+      "category": "practical",
+      "description": "Grenfell Visitor Information Centre. The Grenfell Town Walk starts here on Main Street. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "88 Main St, Grenfell NSW 2810",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "tags": [
+        "town-walk",
+        "visitor-information"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "weddin-shire-council",
+      "name": "Weddin Shire Council",
+      "category": "practical",
+      "description": "Weddin Shire Council. The contents page lists Cnr Weddin & Camp Streets, PO Box 125, Grenfell NSW 2810, phone 02 6343 1212, and emergency after hours 0490 034 981. The business directory lists 73 Camp St, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "73 Camp St, Grenfell",
+      "website": "https://www.weddin.nsw.gov.au",
+      "contact": {
+        "phone": "02 6343 1212",
+        "email": "mail@weddin.nsw.gov.au",
+        "website": "https://www.weddin.nsw.gov.au"
+      },
+      "tags": [
+        "council"
+      ]
+    },
+    {
+      "id": "grenfell-rv-parking-forbes-street",
+      "name": "Grenfell long vehicle casual parking",
+      "category": "practical",
+      "description": "Grenfell is RV Friendly. Long vehicle casual parking has been added to Forbes St, either side of the Main St roundabout. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Forbes St, Grenfell",
+      "tags": [
+        "rv-friendly",
+        "parking"
+      ],
+      "amenities": [
+        "long vehicle casual parking"
+      ]
+    },
+    {
+      "id": "grenfell-railway-station-parking",
+      "name": "Historic Railway Station short term parking",
+      "category": "practical",
+      "description": "Short term parking is available at the restored railway station on West St, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "West St, Grenfell",
+      "tags": [
+        "parking",
+        "rv-friendly"
+      ],
+      "relatedLocationIds": [
+        "historic-railway-station"
+      ]
+    },
+    {
+      "id": "company-dam-parking",
+      "name": "Company Dam short term parking",
+      "category": "practical",
+      "description": "Short term parking is available at Company Dam, Newton Rd. The Things to See and Do directory lists Company Dam at Newton St, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Newton Rd / Newton St, Grenfell",
+      "tags": [
+        "parking"
+      ],
+      "relatedLocationIds": [
+        "company-dam"
+      ]
+    },
+    {
+      "id": "grenfell-dump-point",
+      "name": "Grenfell dump point",
+      "category": "practical",
+      "description": "Dump point at West St, Old Railway Station, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "West St, Old Railway Station, Grenfell",
+      "tags": [
+        "rv-friendly",
+        "dump-point"
+      ],
+      "amenities": [
+        "dump point"
+      ]
+    },
+    {
+      "id": "grenfell-potable-water",
+      "name": "Grenfell potable water",
+      "category": "practical",
+      "description": "Potable water at West St, Old Railway Station, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "West St, Old Railway Station, Grenfell",
+      "tags": [
+        "rv-friendly",
+        "water"
+      ],
+      "amenities": [
+        "potable water"
+      ]
+    },
+    {
+      "id": "bimbi-1915-house-old-police-station",
+      "name": "1915 House & Old Police Station",
+      "category": "heritage",
+      "description": "1915 House and Old Police Station, listed on Caldwell Street, Bimbi. The Bimbi village page also names Caldwell Street - 1915 House and old Police Station. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Caldwell St, Bimbi",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "ben-halls-cave-weddin-mountains-national-park",
+      "name": "Ben Hall's Cave & Weddin Mountains National Park",
+      "category": "park",
+      "description": "Ben Hall's Cave and Weddin Mountains National Park. The Go Bush section describes a formal camping area on the western side at the Ben Hall's campground, and Holy Camp on the eastern side under mugga ironbarks and black pines, where visitors can picnic or bush camp. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Back Piney Range Rd, Grenfell",
+      "website": "https://www.nationalparks.nsw.gov.au",
+      "contact": {
+        "phone": "1300 072 757",
+        "email": "parks.info@environment.nsw.gov.au",
+        "website": "https://www.nationalparks.nsw.gov.au"
+      }
+    },
+    {
+      "id": "bimbi-heritage-panels",
+      "name": "Bimbi Heritage Panels",
+      "category": "heritage",
+      "description": "Heritage panels at the Bimbi Fire Brigade Shed on Young St, Bimbi. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Bimbi Fire Brigade Shed, Young St, Bimbi",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "bimbi-war-memorials",
+      "name": "Bimbi War Memorials",
+      "category": "heritage",
+      "description": "Bimbi war memorials on Young St. The village page names a World War I Memorial, 100-year-old Cenotaph and ANZAC Memorial Drive. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Young St, Bimbi",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "bird-watching-bird-trails",
+      "name": "Bird Watching & Bird Trails",
+      "category": "experience",
+      "description": "Bird watching and bird trails. Contact is listed at Grenfell VIC. Bimbi is Number 13 on the Bird Trail. The guide does not print the full numbered bird-trail stop list. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell VIC",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "canola-fields",
+      "name": "Canola Fields",
+      "category": "experience",
+      "description": "Canola fields. Contact is listed at Grenfell VIC. The Greenethorpe page notes late winter or spring when fields of bright yellow canola are at their best. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell VIC",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "caragabal-bird-art",
+      "name": "Caragabal Bird Art",
+      "category": "attraction",
+      "description": "Caragabal Bird Art on Wyalong St, Caragabal. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Wyalong St, Caragabal",
+      "website": "https://www.weddinlandcare.org",
+      "contact": {
+        "phone": "0417 963 475",
+        "email": "weddinlandcare@outlook.com",
+        "website": "https://www.weddinlandcare.org"
+      }
+    },
+    {
+      "id": "caragabal-historical-signs",
+      "name": "Caragabal Historical Signs",
+      "category": "heritage",
+      "description": "Caragabal historical signs on Railway St, Caragabal. The village page says a path of informative signs under the gum trees of the park was written by locals and includes local photos through the ages. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Railway St, Caragabal",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "chrysler-car-museum",
+      "name": "Chrysler Car Museum",
+      "category": "museum",
+      "description": "Chrysler Car Museum in Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "46 Main St, Grenfell",
+      "contact": {
+        "phone": "0427 926 246",
+        "email": "e49jeff@hotmail.com"
+      }
+    },
+    {
+      "id": "company-dam",
+      "name": "Company Dam",
+      "category": "park",
+      "description": "Company Dam in Grenfell. Short term parking is listed at Company Dam, Newton Rd. The directory address is Newton St, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Newton St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "conimbla-national-park",
+      "name": "Conimbla National Park",
+      "category": "park",
+      "description": "Conimbla National Park at Bumbaldry, Weddin Mountains Region. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Bumbaldry, Weddin Mountains Region",
+      "website": "https://www.nationalparks.nsw.gov.au",
+      "contact": {
+        "phone": "1300 072 757",
+        "email": "parks.info@environment.nsw.gov.au",
+        "website": "https://www.nationalparks.nsw.gov.au"
+      }
+    },
+    {
+      "id": "endemic-garden",
+      "name": "Endemic Garden",
+      "category": "park",
+      "description": "The Endemic Garden features plants native to the Weddin Shire, including rare and unique plants. The directory lists Cowra Rd, Grenfell. The parks section says it is on the Midwestern Highway near the Grenfell hospital. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Cowra Rd, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "festival-walk-of-fame",
+      "name": "Festival Walk of Fame",
+      "category": "attraction",
+      "description": "Festival Walk of Fame on Main St, Grenfell. The Grenfell attractions map labels this Walk of Fame. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Main St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "fettlers-and-settlers-wall",
+      "name": "Fettlers and Settlers Wall",
+      "category": "heritage",
+      "description": "Fettlers and Settlers Wall on Margaret St, Quandialla. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Margaret St, Quandialla",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "greenethorpe-community-resources",
+      "name": "Greenethorpe Community Resources & Information Centre",
+      "category": "practical",
+      "description": "Greenethorpe Community Resources and Information Centre at Peppertree Cottage. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Peppertree Cottage, Northcote St, Greenethorpe",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "greenethorpe-history-rooms",
+      "name": "Greenethorpe History Rooms",
+      "category": "museum",
+      "description": "Greenethorpe History Rooms. The village page says visits are by appointment. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Louth St, Greenethorpe",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "openingHours": "By appointment"
+    },
+    {
+      "id": "greenethorpe-soldiers-memorial-hall",
+      "name": "Greenethorpe Soldiers Memorial Hall",
+      "category": "heritage",
+      "description": "Greenethorpe Soldiers Memorial Hall. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Louth St, Greenethorpe",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "grenfell-art-gallery",
+      "name": "Grenfell Art Gallery",
+      "category": "attraction",
+      "description": "Grenfell Art Gallery. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "88 Main St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "gallery@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "grenfell-museum-historical-society",
+      "name": "Grenfell Museum & Historical Society",
+      "category": "museum",
+      "description": "Grenfell Museum and Historical Society, housed in the School of Arts building erected in 1896. The attractions map lists opening Sat, Sun and Mon. The town walk says the building housed the Literary Institute Library until 1947 and that the museum has been located here since the library moved in 1968. The guide says it is reputed to be one of the best museums in country NSW. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "71 Camp St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 1970",
+        "email": "grenfellmuseum@yahoo.com.au",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "openingHours": "Sat, Sun & Mon",
+      "trailIds": [
+        "grenfell-town-walk"
+      ],
+      "tags": [
+        "town-walk"
+      ]
+    },
+    {
+      "id": "henry-lawson-birthplace",
+      "name": "Henry Lawson Birthplace",
+      "category": "heritage",
+      "description": "Henry Lawson birthplace. The history page says the birthplace is marked with an obelisk standing under a gum tree planted by his daughter. The attractions map labels this Henry Lawson Birthsite. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Lawson Dr, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "henry-lawson-tributes",
+      "name": "Henry Lawson Tributes",
+      "category": "heritage",
+      "description": "Henry Lawson tributes on Main St, Grenfell. The history page describes a bust of Henry on Main Street where visitors can listen to some of his poems, and a statue of Henry on the corner of Main and Forbes Streets. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Main St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "trailIds": [
+        "grenfell-town-walk"
+      ],
+      "tags": [
+        "town-walk"
+      ]
+    },
+    {
+      "id": "historic-main-street",
+      "name": "Historic Main Street",
+      "category": "heritage",
+      "description": "Grenfell historic Main Street. The town walk says Main Street was surveyed after George Street, following a similar curve, and that Grenfell has one of the few curved Main Streets in Australia. After fires in the late 1800s, many George Street buildings were rebuilt in Main Street. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Main St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "historic-railway-station",
+      "name": "Historic Railway Station",
+      "category": "heritage",
+      "description": "Historic Railway Station on West St, Grenfell. Short term parking, a dump point and potable water are listed at the old railway station. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "West St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "trailIds": [
+        "grenfell-town-walk"
+      ],
+      "tags": [
+        "town-walk"
+      ]
+    },
+    {
+      "id": "iandra-castle",
+      "name": "Iandra Castle",
+      "category": "heritage",
+      "description": "Iandra Castle, also known as Mount Oriel Homestead, completed in 1911. The guide describes it as a rare glimpse into the manorial system in Australia. Open days only. Built by George Henry Greene. The village page says to keep an eye on the website for upcoming open days. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "870 Iandra Rd, Greenethorpe",
+      "website": "https://iandracastle.com.au",
+      "contact": {
+        "phone": "02 6383 9241",
+        "email": "info@iandracastle.com.au",
+        "website": "https://iandracastle.com.au"
+      },
+      "openingHours": "Open days only"
+    },
+    {
+      "id": "grenfell-commodities-silos",
+      "name": "Grenfell Commodities Silos",
+      "category": "attraction",
+      "description": "Grenfell Commodities Silos, including silo artwork named on the Grenfell Don't miss list. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Cnr South St and West St, Grenfell",
+      "website": "https://www.grenfellcomm.com.au",
+      "contact": {
+        "phone": "02 6343 2110",
+        "email": "admin@grenfellcomm.com.au",
+        "website": "https://www.grenfellcomm.com.au"
+      }
+    },
+    {
+      "id": "obriens-hill",
+      "name": "O'Brien's Hill",
+      "category": "attraction",
+      "description": "O'Brien's Hill. The Grenfell Don't miss list and attractions map use the name O'Brien's Lookout. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Cowra Rd, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "ochre-arch-farm-tours",
+      "name": "Ochre Arch Farm Tours",
+      "category": "experience",
+      "description": "Ochre Arch Farm Tours. The attractions map says booking is required. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "761 Goodes Ln, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "0425 760 596",
+        "email": "info@ochrearch.com.au",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "openingHours": "Booking required",
+      "bookingUrl": "https://www.visitweddin.com.au"
+    },
+    {
+      "id": "old-bimbi-post-office",
+      "name": "Old Bimbi Post Office",
+      "category": "heritage",
+      "description": "Old Bimbi Post Office, established 1883. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell St, Bimbi",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "patina-gallery-grenfell",
+      "name": "Patina Gallery Grenfell",
+      "category": "attraction",
+      "description": "Patina Gallery Grenfell. The attractions map labels Patina Art Gallery and says booking is required. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "166 Gooloogong Rd, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "0419 149 372",
+        "email": "tyagonggardens@outlook.com",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "openingHours": "Booking required"
+    },
+    {
+      "id": "quandialla-soldiers-memorial-hall",
+      "name": "Quandialla Soldiers Memorial Hall",
+      "category": "heritage",
+      "description": "Quandialla Soldiers Memorial Hall, also named with the Quandialla Cenotaph on the village Don't miss list. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Second St, Quandialla",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "seatons-farm",
+      "name": "Seaton's Farm",
+      "category": "park",
+      "description": "Seaton's Farm. The Quandialla page invites visitors to discover Seaton's Farm. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Back Piney Range Rd, Grenfell",
+      "website": "https://www.nationalparks.nsw.gov.au",
+      "contact": {
+        "phone": "1300 072 757",
+        "email": "parks.info@environment.nsw.gov.au",
+        "website": "https://www.nationalparks.nsw.gov.au"
+      }
+    },
+    {
+      "id": "big-gold-pick-and-pan",
+      "name": "The Big Gold Pick & Pan",
+      "category": "attraction",
+      "description": "The Big Gold Pick and Pan. The attractions map labels this Big Pick and Pan. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "31 Tyagong St, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "the-night-sky",
+      "name": "The Night Sky",
+      "category": "experience",
+      "description": "The Night Sky, listed for Grenfell. The caravan and camping section mentions big country night skies. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "02 6343 2059",
+        "email": "info@visitweddin.com.au",
+        "website": "https://www.visitweddin.com.au"
+      }
+    },
+    {
+      "id": "wallangreen-sculpture-garden",
+      "name": "Wallangreen Sculpture Garden",
+      "category": "park",
+      "description": "Wallangreen Sculpture Garden, with unique sculptures set amongst a country garden. The attractions map says booking is required. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "19 Fitches Ln, Grenfell",
+      "website": "https://www.visitweddin.com.au",
+      "contact": {
+        "phone": "0427 317 902",
+        "email": "fitchs@bigpond.net.au",
+        "website": "https://www.visitweddin.com.au"
+      },
+      "openingHours": "Booking required"
+    },
+    {
+      "id": "sporting-hall-of-fame",
+      "name": "Sporting Hall of Fame",
+      "category": "attraction",
+      "description": "Sporting Hall of Fame at the Grenfell Bowling Club. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "The Grenfell Bowling Club, Cross St, Grenfell",
+      "website": "https://www.grenfellbowlingclub.com.au",
+      "contact": {
+        "phone": "02 6343 1656",
+        "email": "info@grenfellbowlingclub.com.au",
+        "website": "https://www.grenfellbowlingclub.com.au"
+      }
+    },
+    {
+      "id": "state-forests-in-weddin",
+      "name": "State Forests in Weddin",
+      "category": "park",
+      "description": "State Forests in Weddin. Contact Forestry Corporation of NSW. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell",
+      "website": "https://www.forestrycorporation.com.au",
+      "contact": {
+        "phone": "1300 655 687",
+        "email": "info@fcnsw.com.au",
+        "website": "https://www.forestrycorporation.com.au"
+      }
+    },
+    {
+      "id": "old-bimbi-sawmill",
+      "name": "Old Bimbi Sawmill",
+      "category": "heritage",
+      "description": "Old Bimbi Sawmill, listed on the Bimbi Don't miss list. The guide does not print a street address for the sawmill. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "bimbi"
+      ]
+    },
+    {
+      "id": "little-caragabal-state-forest",
+      "name": "Little Caragabal State Forest",
+      "category": "park",
+      "description": "Little Caragabal State Forest, named on the Caragabal Don't miss list as part of the Weddin Bird Trails. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "bird-trail",
+        "caragabal"
+      ]
+    },
+    {
+      "id": "caragabal-park",
+      "name": "Caragabal Park and Historical Signs",
+      "category": "park",
+      "description": "Caragabal Park has toilets and a sheltered picnic area with free barbecues, and a path of historical signs under the gum trees. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "yes"
+      },
+      "tags": [
+        "caragabal"
+      ],
+      "amenities": [
+        "toilets",
+        "sheltered picnic area",
+        "free barbecues"
+      ]
+    },
+    {
+      "id": "blamey-park",
+      "name": "Blamey Park",
+      "category": "park",
+      "description": "Blamey Park in Quandialla, listed with toilets and BBQ facilities. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "yes"
+      },
+      "tags": [
+        "quandialla"
+      ],
+      "amenities": [
+        "toilets",
+        "BBQ facilities"
+      ]
+    },
+    {
+      "id": "holy-camp",
+      "name": "Holy Camp",
+      "category": "park",
+      "description": "Holy Camp is on the eastern side of the Weddin Mountains National Park, nestled under mugga ironbarks and black pines. Visitors can picnic or bush camp. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "camping",
+        "weddin-mountains-national-park"
+      ],
+      "amenities": [
+        "picnic",
+        "bush camping"
+      ]
+    },
+    {
+      "id": "ben-hall-campground",
+      "name": "Ben Hall's campground",
+      "category": "park",
+      "description": "Formal camping area on the western side of the Weddin Mountains National Park at the Ben Hall's campground. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "camping"
+      ],
+      "amenities": [
+        "formal camping area"
+      ]
+    },
+    {
+      "id": "hipcamp-ben-hall-creek",
+      "name": "Hipcamp at Ben Hall Creek Camp",
+      "category": "accommodation",
+      "description": "Hipcamp at Ben Hall Creek Camp on Wentworth Station. The Go Bush section says the camp is on the banks where, according to stories, the bushranger himself camped in the 1800s. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "1745 Bimbi-Caragabal Rd, Wentworth Station, Bimbi",
+      "website": "https://www.hipcamp.com",
+      "contact": {
+        "phone": "1800 431 614",
+        "website": "https://www.hipcamp.com"
+      },
+      "tags": [
+        "camping",
+        "bimbi"
+      ]
+    },
+    {
+      "id": "weddin-mountains",
+      "name": "Weddin Mountains",
+      "category": "park",
+      "description": "The majestic Weddin Mountains jut dramatically from the surrounding flat agricultural plains and have long been a landmark or meeting point. The guide describes bushwalking, mountain biking, bird watching, and views. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "national-park"
+      ]
+    },
+    {
+      "id": "henry-lawson-bench-seat-statue",
+      "name": "Henry Lawson bench seat statue",
+      "category": "heritage",
+      "description": "Start of the Grenfell Town Walk: turn right towards the roundabout and cross Main Street to the Henry Lawson bench seat statue. The history page places the statue of Henry on the corner of Main and Forbes Streets. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "old-butcher-shop-schweitzer-lane",
+      "name": "Old butcher shop, Schweitzer Lane",
+      "category": "heritage",
+      "description": "On Forbes Street, crossing Schweitzer Lane, the town walk notes the old butcher shop on the corner. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "uniting-church-grenfell",
+      "name": "Uniting Church, Grenfell",
+      "category": "heritage",
+      "description": "The town walk reaches the Uniting Church, then turns left into Camp Street (Mid Western Highway). Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "grenfell-court-house",
+      "name": "Grenfell Court House",
+      "category": "heritage",
+      "description": "Looking across Camp Street, the Court House was erected in 1873. This replaced the original Court House erected in 1867 following the discovery of gold. A Court House was thought necessary with the influx of prospectors. The rapidly growing settlement needed a Court of Petty Sessions. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "white-mile-marker-church-street",
+      "name": "White mile marker, Church Street",
+      "category": "heritage",
+      "description": "On Church Street the town walk notes the original white mile marker: West Wyalong 65 miles to the west and Cowra 34 miles to the east. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "anglican-church-grenfell",
+      "name": "Anglican Church, Grenfell",
+      "category": "heritage",
+      "description": "Continue along Church Street noting the impressive Anglican Church, then retrace steps back to Camp Street. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "pah-i-association-office",
+      "name": "Grenfell PAH&I Association office",
+      "category": "heritage",
+      "description": "The quaint Grenfell Pastoral Agricultural Horticultural and Industrial Association office of the Grenfell Show, first held in 1876. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "grenfell-fire-station",
+      "name": "Grenfell Fire Station",
+      "category": "heritage",
+      "description": "Grenfell Fire Station, constructed in 1929. The original doors are no longer used due to the width of modern fire engines. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "grenfell-cenotaph",
+      "name": "Grenfell Cenotaph",
+      "category": "heritage",
+      "description": "The town walk continues past the service station, turns left and crosses Camp Street to arrive at the Cenotaph. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "george-street-grenfell",
+      "name": "George Street, Grenfell",
+      "category": "heritage",
+      "description": "George Street is Grenfell's original main street and original business precinct. It is very narrow, too narrow to turn a horse and buggy. Government surveyors arrived after the gold rush; huts and tents had sprung up in two rough lines following the curve of Emu Creek. Surveyors made a street between these tents and named it George Street. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "miners-cottage-92-george-street",
+      "name": "Miner's cottage, 92 George Street",
+      "category": "heritage",
+      "description": "A perfectly preserved example of a miner's cottage at No. 92 George Street. The guide notes it is a private residence. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "oddfellows-hall-grenfell",
+      "name": "Oddfellow's Hall",
+      "category": "heritage",
+      "description": "The Oddfellow's Hall. The original hall opened in 1873. By 1875 some 200 members had been installed into the Manchester Unity Independent Order of Oddfellows. Upon opening, members marched from the Thistle Hall 300 metres away wearing bowler hats and sashes, led by a brass band. The original hall was destroyed by fire in 1888 and rebuilt on the same site. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "tattersalls-turf-hotel",
+      "name": "Tatersall's Turf Hotel",
+      "category": "heritage",
+      "description": "Next door to the Oddfellow's Hall, the Tatersall's Turf Hotel was built in 1888 and has since been a restaurant, motel and is now private flats. The original building had a two-storey verandah with wrought iron lacework. The central archway still exists and was to allow horse drawn coaches to drive into the courtyard. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "bank-of-nsw-grenfell",
+      "name": "Bank of New South Wales, George Street",
+      "category": "heritage",
+      "description": "At the intersection of George and Forbes Streets, the Bank of New South Wales was built in 1890 and served as a bank until becoming a private residence. The bank was the scene of a hold up in 1900. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "salvation-army-citadel",
+      "name": "Salvation Army Citadel",
+      "category": "heritage",
+      "description": "Cross Forbes Street to see the Salvation Army Citadel on George Street. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "band-hall-grenfell",
+      "name": "Band Hall, Grenfell",
+      "category": "heritage",
+      "description": "The Band Hall was constructed in 1883. It was originally a shop and dwelling, then Grenfell's first Council Chambers, then the local baker's shop providing bread. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "old-railway-hotel-stables",
+      "name": "Old Railway Hotel and Stables",
+      "category": "heritage",
+      "description": "The Old Railway Hotel and Stables, constructed in 1879. Note the original dirt verandahs. It is now a private residence. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "cordial-factory-grenfell",
+      "name": "The Cordial Factory",
+      "category": "heritage",
+      "description": "Two buildings known today as The Cordial Factory, currently a live music venue. They were originally established in the 1900s by the Bradley Bros as stables and a timber sales store. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "tags": [
+        "town-walk",
+        "grenfell"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "grenfell-caravan-park",
+      "name": "Grenfell Caravan Park",
+      "category": "accommodation",
+      "description": "Grenfell Caravan Park is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "10 Grafton St, Grenfell",
+      "website": "https://www.grenfellcaravanpark.com.au",
+      "contact": {
+        "phone": "0437 397 854",
+        "email": "caravanpark@grenfell.org.au",
+        "website": "https://www.grenfellcaravanpark.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-hall",
+      "name": "Grenfell Hall",
+      "category": "accommodation",
+      "description": "Grenfell Hall is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "7 Weddin St, Grenfell",
+      "website": "https://www.grenfellhall.com.au",
+      "contact": {
+        "phone": "0417 200 542",
+        "email": "grenfell.hall@outlook.com",
+        "website": "https://www.grenfellhall.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-motel",
+      "name": "Grenfell Motel",
+      "category": "accommodation",
+      "description": "Grenfell Motel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "84 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1333",
+        "email": "grenfellmotel@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-showgrounds",
+      "name": "Grenfell Showgrounds",
+      "category": "accommodation",
+      "description": "Grenfell Showgrounds is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "16 North St, Grenfell",
+      "contact": {
+        "phone": "0402 028 555",
+        "email": "petereastaway@bigpond.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "lonsdale-willowcroft",
+      "name": "Lonsdale @ Willowcroft",
+      "category": "accommodation",
+      "description": "Lonsdale @ Willowcroft is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "241 Mary Gilmore Way, Grenfell",
+      "contact": {
+        "phone": "0428 478 167",
+        "email": "fiona.johnson57@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "number-8-quality-accommodation",
+      "name": "Number 8 Quality Accommodation",
+      "category": "accommodation",
+      "description": "Number 8 Quality Accommodation is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "8 Forbes St, Grenfell",
+      "contact": {
+        "phone": "0428 748 540",
+        "email": "number8@outlook.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "strayleaves-guest-accommodation",
+      "name": "Strayleaves Guest Accommodation",
+      "category": "accommodation",
+      "description": "Strayleaves Guest Accommodation is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "12 Weddin St, Grenfell",
+      "contact": {
+        "phone": "0488 685 288",
+        "email": "pamlivingstone634@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "wheatfield-cottage",
+      "name": "Wheatfield Cottage",
+      "category": "accommodation",
+      "description": "Wheatfield Cottage is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "355 Maddens Ln, Piney Range, Grenfell",
+      "website": "https://www.weddinfarms.com.au/accommodation",
+      "contact": {
+        "phone": "0417 219 182",
+        "email": "info@weddinfarms.com.au",
+        "website": "https://www.weddinfarms.com.au/accommodation"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "wondiligong-bb",
+      "name": "Wondiligong B&B",
+      "category": "accommodation",
+      "description": "Wondiligong B&B is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "9 Hilder Rd, Grenfell",
+      "website": "https://www.visitnsw.com",
+      "contact": {
+        "phone": "02 6343 1106",
+        "email": "pipncollin66@hotmail.com",
+        "website": "https://www.visitnsw.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "albion-hotel",
+      "name": "Albion Hotel",
+      "category": "food",
+      "description": "Albion Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "118 Main St, Grenfell",
+      "website": "https://www.albionhotelgrenfell.wixsite.com/albion-grenfell",
+      "contact": {
+        "phone": "02 6343 1199",
+        "email": "albionhotelgrenfell@gmail.com",
+        "website": "https://www.albionhotelgrenfell.wixsite.com/albion-grenfell"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "criterion-hotel",
+      "name": "Criterion Hotel",
+      "category": "food",
+      "description": "Criterion Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "104 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1301",
+        "email": "thecrigrenfell@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "farm-and-fable",
+      "name": "Farm & Fable",
+      "category": "food",
+      "description": "Farm & Fable is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "47 Main St, Grenfell",
+      "contact": {
+        "phone": "0419 497 152",
+        "email": "farmandfable1@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "friesta-cafe",
+      "name": "Friesta Caf\u00e9",
+      "category": "food",
+      "description": "Friesta Caf\u00e9 is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "83 Camp St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2482"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-bowling-club",
+      "name": "Grenfell Bowling Club",
+      "category": "food",
+      "description": "Grenfell Bowling Club is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Cross St, Grenfell",
+      "website": "https://www.grenfellbowlingclub.com.au",
+      "contact": {
+        "phone": "02 6343 1656",
+        "email": "info@grenfellbowlingclub.com.au",
+        "website": "https://www.grenfellbowlingclub.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-country-club",
+      "name": "Grenfell Country Club",
+      "category": "food",
+      "description": "Grenfell Country Club is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "165 Gooloogong Rd, Grenfell",
+      "contact": {
+        "phone": "02 6343 1634",
+        "email": "grenfellcountryclub@hotmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "happy-inn-chinese-restaurant",
+      "name": "Happy Inn Chinese Restaurant",
+      "category": "food",
+      "description": "Happy Inn Chinese Restaurant is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "27 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1366"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "micks-local-bakery",
+      "name": "Mick's Local Bakery",
+      "category": "food",
+      "description": "Mick's Local Bakery is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "130 Main St, Grenfell",
+      "contact": {
+        "phone": "0406 669 393",
+        "email": "mickslocalbakery@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "neds-cafe",
+      "name": "Neds Caf\u00e9",
+      "category": "food",
+      "description": "Neds Caf\u00e9 is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "87 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1266"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "railway-hotel",
+      "name": "Railway Hotel",
+      "category": "food",
+      "description": "Railway Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "2 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1807",
+        "email": "moestavern1914@gmail.com"
+      },
+      "tags": [
+        "business-directory",
+        "town-walk"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "rosa-bakery-and-coffee",
+      "name": "Rosa Bakery and Coffee",
+      "category": "food",
+      "description": "Rosa Bakery and Coffee is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "101 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1499",
+        "email": "vfoodser@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "royal-hotel-grenfell",
+      "name": "Royal Hotel",
+      "category": "food",
+      "description": "Royal Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "78 Main St, Grenfell",
+      "website": "https://www.visitnsw.com",
+      "contact": {
+        "phone": "02 6343 1412",
+        "email": "resmith668@gmail.com",
+        "website": "https://www.visitnsw.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "south-west-cafe",
+      "name": "South West Cafe",
+      "category": "food",
+      "description": "South West Cafe is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "1 Main St, Grenfell",
+      "website": "https://www.swfc.com.au",
+      "contact": {
+        "phone": "02 6343 2322",
+        "email": "grenfell@swfc.com.au",
+        "website": "https://www.swfc.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "spannerman-automotive-espresso",
+      "name": "Spannerman Automotive & Espresso",
+      "category": "food",
+      "description": "Spannerman Automotive & Espresso is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "43 Camp St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2212",
+        "email": "chris@thespannerman.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "unwind",
+      "name": "Unwind",
+      "category": "food",
+      "description": "Unwind is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "150-152 Main St, Grenfell",
+      "contact": {
+        "phone": "0476 543 066"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "bendigo-bank-agency",
+      "name": "Bendigo Bank Agency",
+      "category": "service",
+      "description": "Bendigo Bank Agency is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "124 Main St, Grenfell",
+      "website": "https://www.bendigobank.com.au",
+      "contact": {
+        "phone": "02 6343 1500",
+        "email": "enquiries@astonandjoyce.com.au",
+        "website": "https://www.bendigobank.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-post-shop",
+      "name": "Grenfell Post Shop",
+      "category": "service",
+      "description": "Grenfell Post Shop is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "63 Camp St, Grenfell",
+      "website": "https://www.auspost.com.au",
+      "contact": {
+        "phone": "02 6343 1113",
+        "email": "grenfellpo@bigpond.com",
+        "website": "https://www.auspost.com.au"
+      },
+      "tags": [
+        "business-directory",
+        "town-walk"
+      ],
+      "trailIds": [
+        "grenfell-town-walk"
+      ]
+    },
+    {
+      "id": "best-automotive-services",
+      "name": "Best Automotive Services",
+      "category": "service",
+      "description": "Best Automotive Services is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "9 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1355",
+        "email": "bestautomotive01@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "croshers-mechanical",
+      "name": "Crosher's Mechanical",
+      "category": "service",
+      "description": "Crosher's Mechanical is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "2 George St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1522",
+        "email": "crohaul@me.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "goodyear-autocare-grenfell",
+      "name": "Goodyear Autocare Grenfell",
+      "category": "service",
+      "description": "Goodyear Autocare Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "41 Camp St, Grenfell",
+      "website": "https://www.goodyearautocare.com.au",
+      "contact": {
+        "phone": "02 6343 1262",
+        "email": "grenfell@goodyear.com.au",
+        "website": "https://www.goodyearautocare.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "hardys-garage",
+      "name": "Hardy's Garage",
+      "category": "service",
+      "description": "Hardy's Garage is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "24 West St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1058",
+        "email": "hardysgarage@hardysgarage.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "paceys-repairs",
+      "name": "Pacey's Repairs",
+      "category": "service",
+      "description": "Pacey's Repairs is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "1B South St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2311",
+        "email": "paceysrepairs@hotmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "lachlan-fertilizers-rural-plus-fuel",
+      "name": "Lachlan Fertilizers Rural Plus Fuel",
+      "category": "service",
+      "description": "Lachlan Fertilizers Rural Plus Fuel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "37 Alexandra St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1276",
+        "email": "adixon@deltaag.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "metro-service-station",
+      "name": "Metro Service Station",
+      "category": "service",
+      "description": "Metro Service Station is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "75 Camp St, Grenfell",
+      "contact": {
+        "phone": "0468 949 962",
+        "email": "metrogrenfell@yahoo.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "shell-grenfell",
+      "name": "Shell Grenfell",
+      "category": "service",
+      "description": "Shell Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "83 Camp St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2482"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "south-west-fuel",
+      "name": "South West Fuel",
+      "category": "service",
+      "description": "South West Fuel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "1 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2322",
+        "email": "grenfell@swfc.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-hospital",
+      "name": "Grenfell Hospital & Multipurpose Health Service",
+      "category": "service",
+      "description": "Grenfell Hospital & Multipurpose Health Service is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "21 Sullivan St, Grenfell",
+      "contact": {
+        "phone": "02 6349 1700"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-pharmacy",
+      "name": "Grenfell Pharmacy",
+      "category": "service",
+      "description": "Grenfell Pharmacy is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "105 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1056",
+        "email": "grenfell@alliancepharmacy.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "main-street-medical-services",
+      "name": "Main Street Medical Services",
+      "category": "service",
+      "description": "Main Street Medical Services is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "156 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1211 / 02 6343 1475"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "medcirc-grenfell",
+      "name": "MedCIRC Grenfell",
+      "category": "service",
+      "description": "MedCIRC Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "3 Weddin St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2494"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "coronation-collectables",
+      "name": "Coronation Collectables",
+      "category": "shop",
+      "description": "Coronation Collectables is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "107 Main St, Grenfell",
+      "website": "https://www.oldlights.com.au",
+      "contact": {
+        "phone": "02 6384 6218 / 0401 407 627",
+        "email": "coronationcoll@optusnet.com.au",
+        "website": "https://www.oldlights.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "frazer-and-bradley-newsagency",
+      "name": "Frazer and Bradley - Grenfell Newsagency",
+      "category": "shop",
+      "description": "Frazer and Bradley - Grenfell Newsagency is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "42 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1201"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-shoes",
+      "name": "Grenfell Shoes",
+      "category": "shop",
+      "description": "Grenfell Shoes is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "148 Main St, Grenfell",
+      "website": "https://www.grenfellshoes.com.au",
+      "contact": {
+        "phone": "02 6343 1210",
+        "email": "info@grenfellshoes.com.au",
+        "website": "https://www.grenfellshoes.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "gunyah-craft-shop",
+      "name": "Gunyah Craft Shop",
+      "category": "shop",
+      "description": "Gunyah Craft Shop is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "50 Main St, Grenfell",
+      "contact": {
+        "phone": "0493 281 898"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "jan-parletts-country-experience",
+      "name": "Jan Parlett's Country Experience",
+      "category": "shop",
+      "description": "Jan Parlett's Country Experience is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "29 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1984",
+        "email": "jparlettcountry@hotmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "louisas-locker",
+      "name": "Louisa's Locker",
+      "category": "shop",
+      "description": "Louisa's Locker is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "100 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1577",
+        "email": "louisaslocker1@hotmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "byrne-plumbing-supplies",
+      "name": "LR & JE Byrne Plumbing Supplies",
+      "category": "shop",
+      "description": "LR & JE Byrne Plumbing Supplies is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "21 Forbes St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1014"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "mikes-menswear",
+      "name": "Mike's Menswear",
+      "category": "shop",
+      "description": "Mike's Menswear is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "136 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1445"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "olivers-hardware",
+      "name": "Oliver's Hardware",
+      "category": "shop",
+      "description": "Oliver's Hardware is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "78 George St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1960",
+        "email": "oliverhw@bigpond.net.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "salvation-army-shop",
+      "name": "Salvation Army Shop",
+      "category": "shop",
+      "description": "Salvation Army Shop is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "54 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1799"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "scope-clothing",
+      "name": "Scope Clothing",
+      "category": "shop",
+      "description": "Scope Clothing is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "115 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1577",
+        "email": "scopeclothinggrenfell@gmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "the-natural-home",
+      "name": "The Natural Home",
+      "category": "shop",
+      "description": "The Natural Home is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "66 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2857",
+        "email": "kmholz@bigpond.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "the-tin-cupboard",
+      "name": "The Tin Cupboard",
+      "category": "shop",
+      "description": "The Tin Cupboard is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "93 Main St, Grenfell",
+      "website": "https://www.thetincupboard.com",
+      "contact": {
+        "phone": "02 6343 1800",
+        "email": "thetincupboard@gmail.com",
+        "website": "https://www.thetincupboard.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "aston-and-joyce",
+      "name": "Aston & Joyce",
+      "category": "service",
+      "description": "Aston & Joyce is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "124 Main St, Grenfell",
+      "website": "https://www.astonandjoyce.com.au",
+      "contact": {
+        "phone": "02 6343 1110 / 0428 436 266",
+        "email": "enquiries@astonandjoyce.com.au",
+        "website": "https://www.astonandjoyce.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "fire-police-ambulance",
+      "name": "Fire, Police & Ambulance",
+      "category": "service",
+      "description": "Fire, Police & Ambulance is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell",
+      "contact": {
+        "phone": "000"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-aquatic-centre",
+      "name": "Grenfell Aquatic Centre",
+      "category": "practical",
+      "description": "Grenfell Aquatic Centre is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Forbes St & Melyra St, Grenfell",
+      "website": "https://www.weddin.nsw.gov.au",
+      "contact": {
+        "phone": "02 6343 1756 / 0490 830 563",
+        "email": "aquaticcentre@weddin.nsw.gov.au",
+        "website": "https://www.weddin.nsw.gov.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-internet-centre",
+      "name": "Grenfell Internet Centre",
+      "category": "service",
+      "description": "Grenfell Internet Centre is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "92 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1720",
+        "email": "ctc@grenfell.org.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-laundry",
+      "name": "Grenfell Laundry",
+      "category": "service",
+      "description": "Grenfell Laundry is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "22 Main St, Grenfell",
+      "contact": {
+        "phone": "0414 875 083"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-public-library",
+      "name": "Grenfell Public Library",
+      "category": "practical",
+      "description": "Grenfell Public Library is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "88 Main St, Grenfell",
+      "website": "https://www.grenfellpubliclibrary.org.au",
+      "contact": {
+        "phone": "02 6343 1334",
+        "email": "grenlib@grenfell.org.au",
+        "website": "https://www.grenfellpubliclibrary.org.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-taxi-service",
+      "name": "Grenfell Taxi Service",
+      "category": "service",
+      "description": "Grenfell Taxi Service is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Main St, Grenfell",
+      "contact": {
+        "phone": "0427 432 288"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "lachlan-valley-vets",
+      "name": "Lachlan Valley Vets",
+      "category": "service",
+      "description": "Lachlan Valley Vets is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "2 Phil Aston Pl, Grenfell",
+      "website": "https://www.lachlanvalleyvet.com.au",
+      "contact": {
+        "phone": "02 6851 1100",
+        "email": "reception@lachlanvalleyvet.com.au",
+        "website": "https://www.lachlanvalleyvet.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "raine-and-horne",
+      "name": "Raine & Horne",
+      "category": "service",
+      "description": "Raine & Horne is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "89 Main St, Grenfell",
+      "website": "https://www.raineandhorne.com.au/young",
+      "contact": {
+        "phone": "02 6343 1610",
+        "email": "Sheryl.hinde@young.rh.com.au",
+        "website": "https://www.raineandhorne.com.au/young"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "weddin-community-transport",
+      "name": "Weddin Community Transport Service - TAXI",
+      "category": "service",
+      "description": "Weddin Community Transport Service - TAXI is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "14 Short St, Grenfell",
+      "contact": {
+        "phone": "0427 432 288",
+        "email": "enquiries@weddin.cccsl.org"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "wires-weddin",
+      "name": "Wires",
+      "category": "service",
+      "description": "Wires is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Grenfell",
+      "website": "https://www.wires.org.au/branch/weddin-lachlan",
+      "contact": {
+        "phone": "02 89773300 / 1300 094 737",
+        "website": "https://www.wires.org.au/branch/weddin-lachlan"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-meat-barn",
+      "name": "Grenfell Meat Barn",
+      "category": "shop",
+      "description": "Grenfell Meat Barn is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "154 Burrangong St, Grenfell",
+      "website": "https://www.grenfellmeatbarn.com",
+      "contact": {
+        "phone": "02 6343 1285",
+        "email": "grenfellmeatbarn@gmail.com",
+        "website": "https://www.grenfellmeatbarn.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "mawhoods-iga-plus-liquor",
+      "name": "Mawhood's IGA Grenfell Plus Liquor",
+      "category": "shop",
+      "description": "Mawhood's IGA Grenfell Plus Liquor is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "110 Main St, Grenfell",
+      "website": "https://www.igagrenfell.com.au",
+      "contact": {
+        "phone": "02 6343 1611",
+        "website": "https://www.igagrenfell.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "anoint",
+      "name": "Anoint",
+      "category": "service",
+      "description": "Anoint is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "176 Burrangong St, Grenfell",
+      "website": "https://www.anoint.com.au",
+      "contact": {
+        "phone": "0409 902 816",
+        "email": "info@anoint.com.au",
+        "website": "https://www.anoint.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "beauty-spot",
+      "name": "Beauty Spot",
+      "category": "service",
+      "description": "Beauty Spot is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "99 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2510 / 0436 125 215"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "carolyn-shaws-hair-at-home",
+      "name": "Carolyn Shaw's Hair @ Home",
+      "category": "service",
+      "description": "Carolyn Shaw's Hair @ Home is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "10 Dagmar St, Grenfell",
+      "contact": {
+        "phone": "02 6343 2884",
+        "email": "curlyshaw@hotmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "chiropractic-life-grenfell",
+      "name": "Chiropractic Life Grenfell",
+      "category": "service",
+      "description": "Chiropractic Life Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "59 Main St, Grenfell",
+      "website": "https://www.chiropracticlife.com.au",
+      "contact": {
+        "phone": "02 6344 1119",
+        "email": "centralwest@chiropracticlife.com.au",
+        "website": "https://www.chiropracticlife.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "emmas-massage-therapy",
+      "name": "Emma's Massage Therapy",
+      "category": "service",
+      "description": "Emma's Massage Therapy is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "North St, Grenfell",
+      "website": "https://www.emmasmassagetherapy.setmore.com",
+      "contact": {
+        "phone": "0427 652 767",
+        "email": "emmasmassagetherapy@outlook.com.au",
+        "website": "https://www.emmasmassagetherapy.setmore.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "grenfell-acupuncture-massage",
+      "name": "Grenfell Acupuncture & Massage",
+      "category": "service",
+      "description": "Grenfell Acupuncture & Massage is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "39 South St, Grenfell",
+      "contact": {
+        "phone": "0403 332 057",
+        "email": "kazakep@optusnet.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "hair-by-kate-and-co",
+      "name": "Hair by Kate & Co",
+      "category": "service",
+      "description": "Hair by Kate & Co is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "111 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1444"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "mane-street-hair-design",
+      "name": "Mane Street Hair Design",
+      "category": "service",
+      "description": "Mane Street Hair Design is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "16 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1998"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "vavoom-hair-studio",
+      "name": "Vavoom Hair Studio",
+      "category": "service",
+      "description": "Vavoom Hair Studio is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "62 Main St, Grenfell",
+      "contact": {
+        "phone": "02 6343 1129",
+        "email": "vavoomhairstudio@hotmail.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "royal-hotel-caragabal",
+      "name": "Royal Hotel, Caragabal",
+      "category": "food",
+      "description": "Royal Hotel, Caragabal is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Wyalong St, Caragabal",
+      "contact": {
+        "phone": "02 6347 5336",
+        "email": "caragabalpub@outlook.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "greenethorpe-cafe",
+      "name": "Greenethorpe Cafe",
+      "category": "food",
+      "description": "Greenethorpe Cafe is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "2 Edward Square, Greenethorpe",
+      "contact": {
+        "phone": "0418 443 039",
+        "email": "kiaranandroz@bigpond.com"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "shamrock-hotel",
+      "name": "Shamrock Hotel",
+      "category": "food",
+      "description": "Shamrock Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "2 Collon St, Greenethorpe",
+      "contact": {
+        "phone": "02 6343 6251"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "bland-hotel",
+      "name": "Bland Hotel",
+      "category": "accommodation",
+      "description": "Bland Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "4 Second St, Quandialla",
+      "contact": {
+        "phone": "02 6347 1253"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "quandialla-bowling-club",
+      "name": "Quandialla Bowling Club",
+      "category": "food",
+      "description": "Quandialla Bowling Club is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "1341 Bland Rd, Quandialla",
+      "contact": {
+        "phone": "02 6347 1209"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "quandialla-pool",
+      "name": "Quandialla Pool",
+      "category": "practical",
+      "description": "Quandialla Pool is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Second St, Quandialla",
+      "contact": {
+        "phone": "02 6347 1304 / 0490 830 563",
+        "email": "aquaticcentre@weddin.nsw.gov.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "quandialla-post-office",
+      "name": "Quandialla Post Office",
+      "category": "service",
+      "description": "Quandialla Post Office is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "14 Second St, Quandialla",
+      "contact": {
+        "phone": "02 6347 1305"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "quandialla-showground",
+      "name": "Quandialla Showground",
+      "category": "accommodation",
+      "description": "Quandialla Showground is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Hansrocks Ln, Quandialla",
+      "contact": {
+        "phone": "0473 043 324",
+        "email": "russellanddeselinka@bigpond.com.au"
+      },
+      "tags": [
+        "business-directory"
+      ]
+    },
+    {
+      "id": "bathurst-visitor-information-centre",
+      "name": "Bathurst Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Bathurst Visitor Information Centre is listed on the visitor guide day trips page. Bathurst is listed as a 2 hour day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "1 Kendall Ave, Bathurst NSW 2795",
+      "website": "https://www.bathurstregion.com.au",
+      "contact": {
+        "phone": "1800 681 000",
+        "email": "visitors@bathurst.nsw.gov.au",
+        "website": "https://www.bathurstregion.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "west-wyalong-visitor-information-centre",
+      "name": "West Wyalong Visitor Information Centre",
+      "category": "day-trip",
+      "description": "West Wyalong Visitor Information Centre is listed on the visitor guide day trips page. West Wyalong is listed as a 1 hour 15 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "6 Shire St, West Wyalong NSW 2671",
+      "website": "https://www.blandshire.nsw.gov.au",
+      "contact": {
+        "phone": "02 6979 0272",
+        "email": "visitwestwyalong@blandshire.nsw.gov.au",
+        "website": "https://www.blandshire.nsw.gov.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "blayney-visitor-information-centre",
+      "name": "Blayney Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Blayney Visitor Information Centre is listed on the visitor guide day trips page. Blayney is listed as a 1 hour 30 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "97 Adelaide St, Blayney NSW 2799",
+      "website": "https://www.orange360.com.au",
+      "contact": {
+        "phone": "02 6368 3534",
+        "email": "tourism@blayney.nsw.gov.au",
+        "website": "https://www.orange360.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "cabonne-visitor-information-centre",
+      "name": "Cabonne Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Cabonne Visitor Information Centre is listed on the visitor guide day trips page. Canowindra is listed as a 55 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Age of Fishes Museum, 129 Gaskill St, Canowindra NSW 2804",
+      "website": "https://www.ageoffishes.org.au",
+      "contact": {
+        "phone": "02 6344 1008",
+        "email": "fish@cabonne.nsw.gov.au",
+        "website": "https://www.ageoffishes.org.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "cootamundra-visitor-information-centre",
+      "name": "Cootamundra Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Cootamundra Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "76 Hovell St, Cootamundra NSW 2590",
+      "website": "https://www.visitcootamundra.com.au",
+      "contact": {
+        "phone": "(02) 6940 2190",
+        "email": "info@visitcootamundra.com.au",
+        "website": "https://www.visitcootamundra.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "cowra-visitor-information-centre",
+      "name": "Cowra Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Cowra Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Cnr Mid-Western Hwy & Olympic Hwy, Cowra NSW 2794",
+      "website": "https://www.visitcowra.com.au",
+      "contact": {
+        "phone": "02 6342 4333",
+        "email": "info@cowratourism.com.au",
+        "website": "https://www.visitcowra.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "forbes-visitor-information-centre",
+      "name": "Forbes Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Forbes Visitor Information Centre is listed on the visitor guide day trips page. Forbes is listed as a 45 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Railway Station, Union St, Forbes NSW 2871",
+      "website": "https://www.amazingforbesnsw.com",
+      "contact": {
+        "phone": "02 6852 4155",
+        "email": "tourism@forbes.nsw.gov.au",
+        "website": "https://www.amazingforbesnsw.com"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "young-visitor-information-centre",
+      "name": "Young Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Young Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "Old Railway Station, Lovell St, Young NSW 2594",
+      "website": "https://www.visithilltopsregion.com.au",
+      "contact": {
+        "phone": "1800 628 233",
+        "email": "vic@hilltops.nsw.gov.au",
+        "website": "https://www.visithilltopsregion.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "oberon-visitor-information-centre",
+      "name": "Oberon Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Oberon Visitor Information Centre is listed on the visitor guide day trips page. Oberon is listed as a 2 hour 40 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "48 Ross St, Oberon NSW 2787",
+      "website": "https://www.visitoberon.com",
+      "contact": {
+        "phone": "02 6329 8210",
+        "email": "tourism@oberon.nsw.gov.au",
+        "website": "https://www.visitoberon.com"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "orange-visitor-information-centre",
+      "name": "Orange Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Orange Visitor Information Centre is listed on the visitor guide day trips page. Orange is listed as a 1 hour 40 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "151 Byng St, Orange NSW 2800",
+      "website": "https://www.orange360.com.au",
+      "contact": {
+        "phone": "1800 069 466",
+        "email": "tourism@orange.nsw.gov.au",
+        "website": "https://www.orange360.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "parkes-visitor-information-centre",
+      "name": "Parkes Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Parkes Visitor Information Centre is listed on the visitor guide day trips page. Parkes is listed as a 1 hour 25 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "66-78 Newell Hwy, Parkes NSW 2870",
+      "website": "https://www.visitparkes.com.au",
+      "contact": {
+        "phone": "02 6862 6000",
+        "email": "tourism@parkes.nsw.gov.au",
+        "website": "https://www.visitparkes.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "temora-visitor-information-centre",
+      "name": "Temora Visitor Information Centre",
+      "category": "day-trip",
+      "description": "Temora Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "address": "29 Junee Road, Temora NSW 2666",
+      "website": "https://www.temora.com.au",
+      "contact": {
+        "phone": "02 6977 1086",
+        "email": "tourism@temora.nsw.gov.au",
+        "website": "https://www.temora.com.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "lake-cargelligo-vic",
+      "name": "Lake Cargelligo VIC",
+      "category": "day-trip",
+      "description": "Lake Cargelligo VIC is listed on the visitor guide day trips page. Lachlan day-trip contact. The guide does not print a street address. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "website": "https://www.lachlan.nsw.gov.au",
+      "contact": {
+        "phone": "02 6898 1501",
+        "email": "council@lachlan.nsw.gov.au",
+        "website": "https://www.lachlan.nsw.gov.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "tottenham-vic",
+      "name": "Tottenham VIC",
+      "category": "day-trip",
+      "description": "Tottenham VIC is listed on the visitor guide day trips page. Lachlan day-trip contact. The guide does not print a street address. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "website": "https://www.lachlan.nsw.gov.au",
+      "contact": {
+        "phone": "02 6892 4326",
+        "email": "council@lachlan.nsw.gov.au",
+        "website": "https://www.lachlan.nsw.gov.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    },
+    {
+      "id": "condobolin-vic",
+      "name": "Condobolin VIC",
+      "category": "day-trip",
+      "description": "Condobolin VIC is listed on the visitor guide day trips page. Lachlan day-trip contact. The guide does not print a street address. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2023-02-27",
+      "contentStatus": "client-supplied",
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      },
+      "website": "https://www.lachlan.nsw.gov.au",
+      "contact": {
+        "phone": "02 6895 1900",
+        "email": "council@lachlan.nsw.gov.au",
+        "website": "https://www.lachlan.nsw.gov.au"
+      },
+      "tags": [
+        "day-trip"
+      ]
+    }
+  ]
+}

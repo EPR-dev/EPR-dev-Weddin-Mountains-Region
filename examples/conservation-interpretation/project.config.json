@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "contentStatus": "fictional",
+  "project": {
+    "name": "Saltmarsh Discovery Project",
+    "clientOrganisation": "Saltmarsh Friends Network (fictional)",
+    "type": "conservation",
+    "websiteUrl": "https://example.invalid/saltmarsh-discovery",
+    "description": "Fictional conservation and environmental interpretation project used to demonstrate Legend & Layer Core configuration. Not a real reserve or client.",
+    "region": "Saltmarsh coast (fictional)"
+  },
+  "geography": {
+    "status": "unlocated",
+    "reason": "Fictional demonstration. Coordinates will be added only from a verified dataset."
+  },
+  "languages": {
+    "supported": [
+      "en-AU"
+    ],
+    "default": "en-AU"
+  },
+  "timeZone": "Australia/Sydney",
+  "branding": {
+    "guide": {
+      "title": "Saltmarsh interpretation brand notes (fictional)",
+      "organisation": "Saltmarsh Friends (fictional)",
+      "version": null,
+      "notes": "Fictional demonstration branding. Not copied from a real organisation."
+    },
+    "logoSrc": "/examples/conservation-interpretation/logo.svg",
+    "logoAlt": "Saltmarsh Discovery Project fictional logo",
+    "colours": {
+      "background": "#F2F7F6",
+      "surface": "#FFFFFF",
+      "text": "#17302C",
+      "mutedText": "#4A635E",
+      "primary": "#1C5F6B",
+      "primaryText": "#FFFFFF",
+      "secondary": "#D7E4C8",
+      "accent": "#7A9E4A",
+      "focus": "#1F4E79",
+      "danger": "#8C2F2F"
+    },
+    "typography": {
+      "headingFamily": "system-ui, sans-serif",
+      "bodyFamily": "system-ui, sans-serif",
+      "fontStylesheet": null
+    },
+    "radius": "0.25rem"
+  },
+  "contact": {
+    "email": "discover@example.invalid",
+    "phone": null,
+    "address": "Saltmarsh interpretation hut (fictional)"
+  },
+  "map": {
+    "providerId": "none",
+    "displayName": "No basemap until verified coordinates are supplied",
+    "tileUrl": null,
+    "attributionHtml": null,
+    "attributionRequired": false,
+    "offlineTilesPermitted": false,
+    "developmentOnly": false,
+    "headerPhoto": {
+      "status": "missing",
+      "reason": "No verified photograph has been supplied for this fictional project."
+    }
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "places",
+      "label": "Places",
+      "href": "/places"
+    },
+    {
+      "id": "stories",
+      "label": "Stories",
+      "href": "/stories"
+    },
+    {
+      "id": "trails",
+      "label": "Trails",
+      "href": "/trails"
+    },
+    {
+      "id": "passport",
+      "label": "Passport",
+      "href": "/passport"
+    },
+    {
+      "id": "favourites",
+      "label": "Favourites",
+      "href": "/favourites"
+    },
+    {
+      "id": "offline",
+      "label": "Offline",
+      "href": "/offline"
+    }
+  ],
+  "features": {
+    "interactiveMap": false,
+    "locationDirectory": true,
+    "categoryFilters": true,
+    "gpsLocation": false,
+    "search": true,
+    "digitalPassport": true,
+    "walkingTrails": true,
+    "drivingTrails": false,
+    "events": false,
+    "workshops": false,
+    "itineraryBuilder": false,
+    "qrCodes": true,
+    "offlineDownloads": true,
+    "storytelling": true,
+    "analytics": false,
+    "multilingual": false,
+    "externalBookingLinks": false,
+    "favourites": true,
+    "accessibilityFilters": true
+  },
+  "analytics": {
+    "enabled": false,
+    "providerId": "none"
+  },
+  "offline": {
+    "enabled": true,
+    "cacheAppShell": true,
+    "allowBasemapDownload": false
+  },
+  "privacy": {
+    "collectPersonalInformation": false,
+    "requireAccount": false,
+    "storePreciseVisitorLocation": false
+  },
+  "publication": {
+    "authorised": true
+  },
+  "search": {
+    "title": "Saltmarsh Discovery Project (fictional)",
+    "description": "Illustrative conservation configuration for Legend & Layer Core."
+  },
+  "social": {
+    "title": "Saltmarsh Discovery Project (fictional)",
+    "description": "Fictional demonstration of a conservation interpretation configuration.",
+    "imageSrc": null
+  },
+  "accessibility": {
+    "statement": "This fictional demonstration aims to support keyboard and screen-reader use. It is not a certified accessibility audit.",
+    "contactEmail": "walks@example.invalid"
+  },
+  "data": {
+    "locations": "data/locations.json",
+    "trails": "data/trails.json",
+    "events": "data/events.json",
+    "passport": "data/passport.json"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "contentStatus": "fictional",
+  "project": {
+    "name": "Cedar Ranges Discovery",
+    "clientOrganisation": "Cedar Ranges Tourism Board (fictional)",
+    "type": "tourism-destination",
+    "websiteUrl": "https://example.invalid/cedar-ranges-discovery",
+    "description": "Fictional regional tourism destination used to demonstrate Legend & Layer Core configuration. Not a real destination or client.",
+    "region": "Cedar Ranges (fictional)"
+  },
+  "geography": {
+    "status": "unlocated",
+    "reason": "Fictional demonstration. Coordinates will be added only from a verified dataset."
+  },
+  "languages": {
+    "supported": [
+      "en-AU"
+    ],
+    "default": "en-AU"
+  },
+  "timeZone": "Australia/Sydney",
+  "branding": {
+    "guide": {
+      "title": "Cedar Ranges visitor brand guide (fictional)",
+      "organisation": "Cedar Ranges Tourism Board (fictional)",
+      "version": "demonstration-2026",
+      "notes": "Sample override for this fictional project. Colours, type, and logo were written here and are not taken from a real shire or another client."
+    },
+    "logoSrc": "/examples/regional-tourism-destination/logo.svg",
+    "logoAlt": "Cedar Ranges Discovery fictional logo",
+    "colours": {
+      "background": "#F7F1F4",
+      "surface": "#FFFFFF",
+      "text": "#2A1822",
+      "mutedText": "#6B5360",
+      "primary": "#6E2E52",
+      "primaryText": "#FFFFFF",
+      "secondary": "#E7C56A",
+      "accent": "#2F6F62",
+      "focus": "#1F4E79",
+      "danger": "#8C2F2F"
+    },
+    "typography": {
+      "headingFamily": "Palatino, 'Palatino Linotype', Georgia, serif",
+      "bodyFamily": "system-ui, sans-serif",
+      "fontStylesheet": null
+    },
+    "radius": "0.35rem"
+  },
+  "contact": {
+    "email": "hello@example.invalid",
+    "phone": null,
+    "address": "Cedar Ranges visitor centre (fictional)"
+  },
+  "map": {
+    "providerId": "none",
+    "displayName": "No basemap until verified coordinates are supplied",
+    "tileUrl": null,
+    "attributionHtml": null,
+    "attributionRequired": false,
+    "offlineTilesPermitted": false,
+    "developmentOnly": false,
+    "headerPhoto": {
+      "status": "missing",
+      "reason": "No verified photograph has been supplied for this fictional project."
+    }
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "places",
+      "label": "Places",
+      "href": "/places"
+    },
+    {
+      "id": "trails",
+      "label": "Trails",
+      "href": "/trails"
+    },
+    {
+      "id": "events",
+      "label": "Events",
+      "href": "/events"
+    },
+    {
+      "id": "passport",
+      "label": "Passport",
+      "href": "/passport"
+    },
+    {
+      "id": "favourites",
+      "label": "Favourites",
+      "href": "/favourites"
+    },
+    {
+      "id": "offline",
+      "label": "Offline",
+      "href": "/offline"
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "href": "/reports"
+    }
+  ],
+  "features": {
+    "interactiveMap": false,
+    "locationDirectory": true,
+    "categoryFilters": true,
+    "gpsLocation": false,
+    "search": true,
+    "digitalPassport": true,
+    "walkingTrails": true,
+    "drivingTrails": true,
+    "events": true,
+    "workshops": false,
+    "itineraryBuilder": true,
+    "qrCodes": true,
+    "offlineDownloads": true,
+    "storytelling": true,
+    "analytics": true,
+    "multilingual": false,
+    "externalBookingLinks": true,
+    "favourites": true,
+    "accessibilityFilters": true
+  },
+  "analytics": {
+    "enabled": true,
+    "providerId": "local-demo"
+  },
+  "offline": {
+    "enabled": true,
+    "cacheAppShell": true,
+    "allowBasemapDownload": false
+  },
+  "privacy": {
+    "collectPersonalInformation": false,
+    "requireAccount": false,
+    "storePreciseVisitorLocation": false
+  },
+  "publication": {
+    "authorised": true
+  },
+  "search": {
+    "title": "Cedar Ranges Discovery (fictional)",
+    "description": "Illustrative regional tourism configuration for Legend & Layer Core."
+  },
+  "social": {
+    "title": "Cedar Ranges Discovery (fictional)",
+    "description": "Fictional demonstration of a regional tourism destination configuration.",
+    "imageSrc": null
+  },
+  "accessibility": {
+    "statement": "This fictional demonstration aims to support keyboard and screen-reader use. It is not a certified accessibility audit.",
+    "contactEmail": "walks@example.invalid"
+  },
+  "data": {
+    "locations": "data/locations.json",
+    "trails": "data/trails.json",
+    "events": "data/events.json",
+    "passport": "data/passport.json"
+  }
+}

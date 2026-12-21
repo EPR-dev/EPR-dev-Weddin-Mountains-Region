@@ -1,0 +1,20 @@
+# Known limitations
+
+Phase 6 is a commercial-readiness checkpoint. The following limitations are known and accepted for this phase.
+
+- The four example projects stay unlocated. Interactive maps stay disabled.
+- Trail pages list stops only and never draw a route.
+- Passport progress, favourites, and trail-stop markers stay in `localStorage`.
+- Application cache and visitor data are separate.
+- Map tiles are not downloaded. OpenStreetMap standard tiles remain development-only.
+- Physical iOS Safari and Android Chrome testing has not been performed.
+- Automated tests do not constitute accessibility, security, or privacy certification.
+- Analytics stay on the device. Demonstration reports are not real visitor analytics.
+- Structured data omits coordinates for unlocated records.
+- Public data export is generated only when publication is authorised.
+- Vite preview does not apply Vercel or Netlify security headers.
+- No live Vercel or Netlify deployment has been performed from this repository.
+- Playwright end-to-end tests are not installed.
+- Storytelling pages are not implemented.
+- The package remains `UNLICENSED`.
+- TypeScript stays on 6.0.3. ESLint stays on 10.17.0.

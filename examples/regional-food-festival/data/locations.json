@@ -1,0 +1,35 @@
+{
+  "contentStatus": "fictional",
+  "locations": [
+    {
+      "id": "millbrook-bake-stall",
+      "name": "Millbrook Bake Stall",
+      "category": "food",
+      "description": "Fictional festival stall.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      }
+    },
+    {
+      "id": "harvest-stage",
+      "name": "Harvest Stage",
+      "category": "entertainment",
+      "description": "Fictional festival stage.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      }
+    }
+  ]
+}

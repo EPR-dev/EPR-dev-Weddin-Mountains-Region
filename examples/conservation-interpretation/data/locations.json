@@ -1,0 +1,35 @@
+{
+  "contentStatus": "fictional",
+  "locations": [
+    {
+      "id": "saltmarsh-hide",
+      "name": "Saltmarsh Hide",
+      "category": "conservation",
+      "description": "Fictional bird hide. No coordinates are supplied.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      }
+    },
+    {
+      "id": "boardwalk-start",
+      "name": "Boardwalk Start",
+      "category": "conservation",
+      "description": "Fictional boardwalk entry. No coordinates are supplied.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      }
+    }
+  ]
+}

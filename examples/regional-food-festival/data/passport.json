@@ -1,0 +1,23 @@
+{
+  "contentStatus": "fictional",
+  "campaigns": [
+    {
+      "id": "harvest-table-passport",
+      "name": "Harvest Table passport",
+      "description": "Fictional festival passport.",
+      "storage": "local",
+      "allowManualStamps": false,
+      "startsOn": "2026-03-14",
+      "endsOn": "2026-03-15",
+      "stamps": [
+        {
+          "id": "stamp-bake-stall",
+          "name": "Bake stall stamp",
+          "method": "qr",
+          "qrSlug": "millbrook-bake-stall"
+        }
+      ],
+      "contentStatus": "fictional"
+    }
+  ]
+}

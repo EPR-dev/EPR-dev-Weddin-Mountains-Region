@@ -1,0 +1,21 @@
+{
+  "contentStatus": "fictional",
+  "campaigns": [
+    {
+      "id": "lantern-street-stamps",
+      "name": "Lantern Street stamps",
+      "description": "Fictional local passport campaign.",
+      "storage": "local",
+      "allowManualStamps": false,
+      "stamps": [
+        {
+          "id": "stamp-hall",
+          "name": "Hall stamp",
+          "method": "qr",
+          "qrSlug": "lantern-street-hall"
+        }
+      ],
+      "contentStatus": "fictional"
+    }
+  ]
+}

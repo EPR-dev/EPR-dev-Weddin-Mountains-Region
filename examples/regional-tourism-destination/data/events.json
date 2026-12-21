@@ -1,0 +1,38 @@
+{
+  "contentStatus": "fictional",
+  "timeZone": "Australia/Sydney",
+  "events": [
+    {
+      "id": "summer-discovery-talk",
+      "name": "Summer discovery talk",
+      "description": "Fictional visitor talk. Not a real event.",
+      "start": "2026-12-21T10:00:00+11:00",
+      "end": "2026-12-21T11:00:00+11:00",
+      "locationId": "cedar-lookout",
+      "status": "scheduled",
+      "attendance": "free",
+      "categories": ["talk"],
+      "contentStatus": "fictional"
+    },
+    {
+      "id": "winter-night-walk",
+      "name": "Winter night walk",
+      "description": "Fictional winter session used to demonstrate standard time.",
+      "start": "2026-07-15T18:00:00+10:00",
+      "end": "2026-07-15T19:30:00+10:00",
+      "status": "completed",
+      "attendance": "free",
+      "contentStatus": "fictional"
+    },
+    {
+      "id": "cancelled-garden-walk",
+      "name": "Cancelled garden walk",
+      "description": "Fictional cancelled session used to demonstrate status handling.",
+      "start": "2026-12-22T09:00:00+11:00",
+      "end": "2026-12-22T10:00:00+11:00",
+      "status": "cancelled",
+      "attendance": "free",
+      "contentStatus": "fictional"
+    }
+  ]
+}

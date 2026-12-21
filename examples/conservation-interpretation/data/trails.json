@@ -1,0 +1,24 @@
+{
+  "contentStatus": "fictional",
+  "trails": [
+    {
+      "id": "saltmarsh-boardwalk",
+      "name": "Saltmarsh Boardwalk",
+      "description": "Fictional nature walk. No route geometry is supplied.",
+      "travelMode": "walking",
+      "geometryStatus": "unlocated",
+      "stopOrder": "ordered",
+      "stops": [
+        {
+          "locationId": "boardwalk-start",
+          "sequence": 1
+        },
+        {
+          "locationId": "saltmarsh-hide",
+          "sequence": 2
+        }
+      ],
+      "contentStatus": "fictional"
+    }
+  ]
+}
