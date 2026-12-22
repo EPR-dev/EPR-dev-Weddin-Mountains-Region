@@ -1,0 +1,37 @@
+{
+  "contentStatus": "fictional",
+  "locations": [
+    {
+      "id": "cedar-lookout",
+      "name": "Cedar Lookout",
+      "category": "attraction",
+      "description": "Fictional lookout. No coordinates are supplied.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      }
+    },
+    {
+      "id": "ranges-bakehouse",
+      "name": "Ranges Bakehouse",
+      "category": "food",
+      "description": "Fictional bakery used as an illustrative listing.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "yes",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown",
+        "pathSurface": "Fictional firm surface",
+        "seating": "Fictional seats near the counter"
+      }
+    }
+  ]
+}

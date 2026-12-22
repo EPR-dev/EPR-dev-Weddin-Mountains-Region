@@ -1,0 +1,22 @@
+:root {
+  --ll-colour-background: #f4f1ea;
+  --ll-colour-surface: #fffcf7;
+  --ll-colour-text: #1e2430;
+  --ll-colour-muted-text: #4e5968;
+  --ll-colour-primary: #1f4e46;
+  --ll-colour-primary-text: #f7f4ee;
+  --ll-colour-secondary: #8d6b3a;
+  --ll-colour-accent: #c4783a;
+  --ll-colour-focus: #0b57d0;
+  --ll-colour-danger: #8c2f2f;
+  --ll-font-heading: Georgia, "Times New Roman", serif;
+  --ll-font-body: system-ui, sans-serif;
+  --ll-radius: 0.5rem;
+  --ll-space-1: 0.25rem;
+  --ll-space-2: 0.5rem;
+  --ll-space-3: 0.75rem;
+  --ll-space-4: 1rem;
+  --ll-space-5: 1.5rem;
+  --ll-space-6: 2rem;
+  --ll-touch-target: 2.75rem;
+}

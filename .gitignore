@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+.vitest
+*.local
+.DS_Store
+.env
+.env.*
+!.env.example
+data-quality-report.json
+health-check-report.json
+qr-output
+dist-festival
+generated-projects

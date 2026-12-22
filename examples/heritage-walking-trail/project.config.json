@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "contentStatus": "fictional",
+  "project": {
+    "name": "Lantern Street Heritage Walk",
+    "clientOrganisation": "Harbourwick Historical Society (fictional)",
+    "type": "heritage-trail",
+    "websiteUrl": "https://example.invalid/lantern-street-heritage-walk",
+    "description": "Fictional self-guided heritage walk used to demonstrate Legend & Layer Core configuration. Not a real place or client.",
+    "region": "Harbourwick (fictional)"
+  },
+  "geography": {
+    "status": "unlocated",
+    "reason": "Fictional demonstration. Coordinates will be added only from a verified dataset."
+  },
+  "languages": {
+    "supported": [
+      "en-AU"
+    ],
+    "default": "en-AU"
+  },
+  "timeZone": "Australia/Sydney",
+  "branding": {
+    "guide": {
+      "title": "Lantern Street brand notes (fictional)",
+      "organisation": "Harbourwick Heritage Trust (fictional)",
+      "version": null,
+      "notes": "Fictional demonstration branding. Not copied from a real organisation."
+    },
+    "logoSrc": "/examples/heritage-walking-trail/logo.svg",
+    "logoAlt": "Lantern Street Heritage Walk fictional logo",
+    "colours": {
+      "background": "#F6F1E7",
+      "surface": "#FFFCF7",
+      "text": "#2B241C",
+      "mutedText": "#5C5348",
+      "primary": "#6B3F2A",
+      "primaryText": "#FFFCF7",
+      "secondary": "#C4A46A",
+      "accent": "#8C6A3F",
+      "focus": "#1F4E79",
+      "danger": "#8C2F2F"
+    },
+    "typography": {
+      "headingFamily": "Georgia, 'Times New Roman', serif",
+      "bodyFamily": "Georgia, 'Times New Roman', serif",
+      "fontStylesheet": null
+    },
+    "radius": "0.25rem"
+  },
+  "contact": {
+    "email": "walks@example.invalid",
+    "phone": null,
+    "address": "Harbourwick visitor desk (fictional)"
+  },
+  "map": {
+    "providerId": "none",
+    "displayName": "No basemap until verified coordinates are supplied",
+    "tileUrl": null,
+    "attributionHtml": null,
+    "attributionRequired": false,
+    "offlineTilesPermitted": false,
+    "developmentOnly": false,
+    "headerPhoto": {
+      "status": "missing",
+      "reason": "No verified photograph has been supplied for this fictional project."
+    }
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "trail",
+      "label": "Walk",
+      "href": "/trails"
+    },
+    {
+      "id": "passport",
+      "label": "Passport",
+      "href": "/passport"
+    },
+    {
+      "id": "places",
+      "label": "Places",
+      "href": "/places"
+    },
+    {
+      "id": "favourites",
+      "label": "Favourites",
+      "href": "/favourites"
+    },
+    {
+      "id": "offline",
+      "label": "Offline",
+      "href": "/offline"
+    }
+  ],
+  "features": {
+    "interactiveMap": false,
+    "locationDirectory": true,
+    "categoryFilters": true,
+    "gpsLocation": false,
+    "search": true,
+    "digitalPassport": true,
+    "walkingTrails": true,
+    "drivingTrails": false,
+    "events": false,
+    "workshops": false,
+    "itineraryBuilder": false,
+    "qrCodes": true,
+    "offlineDownloads": true,
+    "storytelling": true,
+    "analytics": false,
+    "multilingual": false,
+    "externalBookingLinks": false,
+    "favourites": true,
+    "accessibilityFilters": true
+  },
+  "analytics": {
+    "enabled": false,
+    "providerId": "none"
+  },
+  "offline": {
+    "enabled": true,
+    "cacheAppShell": true,
+    "allowBasemapDownload": false
+  },
+  "privacy": {
+    "collectPersonalInformation": false,
+    "requireAccount": false,
+    "storePreciseVisitorLocation": false
+  },
+  "publication": {
+    "authorised": true
+  },
+  "search": {
+    "title": "Lantern Street Heritage Walk (fictional)",
+    "description": "Illustrative heritage walk configuration for Legend & Layer Core."
+  },
+  "social": {
+    "title": "Lantern Street Heritage Walk (fictional)",
+    "description": "Fictional demonstration of a heritage walking trail configuration.",
+    "imageSrc": null
+  },
+  "accessibility": {
+    "statement": "This fictional demonstration aims to support keyboard and screen-reader use. It is not a certified accessibility audit.",
+    "contactEmail": "walks@example.invalid"
+  },
+  "data": {
+    "locations": "data/locations.json",
+    "trails": "data/trails.json",
+    "events": "data/events.json",
+    "passport": "data/passport.json"
+  }
+}

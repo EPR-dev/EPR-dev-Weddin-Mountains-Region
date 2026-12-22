@@ -1,0 +1,34 @@
+{
+  "contentStatus": "fictional",
+  "trails": [
+    {
+      "id": "lantern-street-walk",
+      "name": "Lantern Street Walk",
+      "description": "Fictional ordered heritage walk. No route geometry is supplied.",
+      "travelMode": "walking",
+      "geometryStatus": "unlocated",
+      "stopOrder": "ordered",
+      "stops": [
+        {
+          "locationId": "lantern-street-hall",
+          "sequence": 1
+        },
+        {
+          "locationId": "harbourwick-clock",
+          "sequence": 2
+        }
+      ],
+      "distance": {
+        "value": 1.2,
+        "unit": "km",
+        "source": "supplied"
+      },
+      "duration": {
+        "value": 45,
+        "unit": "minutes",
+        "source": "supplied"
+      },
+      "contentStatus": "fictional"
+    }
+  ]
+}

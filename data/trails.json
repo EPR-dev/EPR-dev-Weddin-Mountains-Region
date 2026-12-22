@@ -1,0 +1,110 @@
+{
+  "contentStatus": "client-supplied",
+  "trails": [
+    {
+      "id": "grenfell-town-walk",
+      "name": "Grenfell Town Walk",
+      "description": "Self-guided town walk of Grenfell's historic buildings, printed on pages 22-23 of the 2023 visitor guide. The walk starts at the Grenfell Visitor Information Centre on Main Street and ends with a view of the historic Railway Station. No route geometry is supplied. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
+      "travelMode": "walking",
+      "geometryStatus": "unlocated",
+      "stopOrder": "ordered",
+      "stops": [
+        {
+          "locationId": "grenfell-visitor-information-centre",
+          "sequence": 1
+        },
+        {
+          "locationId": "henry-lawson-bench-seat-statue",
+          "sequence": 2
+        },
+        {
+          "locationId": "old-butcher-shop-schweitzer-lane",
+          "sequence": 3
+        },
+        {
+          "locationId": "uniting-church-grenfell",
+          "sequence": 4
+        },
+        {
+          "locationId": "grenfell-court-house",
+          "sequence": 5
+        },
+        {
+          "locationId": "white-mile-marker-church-street",
+          "sequence": 6
+        },
+        {
+          "locationId": "anglican-church-grenfell",
+          "sequence": 7
+        },
+        {
+          "locationId": "grenfell-post-shop",
+          "sequence": 8
+        },
+        {
+          "locationId": "pah-i-association-office",
+          "sequence": 9
+        },
+        {
+          "locationId": "grenfell-fire-station",
+          "sequence": 10
+        },
+        {
+          "locationId": "grenfell-museum-historical-society",
+          "sequence": 11
+        },
+        {
+          "locationId": "grenfell-cenotaph",
+          "sequence": 12
+        },
+        {
+          "locationId": "george-street-grenfell",
+          "sequence": 13
+        },
+        {
+          "locationId": "miners-cottage-92-george-street",
+          "sequence": 14
+        },
+        {
+          "locationId": "oddfellows-hall-grenfell",
+          "sequence": 15
+        },
+        {
+          "locationId": "tattersalls-turf-hotel",
+          "sequence": 16
+        },
+        {
+          "locationId": "bank-of-nsw-grenfell",
+          "sequence": 17
+        },
+        {
+          "locationId": "salvation-army-citadel",
+          "sequence": 18
+        },
+        {
+          "locationId": "band-hall-grenfell",
+          "sequence": 19
+        },
+        {
+          "locationId": "old-railway-hotel-stables",
+          "sequence": 20
+        },
+        {
+          "locationId": "cordial-factory-grenfell",
+          "sequence": 21
+        },
+        {
+          "locationId": "railway-hotel",
+          "sequence": 22
+        },
+        {
+          "locationId": "historic-railway-station",
+          "sequence": 23
+        }
+      ],
+      "startLocationId": "grenfell-visitor-information-centre",
+      "endLocationId": "historic-railway-station",
+      "contentStatus": "client-supplied"
+    }
+  ]
+}

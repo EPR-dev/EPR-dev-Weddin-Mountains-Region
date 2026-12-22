@@ -1,0 +1,21 @@
+{
+  "contentStatus": "fictional",
+  "campaigns": [
+    {
+      "id": "saltmarsh-discovery",
+      "name": "Saltmarsh discovery stamps",
+      "description": "Fictional conservation passport.",
+      "storage": "local",
+      "allowManualStamps": false,
+      "stamps": [
+        {
+          "id": "stamp-hide",
+          "name": "Hide stamp",
+          "method": "qr",
+          "qrSlug": "saltmarsh-hide"
+        }
+      ],
+      "contentStatus": "fictional"
+    }
+  ]
+}

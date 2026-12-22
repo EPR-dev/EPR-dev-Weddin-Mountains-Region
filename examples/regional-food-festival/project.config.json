@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "contentStatus": "fictional",
+  "project": {
+    "name": "Millbrook Harvest Table Festival",
+    "clientOrganisation": "Millbrook Produce Collective (fictional)",
+    "type": "festival",
+    "websiteUrl": "https://example.invalid/millbrook-harvest-table",
+    "description": "Fictional regional food festival used to demonstrate Legend & Layer Core configuration. Not a real event or client.",
+    "region": "Millbrook district (fictional)"
+  },
+  "geography": {
+    "status": "unlocated",
+    "reason": "Fictional demonstration. Coordinates will be added only from a verified dataset."
+  },
+  "languages": {
+    "supported": [
+      "en-AU"
+    ],
+    "default": "en-AU"
+  },
+  "timeZone": "Australia/Sydney",
+  "branding": {
+    "guide": {
+      "title": "Millbrook festival brand notes (fictional)",
+      "organisation": "Millbrook Harvest Committee (fictional)",
+      "version": null,
+      "notes": "Fictional demonstration branding. Not copied from a real organisation."
+    },
+    "logoSrc": "/examples/regional-food-festival/logo.svg",
+    "logoAlt": "Millbrook Harvest Table Festival fictional logo",
+    "colours": {
+      "background": "#FFF8F1",
+      "surface": "#FFFFFF",
+      "text": "#2A1C14",
+      "mutedText": "#6A5346",
+      "primary": "#9C3B1E",
+      "primaryText": "#FFFFFF",
+      "secondary": "#F3D27A",
+      "accent": "#E0A100",
+      "focus": "#1F4E79",
+      "danger": "#8C2F2F"
+    },
+    "typography": {
+      "headingFamily": "Palatino, 'Palatino Linotype', serif",
+      "bodyFamily": "system-ui, sans-serif",
+      "fontStylesheet": null
+    },
+    "radius": "0.75rem"
+  },
+  "contact": {
+    "email": "festival@example.invalid",
+    "phone": null,
+    "address": "Millbrook showground office (fictional)"
+  },
+  "map": {
+    "providerId": "none",
+    "displayName": "No basemap until verified coordinates are supplied",
+    "tileUrl": null,
+    "attributionHtml": null,
+    "attributionRequired": false,
+    "offlineTilesPermitted": false,
+    "developmentOnly": false,
+    "headerPhoto": {
+      "status": "missing",
+      "reason": "No verified photograph has been supplied for this fictional project."
+    }
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "events",
+      "label": "Program",
+      "href": "/events"
+    },
+    {
+      "id": "places",
+      "label": "Stalls",
+      "href": "/places"
+    },
+    {
+      "id": "passport",
+      "label": "Passport",
+      "href": "/passport"
+    },
+    {
+      "id": "favourites",
+      "label": "Favourites",
+      "href": "/favourites"
+    }
+  ],
+  "features": {
+    "interactiveMap": false,
+    "locationDirectory": true,
+    "categoryFilters": true,
+    "gpsLocation": false,
+    "search": true,
+    "digitalPassport": true,
+    "walkingTrails": false,
+    "drivingTrails": false,
+    "events": true,
+    "workshops": true,
+    "itineraryBuilder": false,
+    "qrCodes": true,
+    "offlineDownloads": false,
+    "storytelling": false,
+    "analytics": false,
+    "multilingual": false,
+    "externalBookingLinks": true,
+    "favourites": true,
+    "accessibilityFilters": true
+  },
+  "analytics": {
+    "enabled": false,
+    "providerId": "none"
+  },
+  "offline": {
+    "enabled": false,
+    "cacheAppShell": true,
+    "allowBasemapDownload": false
+  },
+  "privacy": {
+    "collectPersonalInformation": false,
+    "requireAccount": false,
+    "storePreciseVisitorLocation": false
+  },
+  "publication": {
+    "authorised": true
+  },
+  "search": {
+    "title": "Millbrook Harvest Table Festival (fictional)",
+    "description": "Illustrative food festival configuration for Legend & Layer Core."
+  },
+  "social": {
+    "title": "Millbrook Harvest Table Festival (fictional)",
+    "description": "Fictional demonstration of a regional food festival configuration.",
+    "imageSrc": null
+  },
+  "accessibility": {
+    "statement": "This fictional demonstration aims to support keyboard and screen-reader use. It is not a certified accessibility audit.",
+    "contactEmail": "festival@example.invalid"
+  },
+  "data": {
+    "locations": "data/locations.json",
+    "trails": "data/trails.json",
+    "events": "data/events.json",
+    "passport": "data/passport.json"
+  }
+}

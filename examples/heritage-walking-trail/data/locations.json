@@ -1,0 +1,35 @@
+{
+  "contentStatus": "fictional",
+  "locations": [
+    {
+      "id": "lantern-street-hall",
+      "name": "Lantern Street Hall",
+      "category": "heritage",
+      "description": "Fictional hall used as an illustrative walk stop.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      }
+    },
+    {
+      "id": "harbourwick-clock",
+      "name": "Harbourwick Clock",
+      "category": "heritage",
+      "description": "Fictional clock tower used as an illustrative walk stop.",
+      "geometryStatus": "unlocated",
+      "lastUpdated": "2026-12-21",
+      "contentStatus": "fictional",
+      "passportEligible": true,
+      "accessibility": {
+        "wheelchairAccess": "unknown",
+        "accessibleParking": "unknown",
+        "accessibleToilets": "unknown"
+      }
+    }
+  ]
+}
