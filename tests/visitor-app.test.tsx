@@ -64,10 +64,14 @@ describe("visitor app", () => {
         .length,
     ).toBeGreaterThan(0);
     expect(screen.getByText(/112 place pins from Google Maps/i)).toBeInTheDocument();
-    expect(screen.getByText("Pin key")).toBeInTheDocument();
-    const legend = screen.getByLabelText("Pin categories");
-    expect(within(legend).getByText("food")).toBeInTheDocument();
-    expect(within(legend).queryByText("region")).not.toBeInTheDocument();
+    expect(screen.getByRole("group", { name: "Towns" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Grenfell" })).toBeInTheDocument();
+    const categories = screen.getByRole("group", { name: "Categories" });
+    expect(within(categories).getByRole("button", { name: "food" })).toBeInTheDocument();
+    expect(within(categories).getByRole("button", { name: "region" })).toBeInTheDocument();
+    expect(screen.queryByText("Pin key")).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Zoom in" })).toBeInTheDocument();
+    expect(screen.getByText(/Map data © Google/)).toBeInTheDocument();
     expect(
       screen.queryByText(/VITE_GOOGLE_MAPS_KEY/i),
     ).not.toBeInTheDocument();
@@ -85,8 +89,15 @@ describe("visitor app", () => {
     expect(screen.getByText(/2 place pins from Google Maps/i)).toBeInTheDocument();
 
     await user.clear(screen.getByLabelText("Search places"));
-    await user.click(screen.getByLabelText("food"));
+    await user.click(screen.getByRole("button", { name: "food" }));
     expect(screen.getByText(/15 place pins from Google Maps/i)).toBeInTheDocument();
+    expect(
+      screen.queryByRole("link", { name: "Grenfell Museum & Historical Society" }),
+    ).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "All" }));
+    await user.click(screen.getByRole("button", { name: "Bimbi" }));
+    expect(screen.getByRole("link", { name: "Bimbi" })).toBeInTheDocument();
     expect(
       screen.queryByRole("link", { name: "Grenfell Museum & Historical Society" }),
     ).not.toBeInTheDocument();
@@ -97,7 +108,7 @@ describe("visitor app", () => {
     window.history.pushState({}, "", "/places");
     renderVisitor();
 
-    await user.click(screen.getByLabelText("food"));
+    await user.click(screen.getByRole("button", { name: "food" }));
     expect(screen.getByRole("link", { name: "Ranges Bakehouse" })).toBeInTheDocument();
     expect(screen.queryByRole("link", { name: "Cedar Lookout" })).not.toBeInTheDocument();
   });

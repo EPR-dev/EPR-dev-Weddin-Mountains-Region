@@ -3,7 +3,7 @@
 Phase 6 is a commercial-readiness checkpoint. The following limitations are known and accepted for this phase.
 
 - The four example projects stay unlocated. Interactive maps stay disabled.
-- The Weddin dashboard shows a regional Google base map. Place pins use Google Maps lookup coordinates. Unmatched listings stay off the map. Each category has its own pin colour and emoji. Search and category filters limit which pins appear.
+- The Weddin dashboard shows a regional Google base map beside a paper guide. Place pins use Google Maps lookup coordinates. Unmatched listings stay off the map. Each category has its own pin colour and emoji. Search, category chips, and town chips limit which pins appear. Overlapping pins cluster at regional zoom.
 - No Google Maps API key is stored in this repository. The official Maps Embed API needs `VITE_GOOGLE_MAPS_KEY`.
 - Trail pages list stops only and never draw a route.
 - Passport progress, favourites, and trail-stop markers stay in `localStorage`.

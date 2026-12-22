@@ -17,6 +17,11 @@ function latToMercatorY(latitude: number): number {
   return 0.5 - Math.log((1 + sin) / (1 - sin)) / (4 * Math.PI);
 }
 
+function mercatorYToLat(mercatorY: number): number {
+  const n = Math.PI - 2 * Math.PI * mercatorY;
+  return (180 / Math.PI) * Math.atan(0.5 * (Math.exp(n) - Math.exp(-n)));
+}
+
 export function projectToPixel(
   latitude: number,
   longitude: number,
@@ -32,6 +37,24 @@ export function projectToPixel(
   return {
     x: width / 2 + (x - centreX),
     y: height / 2 + (y - centreY),
+  };
+}
+
+export function pixelToLatLng(
+  x: number,
+  y: number,
+  camera: MapCamera,
+  width: number,
+  height: number,
+): { latitude: number; longitude: number } {
+  const scale = TILE_SIZE * 2 ** camera.zoom;
+  const centreX = ((camera.longitude + 180) / 360) * scale;
+  const centreY = latToMercatorY(camera.latitude) * scale;
+  const worldX = centreX + (x - width / 2);
+  const worldY = centreY + (y - height / 2);
+  return {
+    longitude: (worldX / scale) * 360 - 180,
+    latitude: mercatorYToLat(worldY / scale),
   };
 }
 

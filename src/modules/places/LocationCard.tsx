@@ -3,6 +3,7 @@ import { locationPath } from "./filter-locations.ts";
 
 type LocationCardProps = {
   location: LocationRecord;
+  town?: string | null;
   selected: boolean;
   favourite?: boolean;
   onSelect: (id: string) => void;
@@ -11,6 +12,7 @@ type LocationCardProps = {
 
 export function LocationCard({
   location,
+  town = null,
   selected,
   favourite = false,
   onSelect,
@@ -29,7 +31,9 @@ export function LocationCard({
           {location.name}
         </a>
       </h3>
-      <p className="muted">{location.category}</p>
+      <p className="muted">
+        {town ? `${town} · ${location.category}` : location.category}
+      </p>
       <p>{location.description}</p>
       {location.geometryStatus === "unlocated" ? (
         <p className="muted">No verified coordinates are supplied for this place.</p>

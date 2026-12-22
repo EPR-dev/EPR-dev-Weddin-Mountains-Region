@@ -1,11 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { LocationRecord } from "../../config/location-schema.ts";
 import type { ProjectConfig } from "../../config/schema.ts";
-import {
-  categoryPinIconUrl,
-  categoryPinLegend,
-  categoryPinStyle,
-} from "./category-pins.ts";
+import { categoryPinIconUrl, categoryPinStyle } from "./category-pins.ts";
+import { clusterProjectedPins, clusterRadiusForZoom } from "./cluster-pins.ts";
 import {
   googleMapsEmbedUrl,
   googleMapsOpenUrl,
@@ -13,6 +10,7 @@ import {
 } from "./google-maps.ts";
 import {
   isOnScreen,
+  pixelToLatLng,
   projectToPixel,
   type MapCamera,
 } from "./google-projection.ts";
@@ -20,7 +18,6 @@ import {
 type GoogleRegionalMapProps = {
   config: ProjectConfig;
   locations: LocationRecord[];
-  legendCategories: string[];
   selectedId: string | null;
   onSelect: (id: string) => void;
 };
@@ -82,17 +79,12 @@ function verifiedPins(locations: LocationRecord[]): LocationRecord[] {
 export function GoogleRegionalMap({
   config,
   locations,
-  legendCategories,
   selectedId,
   onSelect,
 }: GoogleRegionalMapProps) {
   const view = config.map.regionalView;
   const apiKey = readGoogleMapsKey();
   const pins = useMemo(() => verifiedPins(locations), [locations]);
-  const legend = useMemo(
-    () => categoryPinLegend(config, legendCategories),
-    [config, legendCategories],
-  );
   const mapNodeRef = useRef<HTMLDivElement | null>(null);
   const stageRef = useRef<HTMLDivElement | null>(null);
   const [camera, setCamera] = useState<MapCamera | null>(
@@ -190,6 +182,40 @@ export function GoogleRegionalMap({
   const openUrl = googleMapsOpenUrl(view);
   const useJsMap = Boolean(apiKey) && !jsFailed;
   const showProjectedPins = !useJsMap && stageSize.width > 0 && stageSize.height > 0;
+  const projected = showProjectedPins
+    ? pins.flatMap((location) => {
+        if (!location.coordinates) {
+          return [];
+        }
+        const point = projectToPixel(
+          location.coordinates.latitude,
+          location.coordinates.longitude,
+          camera,
+          stageSize.width,
+          stageSize.height,
+        );
+        if (!isOnScreen(point, stageSize.width, stageSize.height)) {
+          return [];
+        }
+        return [{ id: location.id, x: point.x, y: point.y, location }];
+      })
+    : [];
+  const clusters = clusterProjectedPins(
+    projected.map((pin) => ({ id: pin.id, x: pin.x, y: pin.y })),
+    clusterRadiusForZoom(camera.zoom),
+  );
+  const pinById = new Map(projected.map((pin) => [pin.id, pin]));
+
+  function zoomBy(delta: number) {
+    setCamera((current) =>
+      current
+        ? {
+            ...current,
+            zoom: Math.min(Math.max(current.zoom + delta, 6), 18),
+          }
+        : current,
+    );
+  }
 
   return (
     <section className="google-regional-map" aria-label="Regional map">
@@ -211,74 +237,89 @@ export function GoogleRegionalMap({
             allowFullScreen
           />
         )}
-        {showProjectedPins
-          ? pins.map((location) => {
-              if (!location.coordinates) {
-                return null;
+        {clusters.map((cluster) => {
+          if (cluster.memberIds.length > 1) {
+            return (
+              <button
+                key={cluster.id}
+                type="button"
+                className="google-map-cluster"
+                style={{ left: `${cluster.x}px`, top: `${cluster.y}px` }}
+                aria-label={`${cluster.memberIds.length} places clustered. Zoom in to separate them.`}
+                onClick={() => {
+                  const next = pixelToLatLng(
+                    cluster.x,
+                    cluster.y,
+                    camera,
+                    stageSize.width,
+                    stageSize.height,
+                  );
+                  setCamera({
+                    latitude: next.latitude,
+                    longitude: next.longitude,
+                    zoom: Math.min(camera.zoom + 2, 18),
+                  });
+                }}
+              >
+                {cluster.memberIds.length}
+              </button>
+            );
+          }
+
+          const pin = pinById.get(cluster.memberIds[0] ?? "");
+          if (!pin) {
+            return null;
+          }
+          const style = categoryPinStyle(config, pin.location.category);
+          return (
+            <button
+              key={pin.id}
+              type="button"
+              className={
+                selectedId === pin.location.id
+                  ? "google-map-pin selected"
+                  : "google-map-pin"
               }
-              const point = projectToPixel(
-                location.coordinates.latitude,
-                location.coordinates.longitude,
-                camera,
-                stageSize.width,
-                stageSize.height,
-              );
-              if (!isOnScreen(point, stageSize.width, stageSize.height)) {
-                return null;
-              }
-              const style = categoryPinStyle(config, location.category);
-              return (
-                <button
-                  key={location.id}
-                  type="button"
-                  className={
-                    selectedId === location.id
-                      ? "google-map-pin selected"
-                      : "google-map-pin"
-                  }
-                  data-category={location.category}
-                  style={{
-                    left: `${point.x}px`,
-                    top: `${point.y}px`,
-                    background: style.colour,
-                  }}
-                  aria-label={`${location.name}, ${location.category}`}
-                  onClick={() => {
-                    onSelect(location.id);
-                  }}
-                >
-                  <span className="google-map-pin-emoji" aria-hidden="true">
-                    {style.emoji}
-                  </span>
-                </button>
-              );
-            })
-          : null}
+              data-category={pin.location.category}
+              style={{
+                left: `${pin.x}px`,
+                top: `${pin.y}px`,
+                background: style.colour,
+              }}
+              aria-label={`${pin.location.name}, ${pin.location.category}`}
+              onClick={() => {
+                onSelect(pin.location.id);
+              }}
+            >
+              <span className="google-map-pin-emoji" aria-hidden="true">
+                {style.emoji}
+              </span>
+            </button>
+          );
+        })}
       </div>
-      <div className="map-grade" aria-hidden="true" />
       <div className="google-map-zoom">
         <button
           type="button"
+          aria-label="Zoom in"
           onClick={() => {
-            setCamera((current) =>
-              current ? { ...current, zoom: Math.min(current.zoom + 1, 18) } : current,
-            );
+            zoomBy(1);
           }}
         >
-          Zoom in
+          +
         </button>
         <button
           type="button"
+          aria-label="Zoom out"
           onClick={() => {
-            setCamera((current) =>
-              current ? { ...current, zoom: Math.max(current.zoom - 1, 6) } : current,
-            );
+            zoomBy(-1);
           }}
         >
-          Zoom out
+          −
         </button>
         <button
           type="button"
+          className="google-map-reset"
           onClick={() => {
             setCamera({
               latitude: view.latitude,
@@ -287,30 +328,9 @@ export function GoogleRegionalMap({
             });
           }}
         >
-          Reset map view
+          Reset
         </button>
       </div>
-      <div className="map-overlay-notes">
-      <details
-        className="map-pin-legend"
-        open={typeof window === "undefined" || window.innerWidth > 640}
-      >
-        <summary>Pin key</summary>
-        <ul aria-label="Pin categories">
-          {legend.map((item) => (
-            <li key={item.category}>
-              <span
-                className="map-pin-legend-swatch"
-                style={{ background: item.colour }}
-                aria-hidden="true"
-              >
-                {item.emoji}
-              </span>
-              {item.category}
-            </li>
-          ))}
-        </ul>
-      </details>
       <p className="map-caption">
         {pins.length} place pin{pins.length === 1 ? "" : "s"} from Google Maps.{" "}
         <a href={openUrl} rel="noreferrer">
@@ -324,7 +344,6 @@ export function GoogleRegionalMap({
           ? " The Maps JavaScript API did not load, so the embed map is shown instead."
           : null}
       </p>
-      </div>
     </section>
   );
 }

@@ -41,6 +41,7 @@ import {
   trailJsonLd,
 } from "../modules/discoverability/structured-data.ts";
 import { OfflinePage } from "../modules/offline/OfflinePage.tsx";
+import { categoryPinStyle } from "../modules/map/category-pins.ts";
 import {
   filterLocations,
   uniqueCategories,
@@ -48,6 +49,10 @@ import {
 } from "../modules/places/filter-locations.ts";
 import { LocationCard } from "../modules/places/LocationCard.tsx";
 import { LocationDetail } from "../modules/places/LocationDetail.tsx";
+import {
+  locationTown,
+  townsPresentInListings,
+} from "../modules/places/location-town.ts";
 import { TrailDetail, TrailList } from "../modules/trails/TrailPages.tsx";
 import {
   markTrailStop,
@@ -78,9 +83,11 @@ export function VisitorApp({
   const [pathname, setPathname] = useState(window.location.pathname);
   const [query, setQuery] = useState("");
   const [categories, setCategories] = useState<string[]>([]);
+  const [towns, setTowns] = useState<string[]>([]);
   const [accessFilters, setAccessFilters] = useState<AccessFilter[]>([]);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [navOpen, setNavOpen] = useState(false);
+  const [mapExpanded, setMapExpanded] = useState(false);
   const [eventDay, setEventDay] = useState("");
   const [favouriteIds, setFavouriteIds] = useState<string[]>(() =>
     readFavourites(projectKey),
@@ -111,10 +118,21 @@ export function VisitorApp({
         query,
         categories,
         access: accessFilters,
+        towns,
+        guideTowns: config.map.guideTowns,
       }),
-    [accessFilters, categories, locations.locations, query],
+    [accessFilters, categories, config.map.guideTowns, locations.locations, query, towns],
   );
   const availableCategories = uniqueCategories(locations.locations);
+  const availableTowns = townsPresentInListings(
+    locations.locations,
+    config.map.guideTowns ?? [],
+  );
+  const filtersActive =
+    query.trim().length > 0 ||
+    categories.length > 0 ||
+    towns.length > 0 ||
+    accessFilters.length > 0;
   const unavailable = mapUnavailableReason(config);
   const regionalGoogleMap = hasRegionalGoogleMap(config);
   const demonstration =
@@ -209,21 +227,15 @@ export function VisitorApp({
       <a className="skip-link" href="#main">
         Skip to content
       </a>
-      <div className={regionalGoogleMap ? "app-shell map-backed" : "app-shell"}>
-        {regionalGoogleMap ? (
-          <GoogleRegionalMap
-            config={config}
-            locations={filtered}
-            legendCategories={uniqueCategories(
-              locations.locations.filter(
-                (location) =>
-                  location.geometryStatus === "verified" && location.coordinates,
-              ),
-            )}
-            selectedId={selectedId}
-            onSelect={openLocation}
-          />
-        ) : null}
+      <div
+        className={
+          regionalGoogleMap
+            ? mapExpanded
+              ? "app-shell map-backed map-expanded"
+              : "app-shell map-backed"
+            : "app-shell"
+        }
+      >
         <header className="site-header">
           <div className="brand-lockup">
             <img
@@ -232,10 +244,32 @@ export function VisitorApp({
               alt={config.branding.logoAlt}
             />
             <div>
-              <p className="muted">{config.project.clientOrganisation}</p>
+              <p className="brand-organisation">{config.project.clientOrganisation}</p>
               <h1>{config.project.name}</h1>
             </div>
           </div>
+          {regionalGoogleMap ? (
+            <div className="viewport-toggle" role="group" aria-label="Map size">
+              <button
+                type="button"
+                aria-pressed={mapExpanded}
+                onClick={() => {
+                  setMapExpanded(true);
+                }}
+              >
+                Map
+              </button>
+              <button
+                type="button"
+                aria-pressed={!mapExpanded}
+                onClick={() => {
+                  setMapExpanded(false);
+                }}
+              >
+                List
+              </button>
+            </div>
+          ) : null}
           <button
             type="button"
             className="nav-toggle"
@@ -284,7 +318,12 @@ export function VisitorApp({
           </nav>
         </header>
 
-        <main id="main" tabIndex={-1}>
+        <div className={regionalGoogleMap ? "guide-map-layout" : undefined}>
+        <main
+          id="main"
+          tabIndex={-1}
+          className={regionalGoogleMap ? "guide-panel" : undefined}
+        >
           {demonstration ? (
             <p className="banner" role="status">
               Demonstration content is {config.contentStatus}. This is not a real
@@ -300,6 +339,7 @@ export function VisitorApp({
               <StructuredData data={locationJsonLd(config, selectedLocation)} />
               <LocationDetail
                 location={selectedLocation}
+                town={locationTown(selectedLocation, config.map.guideTowns ?? [])}
                 favourite={favouriteIds.includes(selectedLocation.id)}
                 onNavigate={navigate}
                 onToggleFavourite={
@@ -554,9 +594,97 @@ export function VisitorApp({
 
           {showDirectory ? (
             <>
-              <section className="card" aria-labelledby="find-heading">
+              <section className="guide-finder" aria-labelledby="find-heading">
                 <h2 id="find-heading">Find a place</h2>
                 <p>{config.project.description}</p>
+                {availableTowns.length > 0 ? (
+                  <div className="chip-row" role="group" aria-label="Towns">
+                    <button
+                      type="button"
+                      className={towns.length === 0 ? "filter-chip selected" : "filter-chip"}
+                      aria-pressed={towns.length === 0}
+                      onClick={() => {
+                        setTowns([]);
+                      }}
+                    >
+                      All towns
+                    </button>
+                    {availableTowns.map((town) => (
+                      <button
+                        key={town}
+                        type="button"
+                        className={
+                          towns.includes(town) ? "filter-chip selected" : "filter-chip"
+                        }
+                        aria-pressed={towns.includes(town)}
+                        aria-label={town}
+                        onClick={() => {
+                          setTowns((current) =>
+                            current.includes(town)
+                              ? current.filter((value) => value !== town)
+                              : [...current, town],
+                          );
+                        }}
+                      >
+                        {town}
+                      </button>
+                    ))}
+                  </div>
+                ) : null}
+                {config.features.categoryFilters ? (
+                  <div className="chip-row" role="group" aria-label="Categories">
+                    <button
+                      type="button"
+                      className={
+                        categories.length === 0 ? "filter-chip selected" : "filter-chip"
+                      }
+                      aria-pressed={categories.length === 0}
+                      onClick={() => {
+                        setCategories([]);
+                      }}
+                    >
+                      All
+                    </button>
+                    {availableCategories.map((category) => {
+                      const style = categoryPinStyle(config, category);
+                      const selected = categories.includes(category);
+                      return (
+                        <button
+                          key={category}
+                          type="button"
+                          className={selected ? "filter-chip selected" : "filter-chip"}
+                          aria-pressed={selected}
+                          aria-label={category}
+                          style={
+                            selected
+                              ? {
+                                  background: style.colour,
+                                  borderColor: style.colour,
+                                  color: "#fff",
+                                }
+                              : { borderColor: style.colour }
+                          }
+                          onClick={() => {
+                            setCategories((current) =>
+                              current.includes(category)
+                                ? current.filter((value) => value !== category)
+                                : [...current, category],
+                            );
+                          }}
+                        >
+                          <span
+                            className="filter-chip-swatch"
+                            style={{ background: style.colour }}
+                            aria-hidden="true"
+                          >
+                            {style.emoji}
+                          </span>
+                          {category}
+                        </button>
+                      );
+                    })}
+                  </div>
+                ) : null}
                 {config.features.search ? (
                   <p>
                     <label htmlFor="place-search">Search places</label>
@@ -569,27 +697,6 @@ export function VisitorApp({
                       }}
                     />
                   </p>
-                ) : null}
-                {config.features.categoryFilters ? (
-                  <fieldset>
-                    <legend>Categories</legend>
-                    {availableCategories.map((category) => (
-                      <label key={category} className="filter-option">
-                        <input
-                          type="checkbox"
-                          checked={categories.includes(category)}
-                          onChange={(event) => {
-                            setCategories((current) =>
-                              event.target.checked
-                                ? [...current, category]
-                                : current.filter((value) => value !== category),
-                            );
-                          }}
-                        />
-                        {category}
-                      </label>
-                    ))}
-                  </fieldset>
                 ) : null}
                 {config.features.accessibilityFilters ? (
                   <fieldset>
@@ -621,18 +728,33 @@ export function VisitorApp({
                     </p>
                   </fieldset>
                 ) : null}
+                {filtersActive ? (
+                  <p>
+                    <button
+                      type="button"
+                      className="text-button"
+                      onClick={() => {
+                        setQuery("");
+                        setCategories([]);
+                        setTowns([]);
+                        setAccessFilters([]);
+                      }}
+                    >
+                      Clear filters
+                    </button>
+                  </p>
+                ) : null}
+                {regionalGoogleMap ? (
+                  <p className="muted">
+                    Place pins use coordinates returned by Google Maps. Each
+                    category chip is also the pin key. Search, town chips, and
+                    category chips change which pins appear. Listings that could
+                    not be matched stay off the map.
+                  </p>
+                ) : null}
               </section>
 
-              {regionalGoogleMap ? (
-                <section className="mapping-area" aria-label="Mapping">
-                  <p className="banner" role="status">
-                    Place pins use coordinates returned by Google Maps. Each
-                    category has its own colour and emoji. Search and category
-                    filters change which pins appear. Listings that could not
-                    be matched stay off the map.
-                  </p>
-                </section>
-              ) : (
+              {regionalGoogleMap ? null : (
                 <section className="mapping-area" aria-label="Mapping">
                   <MapPhotoHeader photo={config.map.headerPhoto} />
                   {unavailable ? (
@@ -666,6 +788,7 @@ export function VisitorApp({
                       <LocationCard
                         key={location.id}
                         location={location}
+                        town={locationTown(location, config.map.guideTowns ?? [])}
                         selected={selectedId === location.id}
                         favourite={favouriteIds.includes(location.id)}
                         onSelect={openLocation}
@@ -688,6 +811,15 @@ export function VisitorApp({
             </section>
           ) : null}
         </main>
+        {regionalGoogleMap ? (
+          <GoogleRegionalMap
+            config={config}
+            locations={filtered}
+            selectedId={selectedId}
+            onSelect={openLocation}
+          />
+        ) : null}
+        </div>
       </div>
     </>
   );

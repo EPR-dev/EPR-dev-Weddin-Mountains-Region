@@ -222,6 +222,7 @@ export const projectConfigSchema = z
           }),
         )
         .optional(),
+      guideTowns: z.array(z.string().min(1)).optional(),
       headerPhoto: z.discriminatedUnion("status", [
         z.strictObject({
           status: z.literal("supplied"),

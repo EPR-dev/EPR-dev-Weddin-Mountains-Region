@@ -3,6 +3,7 @@ import { accessLabel } from "../accessibility/access-label.ts";
 
 type LocationDetailProps = {
   location: LocationRecord;
+  town?: string | null;
   favourite?: boolean;
   onNavigate: (path: string) => void;
   onToggleFavourite?: (id: string) => void;
@@ -10,12 +11,13 @@ type LocationDetailProps = {
 
 export function LocationDetail({
   location,
+  town = null,
   favourite = false,
   onNavigate,
   onToggleFavourite,
 }: LocationDetailProps) {
   return (
-    <article className="card">
+    <article className="card place-detail">
       <p>
         <a
           href="/places"
@@ -28,6 +30,9 @@ export function LocationDetail({
         </a>
       </p>
       <h2>{location.name}</h2>
+      <p className="place-meta">
+        {town ? `${town} · ${location.category}` : location.category}
+      </p>
       {location.contentStatus === "fictional" ||
       location.contentStatus === "illustrative" ? (
         <p className="banner" role="status">

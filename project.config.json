@@ -30,8 +30,8 @@
     "logoSrc": "/logo.svg",
     "logoAlt": "Weddin Mountains Region wordmark for this visitor shell",
     "colours": {
-      "background": "#F3F6F2",
-      "surface": "#FFFFFF",
+      "background": "#E7E1D4",
+      "surface": "#F7F3EA",
       "text": "#1C2820",
       "mutedText": "#4E5C52",
       "primary": "#1F5C45",
@@ -42,11 +42,11 @@
       "danger": "#8C2F2F"
     },
     "typography": {
-      "headingFamily": "system-ui, sans-serif",
+      "headingFamily": "Palatino, 'Palatino Linotype', 'Iowan Old Style', Georgia, serif",
       "bodyFamily": "system-ui, sans-serif",
       "fontStylesheet": null
     },
-    "radius": "0.5rem"
+    "radius": "0.125rem"
   },
   "contact": {
     "email": "info@visitweddin.com.au",
@@ -82,6 +82,13 @@
       "shop": { "colour": "#9A3412", "emoji": "🛍️" },
       "village": { "colour": "#365314", "emoji": "🏘️" }
     },
+    "guideTowns": [
+      "Grenfell",
+      "Bimbi",
+      "Caragabal",
+      "Greenethorpe",
+      "Quandialla"
+    ],
     "headerPhoto": {
       "status": "missing",
       "reason": "The visitor guide photographs are copyright and were not supplied as publishable image files for this project."

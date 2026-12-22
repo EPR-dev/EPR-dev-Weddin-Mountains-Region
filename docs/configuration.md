@@ -73,6 +73,7 @@ Rules:
 - Unlocated projects must not invent place coordinates, a bounding box, or route geometry.
 - A regional Google view must cite a published centre. Place markers stay off until coordinates are verified.
 - Optional `map.categoryPins` gives each place category a pin colour and emoji. Search and category filters then limit which pins appear.
+- Optional `map.guideTowns` lists town names that can filter the guide and the map when listings already name those towns.
 - `gpsLocation` may be true only when geography is verified.
 
 ## Feature flags
