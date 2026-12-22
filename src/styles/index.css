@@ -253,6 +253,51 @@ input[type="search"] {
   color: var(--ll-colour-muted-text);
 }
 
+.place-facts {
+  display: grid;
+  gap: var(--ll-space-3);
+  margin: 0 0 var(--ll-space-4);
+}
+
+.place-facts div {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.place-facts dt {
+  color: var(--ll-colour-muted-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.place-facts dd {
+  margin: 0;
+}
+
+.place-access,
+.place-interpretation {
+  margin: 0 0 var(--ll-space-4);
+}
+
+.place-record {
+  margin-top: var(--ll-space-4);
+  color: var(--ll-colour-muted-text);
+  font-size: 0.85rem;
+}
+
+.place-record summary {
+  cursor: pointer;
+  min-height: var(--ll-touch-target);
+  display: flex;
+  align-items: center;
+}
+
+.place-record .detail-list {
+  margin-top: var(--ll-space-3);
+}
+
 .filter-option {
   display: inline-flex;
   align-items: center;

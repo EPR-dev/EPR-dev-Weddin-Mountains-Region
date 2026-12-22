@@ -33,7 +33,10 @@ describe("visitor app", () => {
     expect(
       screen.getByRole("heading", { name: "Ranges Bakehouse" }),
     ).toBeInTheDocument();
-    expect(screen.getByText("Not supplied")).toBeInTheDocument();
+    expect(
+      screen.getByText("Fictional bakery used as an illustrative listing."),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Record details")).toBeInTheDocument();
   });
 
   it("opens a stable deep link without using the map", () => {
