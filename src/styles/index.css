@@ -429,8 +429,10 @@ textarea {
 .map-backed .google-map-pin {
   position: absolute;
   z-index: 5;
-  width: 1.35rem;
-  height: 1.35rem;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
   margin: 0;
   padding: 0;
   border: 2px solid #fff;
@@ -440,9 +442,16 @@ textarea {
   box-shadow: 0 1px 4px color-mix(in srgb, var(--ll-colour-text) 35%, transparent);
 }
 
+.map-backed .google-map-pin-emoji {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1;
+  transform: rotate(45deg);
+}
+
 .map-backed .google-map-pin.selected {
-  background: var(--ll-colour-accent);
   outline: 3px solid var(--ll-colour-focus);
+  z-index: 6;
 }
 
 .map-backed .google-map-zoom {
@@ -484,13 +493,57 @@ textarea {
     );
 }
 
-.map-backed .map-caption {
+.map-backed .map-overlay-notes {
   position: absolute;
   left: var(--ll-space-4);
   top: 7.6rem;
-  right: auto;
   z-index: 7;
-  max-width: min(22rem, calc(100% - 11rem));
+  display: flex;
+  flex-direction: column;
+  gap: var(--ll-space-2);
+  max-width: min(28rem, calc(100% - 11rem));
+}
+
+.map-backed .map-pin-legend {
+  margin: 0;
+  padding: var(--ll-space-2) var(--ll-space-3);
+  border-radius: var(--ll-radius);
+  background: color-mix(in srgb, var(--ll-colour-surface) 92%, transparent);
+  color: var(--ll-colour-text);
+  font-size: 0.75rem;
+}
+
+.map-backed .map-pin-legend summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.map-backed .map-pin-legend ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.55rem;
+  margin: var(--ll-space-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-backed .map-pin-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.map-backed .map-pin-legend-swatch {
+  display: grid;
+  place-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.map-backed .map-caption {
   margin: 0;
   padding: var(--ll-space-2) var(--ll-space-3);
   border-radius: var(--ll-radius);
@@ -544,11 +597,18 @@ textarea {
     right: var(--ll-space-3);
   }
 
-  .map-backed .map-caption {
+  .map-backed .map-overlay-notes {
     left: var(--ll-space-3);
     top: 9.6rem;
-    right: auto;
     max-width: calc(100% - 10.5rem);
+  }
+
+  .map-backed .map-pin-legend[open] ul {
+    max-height: 10rem;
+    overflow: auto;
+  }
+
+  .map-backed .map-caption {
     font-size: 0.78rem;
   }
 

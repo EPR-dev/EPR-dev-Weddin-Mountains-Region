@@ -171,8 +171,16 @@ export function VisitorApp({
         // jsdom does not implement scrollTo.
       }
     }
+    const main = document.getElementById("main");
+    if (main) {
+      main.scrollTop = 0;
+    }
     window.requestAnimationFrame(() => {
       document.getElementById("main")?.focus({ preventScroll: true });
+      const nextMain = document.getElementById("main");
+      if (nextMain) {
+        nextMain.scrollTop = 0;
+      }
       if (typeof window.scrollTo === "function") {
         try {
           window.scrollTo(0, 0);
@@ -205,7 +213,13 @@ export function VisitorApp({
         {regionalGoogleMap ? (
           <GoogleRegionalMap
             config={config}
-            locations={locations.locations}
+            locations={filtered}
+            legendCategories={uniqueCategories(
+              locations.locations.filter(
+                (location) =>
+                  location.geometryStatus === "verified" && location.coordinates,
+              ),
+            )}
             selectedId={selectedId}
             onSelect={openLocation}
           />
@@ -612,9 +626,10 @@ export function VisitorApp({
               {regionalGoogleMap ? (
                 <section className="mapping-area" aria-label="Mapping">
                   <p className="banner" role="status">
-                    Place pins use coordinates returned by Google Maps. Listings
-                    that could not be matched stay off the map. Use search and
-                    the location list to find every place.
+                    Place pins use coordinates returned by Google Maps. Each
+                    category has its own colour and emoji. Search and category
+                    filters change which pins appear. Listings that could not
+                    be matched stay off the map.
                   </p>
                 </section>
               ) : (

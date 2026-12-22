@@ -72,6 +72,7 @@ Rules:
 - `features.interactiveMap` may be true when `geography.status` is `verified`, or when an unlocated project supplies a cited `map.regionalView` for a Google base map.
 - Unlocated projects must not invent place coordinates, a bounding box, or route geometry.
 - A regional Google view must cite a published centre. Place markers stay off until coordinates are verified.
+- Optional `map.categoryPins` gives each place category a pin colour and emoji. Search and category filters then limit which pins appear.
 - `gpsLocation` may be true only when geography is verified.
 
 ## Feature flags

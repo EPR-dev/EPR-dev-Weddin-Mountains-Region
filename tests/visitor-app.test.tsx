@@ -1,4 +1,4 @@
-import { screen } from "@testing-library/react";
+import { screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it } from "vitest";
 import { renderVisitor } from "./helpers/render-visitor.tsx";
@@ -64,11 +64,31 @@ describe("visitor app", () => {
         .length,
     ).toBeGreaterThan(0);
     expect(screen.getByText(/112 place pins from Google Maps/i)).toBeInTheDocument();
+    expect(screen.getByText("Pin key")).toBeInTheDocument();
+    const legend = screen.getByLabelText("Pin categories");
+    expect(within(legend).getByText("food")).toBeInTheDocument();
+    expect(within(legend).queryByText("region")).not.toBeInTheDocument();
     expect(
       screen.queryByText(/VITE_GOOGLE_MAPS_KEY/i),
     ).not.toBeInTheDocument();
     expect(
       screen.queryByText(/not a real client listing/i),
+    ).not.toBeInTheDocument();
+  });
+
+  it("filters Weddin map pins with search and category", async () => {
+    const user = userEvent.setup();
+    window.history.pushState({}, "", "/");
+    renderVisitor("project.config.json");
+
+    await user.type(screen.getByLabelText("Search places"), "Henry Lawson");
+    expect(screen.getByText(/2 place pins from Google Maps/i)).toBeInTheDocument();
+
+    await user.clear(screen.getByLabelText("Search places"));
+    await user.click(screen.getByLabelText("food"));
+    expect(screen.getByText(/15 place pins from Google Maps/i)).toBeInTheDocument();
+    expect(
+      screen.queryByRole("link", { name: "Grenfell Museum & Historical Society" }),
     ).not.toBeInTheDocument();
   });
 

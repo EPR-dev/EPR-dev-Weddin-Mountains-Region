@@ -12,6 +12,8 @@ The Weddin dashboard needs a live Google Maps base map with branding overlaid, i
 - Show a regional Google Maps embed on the Weddin dashboard.
 - Centre the view on the published Weddin Shire coordinates 33°54′S 148°09′E.
 - Add place pins only from confident Google Maps lookups. Leave unmatched listings unlocated.
+- Brand each pin with its category colour and emoji from `map.categoryPins`.
+- Let search and category filters limit which pins appear on the map.
 - Use the official Maps Embed API when `VITE_GOOGLE_MAPS_KEY` is supplied.
 - Do not commit an API key.
 

@@ -213,6 +213,15 @@ export const projectConfigSchema = z
         })
         .nullable()
         .optional(),
+      categoryPins: z
+        .record(
+          z.string().min(1),
+          z.strictObject({
+            colour: hexColourSchema,
+            emoji: z.string().min(1).max(8),
+          }),
+        )
+        .optional(),
       headerPhoto: z.discriminatedUnion("status", [
         z.strictObject({
           status: z.literal("supplied"),

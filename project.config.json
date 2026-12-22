@@ -67,6 +67,21 @@
       "zoom": 10,
       "source": "Centre 33°54′S 148°09′E from Wikipedia, Weddin Shire (https://en.wikipedia.org/wiki/Weddin_Shire) and Grenfell, New South Wales (https://en.wikipedia.org/wiki/Grenfell,_New_South_Wales). Zoom 10 is the regional camera for that published centre so the Weddin Shire extent published by RegionMapper from ABS ASGS Edition 3 (https://regionmapper.com.au/boundaries/lga/weddin: -34.1432° to -33.6137° latitude, 147.5070° to 148.5159° longitude) fits a typical map viewport. Place pins are not taken from these sources."
     },
+    "categoryPins": {
+      "accommodation": { "colour": "#8B3A62", "emoji": "🛏️" },
+      "attraction": { "colour": "#C4783A", "emoji": "⭐" },
+      "day-trip": { "colour": "#1F4E79", "emoji": "🚗" },
+      "experience": { "colour": "#6B4C9A", "emoji": "🎯" },
+      "food": { "colour": "#B45309", "emoji": "🍽️" },
+      "heritage": { "colour": "#7A4E2D", "emoji": "🏛️" },
+      "museum": { "colour": "#3F3A8C", "emoji": "🖼️" },
+      "park": { "colour": "#2F7D32", "emoji": "🌳" },
+      "practical": { "colour": "#0F6E8C", "emoji": "ℹ️" },
+      "region": { "colour": "#1F5C45", "emoji": "🗺️" },
+      "service": { "colour": "#4B5563", "emoji": "🔧" },
+      "shop": { "colour": "#9A3412", "emoji": "🛍️" },
+      "village": { "colour": "#365314", "emoji": "🏘️" }
+    },
     "headerPhoto": {
       "status": "missing",
       "reason": "The visitor guide photographs are copyright and were not supplied as publishable image files for this project."

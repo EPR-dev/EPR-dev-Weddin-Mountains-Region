@@ -2,6 +2,11 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { LocationRecord } from "../../config/location-schema.ts";
 import type { ProjectConfig } from "../../config/schema.ts";
 import {
+  categoryPinIconUrl,
+  categoryPinLegend,
+  categoryPinStyle,
+} from "./category-pins.ts";
+import {
   googleMapsEmbedUrl,
   googleMapsOpenUrl,
   readGoogleMapsKey,
@@ -15,6 +20,7 @@ import {
 type GoogleRegionalMapProps = {
   config: ProjectConfig;
   locations: LocationRecord[];
+  legendCategories: string[];
   selectedId: string | null;
   onSelect: (id: string) => void;
 };
@@ -31,6 +37,8 @@ type GoogleMapsNamespace = {
     addListener: (event: string, handler: () => void) => void;
     setMap: (map: unknown) => void;
   };
+  Size: new (width: number, height: number) => unknown;
+  Point: new (x: number, y: number) => unknown;
 };
 
 declare global {
@@ -74,12 +82,17 @@ function verifiedPins(locations: LocationRecord[]): LocationRecord[] {
 export function GoogleRegionalMap({
   config,
   locations,
+  legendCategories,
   selectedId,
   onSelect,
 }: GoogleRegionalMapProps) {
   const view = config.map.regionalView;
   const apiKey = readGoogleMapsKey();
   const pins = useMemo(() => verifiedPins(locations), [locations]);
+  const legend = useMemo(
+    () => categoryPinLegend(config, legendCategories),
+    [config, legendCategories],
+  );
   const mapNodeRef = useRef<HTMLDivElement | null>(null);
   const stageRef = useRef<HTMLDivElement | null>(null);
   const [camera, setCamera] = useState<MapCamera | null>(
@@ -131,13 +144,19 @@ export function GoogleRegionalMap({
           if (!location.coordinates) {
             continue;
           }
+          const style = categoryPinStyle(config, location.category);
           const marker = new maps.Marker({
             map,
             position: {
               lat: location.coordinates.latitude,
               lng: location.coordinates.longitude,
             },
-            title: location.name,
+            title: `${location.name}, ${location.category}`,
+            icon: {
+              url: categoryPinIconUrl(style),
+              scaledSize: new maps.Size(36, 44),
+              anchor: new maps.Point(18, 44),
+            },
           });
           marker.addListener("click", () => {
             onSelect(location.id);
@@ -158,7 +177,7 @@ export function GoogleRegionalMap({
         marker.setMap(null);
       }
     };
-  }, [apiKey, onSelect, pins, view]);
+  }, [apiKey, config, onSelect, pins, view]);
 
   if (!view || !camera) {
     return null;
@@ -207,6 +226,7 @@ export function GoogleRegionalMap({
               if (!isOnScreen(point, stageSize.width, stageSize.height)) {
                 return null;
               }
+              const style = categoryPinStyle(config, location.category);
               return (
                 <button
                   key={location.id}
@@ -216,12 +236,21 @@ export function GoogleRegionalMap({
                       ? "google-map-pin selected"
                       : "google-map-pin"
                   }
-                  style={{ left: `${point.x}px`, top: `${point.y}px` }}
-                  aria-label={location.name}
+                  data-category={location.category}
+                  style={{
+                    left: `${point.x}px`,
+                    top: `${point.y}px`,
+                    background: style.colour,
+                  }}
+                  aria-label={`${location.name}, ${location.category}`}
                   onClick={() => {
                     onSelect(location.id);
                   }}
-                />
+                >
+                  <span className="google-map-pin-emoji" aria-hidden="true">
+                    {style.emoji}
+                  </span>
+                </button>
               );
             })
           : null}
@@ -261,6 +290,27 @@ export function GoogleRegionalMap({
           Reset map view
         </button>
       </div>
+      <div className="map-overlay-notes">
+      <details
+        className="map-pin-legend"
+        open={typeof window === "undefined" || window.innerWidth > 640}
+      >
+        <summary>Pin key</summary>
+        <ul aria-label="Pin categories">
+          {legend.map((item) => (
+            <li key={item.category}>
+              <span
+                className="map-pin-legend-swatch"
+                style={{ background: item.colour }}
+                aria-hidden="true"
+              >
+                {item.emoji}
+              </span>
+              {item.category}
+            </li>
+          ))}
+        </ul>
+      </details>
       <p className="map-caption">
         {pins.length} place pin{pins.length === 1 ? "" : "s"} from Google Maps.{" "}
         <a href={openUrl} rel="noreferrer">
@@ -274,6 +324,7 @@ export function GoogleRegionalMap({
           ? " The Maps JavaScript API did not load, so the embed map is shown instead."
           : null}
       </p>
+      </div>
     </section>
   );
 }
