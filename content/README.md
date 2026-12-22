@@ -39,7 +39,7 @@ Those sites were used only to name the public project URLs already printed in th
 
 - Event dates: the guide names festivals and months, but not calendar dates or start/end times, so `data/events.json` is empty
 - Passport campaign: the guide does not describe a stamp programme
-- Interactive map: no verified coordinate dataset
+- Place markers: the visitor guide has no coordinates. Pins were added only where a Google Maps lookup returned a confident match. Unmatched listings stay unlocated.
 - Bird-trail stop list: Bimbi is named as Number 13; the other numbered stops are not printed
 - Driving routes: day-trip times are listed, but no route geometry
 - Guide photographs and schematic maps

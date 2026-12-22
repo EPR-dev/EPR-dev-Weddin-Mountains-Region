@@ -107,16 +107,22 @@ export function loadAndValidateProject(configPath: string): LoadedProject {
   }
 
   if (config.features.interactiveMap) {
-    const unverified = locations.locations.filter(
-      (location) => location.geometryStatus !== "verified",
-    );
-    if (unverified.length > 0) {
-      throw new ProjectValidationError(
-        locationsPath,
-        `✖ Interactive map requires verified coordinates. Unlocated locations: ${unverified
-          .map((location) => location.id)
-          .join(", ")}.`,
+    const regionalGoogleView =
+      config.geography.status === "unlocated" &&
+      config.map.providerId === "google-maps" &&
+      Boolean(config.map.regionalView);
+    if (!regionalGoogleView) {
+      const unverified = locations.locations.filter(
+        (location) => location.geometryStatus !== "verified",
       );
+      if (unverified.length > 0) {
+        throw new ProjectValidationError(
+          locationsPath,
+          `✖ Interactive map requires verified coordinates. Unlocated locations: ${unverified
+            .map((location) => location.id)
+            .join(", ")}.`,
+        );
+      }
     }
   }
 

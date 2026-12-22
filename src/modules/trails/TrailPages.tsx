@@ -80,9 +80,12 @@ export function TrailDetail({
         </a>
       </p>
       <h2>{trail.name}</h2>
-      <p className="banner" role="status">
-        This trail is {trail.contentStatus}. It is not a real client route.
-      </p>
+      {trail.contentStatus === "fictional" ||
+      trail.contentStatus === "illustrative" ? (
+        <p className="banner" role="status">
+          This trail is {trail.contentStatus}. It is not a real client route.
+        </p>
+      ) : null}
       <p>{trail.description}</p>
       <p>
         This page lists stops only. It does not draw a route, and it does not

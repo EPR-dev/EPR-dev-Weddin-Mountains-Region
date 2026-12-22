@@ -36,9 +36,21 @@ export function resolveBasemap(config: ProjectConfig): BasemapDefinition | null 
   };
 }
 
+export function hasRegionalGoogleMap(config: ProjectConfig): boolean {
+  return (
+    config.features.interactiveMap &&
+    config.map.providerId === "google-maps" &&
+    Boolean(config.map.regionalView) &&
+    Boolean(config.map.attributionHtml)
+  );
+}
+
 export function mapUnavailableReason(config: ProjectConfig): string | null {
   if (!config.features.interactiveMap) {
     return "The interactive map is turned off for this project. Use the location list to find places.";
+  }
+  if (hasRegionalGoogleMap(config)) {
+    return null;
   }
   if (config.geography.status !== "verified") {
     return "The interactive map is unavailable until verified coordinates are supplied. Use the location list to find places.";

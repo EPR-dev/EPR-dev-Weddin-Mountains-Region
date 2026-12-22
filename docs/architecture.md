@@ -16,7 +16,7 @@ Legend & Layer Core separates framework logic, project configuration, client con
 ```
 src/core                 Application bootstrap, routing helpers, validation errors
 src/components           Shared presentational components, including the visitor shell
-src/modules/map          Leaflet map adapter, clustering, and basemap resolution
+src/modules/map          Leaflet map adapter, Google regional embed, clustering, and basemap resolution
 src/modules/places       Location directory, search, filters, and detail pages
 src/modules/trails       Walking and driving trails, stop lists, local progress
 src/modules/passport     Digital passport, local stamps, export and import

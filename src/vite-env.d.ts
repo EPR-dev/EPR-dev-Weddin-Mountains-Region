@@ -1,5 +1,9 @@
 /// <reference types="vite/client" />
 
+interface ImportMetaEnv {
+  readonly VITE_GOOGLE_MAPS_KEY?: string;
+}
+
 declare module "virtual:project-config" {
   import type { ProjectConfig } from "./config/schema.ts";
   const config: ProjectConfig;

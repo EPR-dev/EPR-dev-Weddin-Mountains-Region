@@ -1,6 +1,8 @@
 # Mapping provider configuration
 
-Maps render only when geography is verified, `features.interactiveMap` is true, and a tile URL plus attribution are configured.
+Leaflet maps render only when geography is verified, `features.interactiveMap` is true, and a tile URL plus attribution are configured.
+
+A regional Google base map may render when `map.providerId` is `google-maps` and `map.regionalView` cites a published centre and zoom. Place pins appear only for listings with verified coordinates.
 
 OpenStreetMap standard tiles are development-only. Their usage policy forbids offline downloads, so the service worker never caches those tiles.
 

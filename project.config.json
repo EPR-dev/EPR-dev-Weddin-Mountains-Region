@@ -6,12 +6,12 @@
     "clientOrganisation": "Weddin Shire Council",
     "type": "tourism-destination",
     "websiteUrl": "https://visitweddin.com.au",
-    "description": "Visitor information for Grenfell, Bimbi, Caragabal, Greenethorpe and Quandialla, imported from the 2023 Weddin Mountains Region Visitor Guide. Places are listed without invented coordinates.",
+    "description": "Visitor information for Grenfell, Bimbi, Caragabal, Greenethorpe and Quandialla, imported from the 2023 Weddin Mountains Region Visitor Guide. Place pins use coordinates returned by Google Maps.",
     "region": "Weddin Mountains Region, NSW"
   },
   "geography": {
     "status": "unlocated",
-    "reason": "The 2023 visitor guide maps are labelled for general information and do not supply verified coordinates. The interactive map stays off until a verified dataset is supplied."
+    "reason": "The 2023 visitor guide maps are labelled for general information and do not supply coordinates. Place pins use coordinates returned by Google Maps lookups. Listings that could not be matched stay unlocated. The regional Google base map uses the published Weddin Shire centre."
   },
   "languages": {
     "supported": [
@@ -54,13 +54,19 @@
     "address": "Grenfell Visitor Information Centre, 88 Main St, Grenfell NSW 2810"
   },
   "map": {
-    "providerId": "none",
-    "displayName": "No basemap until verified coordinates are supplied",
+    "providerId": "google-maps",
+    "displayName": "Google Maps",
     "tileUrl": null,
-    "attributionHtml": null,
-    "attributionRequired": false,
+    "attributionHtml": "Map data © Google",
+    "attributionRequired": true,
     "offlineTilesPermitted": false,
     "developmentOnly": false,
+    "regionalView": {
+      "latitude": -33.9,
+      "longitude": 148.15,
+      "zoom": 10,
+      "source": "Centre 33°54′S 148°09′E from Wikipedia, Weddin Shire (https://en.wikipedia.org/wiki/Weddin_Shire) and Grenfell, New South Wales (https://en.wikipedia.org/wiki/Grenfell,_New_South_Wales). Zoom 10 is the regional camera for that published centre so the Weddin Shire extent published by RegionMapper from ABS ASGS Edition 3 (https://regionmapper.com.au/boundaries/lga/weddin: -34.1432° to -33.6137° latitude, 147.5070° to 148.5159° longitude) fits a typical map viewport. Place pins are not taken from these sources."
+    },
     "headerPhoto": {
       "status": "missing",
       "reason": "The visitor guide photographs are copyright and were not supplied as publishable image files for this project."
@@ -104,7 +110,7 @@
     }
   ],
   "features": {
-    "interactiveMap": false,
+    "interactiveMap": true,
     "locationDirectory": true,
     "categoryFilters": true,
     "gpsLocation": false,
@@ -147,7 +153,7 @@
   },
   "social": {
     "title": "Weddin Mountains Region",
-    "description": "Unlocated visitor shell using the 2023 Weddin Mountains Region Visitor Guide.",
+    "description": "Visitor information from the 2023 Weddin Mountains Region Visitor Guide, with a regional Google base map.",
     "imageSrc": null
   },
   "accessibility": {

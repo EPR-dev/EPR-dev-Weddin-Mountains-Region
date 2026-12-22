@@ -52,6 +52,7 @@ export const locationSchema = z
     accessibility: accessibilitySchema.optional(),
     amenities: z.array(z.string().min(1)).optional(),
     navigationUrl: httpsOrRootPathSchema.optional(),
+    coordinateSource: z.string().min(1).optional(),
     interpretiveContent: z.string().min(1).optional(),
     media: z
       .array(

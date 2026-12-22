@@ -27,7 +27,7 @@
       "name": "Grenfell",
       "category": "village",
       "description": "Grenfell is the largest town and the hub of the Weddin Mountains Region, known for warm country charm, annual events and silo artwork. Visitors use Grenfell as a base to explore Caragabal, Quandialla, Bimbi and Greenethorpe. The town has a rich history in bushranging, gold mining and agriculture. Grenfell is an RV Friendly Town. The guide notes Grenfell has one of the few curved Main Streets in Australia. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -43,14 +43,20 @@
       "relatedLocationIds": [
         "grenfell-visitor-information-centre",
         "historic-main-street"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893471999999996,
+        "longitude": 148.1602045
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell NSW, Australia\u201d. Google returned Grenfell, Grenfell NSW 2810 at -33.893471999999996, 148.1602045.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893471999999996,148.1602045"
     },
     {
       "id": "bimbi",
       "name": "Bimbi",
       "category": "village",
       "description": "Bimbi lies on the road between Grenfell and Quandialla and is described as the place of many birds. It is Number 13 on the Bird Trail. The guide says Bimbi provides habitat for the Eastern Yellow Robin, Double-Barred and Zebra Finch. Bimbi was proclaimed in 1888 on the banks of Sandy Creek, later renamed Burrangong Creek. When the railway bypassed the village around 1912, buildings were moved to Quandialla, Bribbaree and Thuddungra. Only about ten buildings remain. Former residents named in the guide include Banjo Patterson and Lt Col Horace Clowes Brinsmead OBE MC. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -69,14 +75,20 @@
         "bimbi-1915-house-old-police-station",
         "bimbi-war-memorials",
         "hipcamp-ben-hall-creek"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.0373634,
+        "longitude": 147.9283609
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBimbi, Bimbi NSW, Australia\u201d. Google returned Bimbi, Bimbi NSW 2810 at -34.0373634, 147.9283609.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.0373634,147.9283609"
     },
     {
       "id": "caragabal",
       "name": "Caragabal",
       "category": "village",
       "description": "Caragabal is a small rural village located 43km west of Grenfell on the Mid-Western Highway, towards West Wyalong. Originally known as Gibson Run, it became the outlet for the Bland, where wheat was loaded on the railway for transport to Sydney. The village is close to the Weddin Mountains National Park. The park under the gum trees has informative signs written by locals, toilets, and a sheltered picnic area with free barbecues. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -99,14 +111,20 @@
         "royal-hotel-caragabal",
         "little-caragabal-state-forest",
         "caragabal-park"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8443816,
+        "longitude": 147.7437636
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCaragabal, Caragabal NSW, Australia\u201d. Google returned Caragabal, Caragabal NSW 2810 at -33.8443816, 147.7437636.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8443816,147.7437636"
     },
     {
       "id": "greenethorpe",
       "name": "Greenethorpe",
       "category": "village",
       "description": "Greenethorpe is a small village on the eastern side of the region between Grenfell, Young and Cowra. The guide describes scenic rural landscape, a quaint village and local pub, and nearby Iandra Castle during open days. Late winter or spring is noted for canola fields and green crops. The village is named after George Henry Greene. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -125,14 +143,20 @@
         "greenethorpe-cafe",
         "shamrock-hotel",
         "greenethorpe-community-resources"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.995689299999995,
+        "longitude": 148.4032417
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGreenethorpe, Greenethorpe NSW, Australia\u201d. Google returned Greenethorpe, Greenethorpe NSW 2809 at -33.995689299999995, 148.4032417.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.995689299999995,148.4032417"
     },
     {
       "id": "quandialla",
       "name": "Quandialla",
       "category": "village",
       "description": "Quandialla is a rural village in the southwest corner of the Weddin Shire, set in the shadow of the Weddin Mountains National Park. Established in 1914, it was a product of the railway. The village is distinguished by imposing grain silos, the north/south rail line, and an active local community. The historic main street is famous for appearing in the Logie winning Australian mini-series 1915. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -152,14 +176,20 @@
         "quandialla-soldiers-memorial-hall",
         "blamey-park",
         "quandialla-pool"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.009762699999996,
+        "longitude": 147.7938609
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cQuandialla, Quandialla NSW, Australia\u201d. Google returned Quandialla, Quandialla NSW 2721 at -34.009762699999996, 147.7938609.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.009762699999996,147.7938609"
     },
     {
       "id": "grenfell-visitor-information-centre",
       "name": "Grenfell Visitor Information Centre",
       "category": "practical",
       "description": "Grenfell Visitor Information Centre. The Grenfell Town Walk starts here on Main Street. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -180,14 +210,20 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893456,
+        "longitude": 148.160622
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Visitor Information Centre, 88 Main St, Grenfell NSW 2810\u201d. Google returned Grenfell Visitor Information Centre, Grenfell Visitor Information Centre, 88 Main St, Grenfell NSW 2810 at -33.893456, 148.160622.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893456,148.160622"
     },
     {
       "id": "weddin-shire-council",
       "name": "Weddin Shire Council",
       "category": "practical",
       "description": "Weddin Shire Council. The contents page lists Cnr Weddin & Camp Streets, PO Box 125, Grenfell NSW 2810, phone 02 6343 1212, and emergency after hours 0490 034 981. The business directory lists 73 Camp St, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -204,7 +240,13 @@
       },
       "tags": [
         "council"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8954057,
+        "longitude": 148.16233119999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cWeddin Shire Council, 73 Camp St, Grenfell\u201d. Google returned Weddin Shire Council, Weddin Shire Council, Weddin St & Camp Street, 73 Camp St, Grenfell NSW 2810 at -33.8954057, 148.16233119999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8954057,148.16233119999998"
     },
     {
       "id": "grenfell-rv-parking-forbes-street",
@@ -341,7 +383,7 @@
       "name": "Ben Hall's Cave & Weddin Mountains National Park",
       "category": "park",
       "description": "Ben Hall's Cave and Weddin Mountains National Park. The Go Bush section describes a formal camping area on the western side at the Ben Hall's campground, and Holy Camp on the eastern side under mugga ironbarks and black pines, where visitors can picnic or bush camp. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -355,7 +397,13 @@
         "phone": "1300 072 757",
         "email": "parks.info@environment.nsw.gov.au",
         "website": "https://www.nationalparks.nsw.gov.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.9145226,
+        "longitude": 147.9753386
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBen Halls Cave Weddin Mountains\u201d. Google returned Ben Halls Cave, Ben Halls Cave, Piney Range NSW 2810 at -33.9145226, 147.9753386.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9145226,147.9753386"
     },
     {
       "id": "bimbi-heritage-panels",
@@ -383,7 +431,7 @@
       "name": "Bimbi War Memorials",
       "category": "heritage",
       "description": "Bimbi war memorials on Young St. The village page names a World War I Memorial, 100-year-old Cenotaph and ANZAC Memorial Drive. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -397,7 +445,13 @@
         "phone": "02 6343 2059",
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -34.038135499999996,
+        "longitude": 147.9293362
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBimbi Great War Memorial Bimbi NSW\u201d. Google returned Bimbi Great War Memorial, Bimbi Great War Memorial, Bimbi NSW 2810 at -34.038135499999996, 147.9293362.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.038135499999996,147.9293362"
     },
     {
       "id": "bird-watching-bird-trails",
@@ -446,7 +500,7 @@
       "name": "Caragabal Bird Art",
       "category": "attraction",
       "description": "Caragabal Bird Art on Wyalong St, Caragabal. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -460,7 +514,13 @@
         "phone": "0417 963 475",
         "email": "weddinlandcare@outlook.com",
         "website": "https://www.weddinlandcare.org"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.8443158,
+        "longitude": 147.7409944
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCaragabal Bird Art, Wyalong St, Caragabal\u201d. Google returned Caragabal Bird Art, Caragabal Bird Art, Caragabal NSW 2810 at -33.8443158, 147.7409944.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8443158,147.7409944"
     },
     {
       "id": "caragabal-historical-signs",
@@ -488,7 +548,7 @@
       "name": "Chrysler Car Museum",
       "category": "museum",
       "description": "Chrysler Car Museum in Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -500,14 +560,20 @@
       "contact": {
         "phone": "0427 926 246",
         "email": "e49jeff@hotmail.com"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.893543,
+        "longitude": 148.15894889999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cChrysler Car Museum, 46 Main St, Grenfell\u201d. Google returned Chrysler Car Museum, Chrysler Car Museum, 46 Main St, Grenfell NSW 2810 at -33.893543, 148.15894889999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893543,148.15894889999998"
     },
     {
       "id": "company-dam",
       "name": "Company Dam",
       "category": "park",
       "description": "Company Dam in Grenfell. Short term parking is listed at Company Dam, Newton Rd. The directory address is Newton St, Grenfell. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -521,14 +587,20 @@
         "phone": "02 6343 2059",
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.883967399999996,
+        "longitude": 148.1524198
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCompany Dam, Newton St, Grenfell\u201d. Google returned Company Dam, Company Dam, Grenfell NSW 2810 at -33.883967399999996, 148.1524198.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.883967399999996,148.1524198"
     },
     {
       "id": "conimbla-national-park",
       "name": "Conimbla National Park",
       "category": "park",
       "description": "Conimbla National Park at Bumbaldry, Weddin Mountains Region. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -542,7 +614,13 @@
         "phone": "1300 072 757",
         "email": "parks.info@environment.nsw.gov.au",
         "website": "https://www.nationalparks.nsw.gov.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.7945625,
+        "longitude": 148.4384375
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cConimbla National Park NSW, Australia\u201d. Google returned Conimbla National Park, 6C4Q+59 Conimbla National Park, Bumbaldry NSW 2794 at -33.7945625, 148.4384375.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.7945625,148.4384375"
     },
     {
       "id": "endemic-garden",
@@ -612,7 +690,7 @@
       "name": "Greenethorpe Community Resources & Information Centre",
       "category": "practical",
       "description": "Greenethorpe Community Resources and Information Centre at Peppertree Cottage. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -626,14 +704,20 @@
         "phone": "02 6343 2059",
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.9955522,
+        "longitude": 148.40331229999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGreenethorpe Community Resources & Information Centre, Peppertree Cottage, Northcote St, Greenethorpe\u201d. Google returned Greenethorpe Community Resources & Information Centre, Greenethorpe Community Resources & Information Centre, 20 Edward Square, Greenethorpe NSW 2809 at -33.9955522, 148.40331229999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9955522,148.40331229999998"
     },
     {
       "id": "greenethorpe-history-rooms",
       "name": "Greenethorpe History Rooms",
       "category": "museum",
       "description": "Greenethorpe History Rooms. The village page says visits are by appointment. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -648,14 +732,20 @@
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
       },
-      "openingHours": "By appointment"
+      "openingHours": "By appointment",
+      "coordinates": {
+        "latitude": -33.9949088,
+        "longitude": 148.4053476
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGreenethorpe History Rooms, Louth St, Greenethorpe\u201d. Google returned Greenethorpe History Room, Greenethorpe History Room, Louth St, Greenethorpe NSW 2809 at -33.9949088, 148.4053476.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9949088,148.4053476"
     },
     {
       "id": "greenethorpe-soldiers-memorial-hall",
       "name": "Greenethorpe Soldiers Memorial Hall",
       "category": "heritage",
       "description": "Greenethorpe Soldiers Memorial Hall. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -669,7 +759,13 @@
         "phone": "02 6343 2059",
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.9949777,
+        "longitude": 148.40518509999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGreenethorpe Soldiers Memorial Hall, Louth St, Greenethorpe\u201d. Google returned Greenethorpe Soldiers Memorial Hall, Greenethorpe Soldiers Memorial Hall, Greenethorpe NSW 2809 at -33.9949777, 148.40518509999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9949777,148.40518509999998"
     },
     {
       "id": "grenfell-art-gallery",
@@ -697,7 +793,7 @@
       "name": "Grenfell Museum & Historical Society",
       "category": "museum",
       "description": "Grenfell Museum and Historical Society, housed in the School of Arts building erected in 1896. The attractions map lists opening Sat, Sun and Mon. The town walk says the building housed the Literary Institute Library until 1947 and that the museum has been located here since the library moved in 1968. The guide says it is reputed to be one of the best museums in country NSW. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -718,14 +814,20 @@
       ],
       "tags": [
         "town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8952587,
+        "longitude": 148.1620968
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Museum & Historical Society, 71 Camp St, Grenfell\u201d. Google returned Grenfell Historical Museum, Grenfell Historical Museum, 71 Camp St, Grenfell NSW 2810 at -33.8952587, 148.1620968.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8952587,148.1620968"
     },
     {
       "id": "henry-lawson-birthplace",
       "name": "Henry Lawson Birthplace",
       "category": "heritage",
       "description": "Henry Lawson birthplace. The history page says the birthplace is marked with an obelisk standing under a gum tree planted by his daughter. The attractions map labels this Henry Lawson Birthsite. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -739,7 +841,13 @@
         "phone": "02 6343 2059",
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.9060013,
+        "longitude": 148.1645132
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cHenry Lawson Birthplace Grenfell NSW\u201d. Google returned Henry Lawson's Birthplace, Henry Lawson's Birthplace, 49 Henry Lawson Way, Grenfell NSW 2810 at -33.9060013, 148.1645132.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9060013,148.1645132"
     },
     {
       "id": "henry-lawson-tributes",
@@ -794,7 +902,7 @@
       "name": "Historic Railway Station",
       "category": "heritage",
       "description": "Historic Railway Station on West St, Grenfell. Short term parking, a dump point and potable water are listed at the old railway station. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -814,14 +922,20 @@
       ],
       "tags": [
         "town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8954527,
+        "longitude": 148.15524449999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Railway Station West St\u201d. Google returned Grenfell Railway Station, Grenfell Railway Station, West St, Grenfell NSW 2810 at -33.8954527, 148.15524449999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8954527,148.15524449999998"
     },
     {
       "id": "iandra-castle",
       "name": "Iandra Castle",
       "category": "heritage",
       "description": "Iandra Castle, also known as Mount Oriel Homestead, completed in 1911. The guide describes it as a rare glimpse into the manorial system in Australia. Open days only. Built by George Henry Greene. The village page says to keep an eye on the website for upcoming open days. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -836,7 +950,13 @@
         "email": "info@iandracastle.com.au",
         "website": "https://iandracastle.com.au"
       },
-      "openingHours": "Open days only"
+      "openingHours": "Open days only",
+      "coordinates": {
+        "latitude": -34.0806985,
+        "longitude": 148.36441449999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cIandra Castle, 870 Iandra Rd, Greenethorpe\u201d. Google returned Iandra Castle, Iandra Castle, 870 Iandra Rd, Greenethorpe NSW 2809 at -34.0806985, 148.36441449999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.0806985,148.36441449999998"
     },
     {
       "id": "grenfell-commodities-silos",
@@ -864,7 +984,7 @@
       "name": "O'Brien's Hill",
       "category": "attraction",
       "description": "O'Brien's Hill. The Grenfell Don't miss list and attractions map use the name O'Brien's Lookout. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -878,14 +998,20 @@
         "phone": "02 6343 2059",
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.8960803,
+        "longitude": 148.1693522
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cO'Brien's Hill, Cowra Rd, Grenfell\u201d. Google returned O'Briens Hill, O'Briens Hill, 102 Mid Western Highway, oppisite the Grenfell Hospital, Cowra Rd, Grenfell NSW 2810 at -33.8960803, 148.1693522.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8960803,148.1693522"
     },
     {
       "id": "ochre-arch-farm-tours",
       "name": "Ochre Arch Farm Tours",
       "category": "experience",
       "description": "Ochre Arch Farm Tours. The attractions map says booking is required. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -901,7 +1027,13 @@
         "website": "https://www.visitweddin.com.au"
       },
       "openingHours": "Booking required",
-      "bookingUrl": "https://www.visitweddin.com.au"
+      "bookingUrl": "https://www.visitweddin.com.au",
+      "coordinates": {
+        "latitude": -33.753147999999996,
+        "longitude": 148.015055
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cOchre Arch Farm Tours, 761 Goodes Ln, Grenfell\u201d. Google returned Ochre Arch Farm Tours, Ochre Arch Farm Tours, Ochre Arch, 761 Goodes Lane, Pinnacle NSW 2810 at -33.753147999999996, 148.015055.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.753147999999996,148.015055"
     },
     {
       "id": "old-bimbi-post-office",
@@ -972,7 +1104,7 @@
       "name": "Seaton's Farm",
       "category": "park",
       "description": "Seaton's Farm. The Quandialla page invites visitors to discover Seaton's Farm. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -986,14 +1118,20 @@
         "phone": "1300 072 757",
         "email": "parks.info@environment.nsw.gov.au",
         "website": "https://www.nationalparks.nsw.gov.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.9129626,
+        "longitude": 147.9486492
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cSeaton's Farm, Back Piney Range Rd, Grenfell\u201d. Google returned Seaton's Farm historic site, Seaton's Farm historic site, Weddin Mountains National Park, Piney Range NSW 2810 at -33.9129626, 147.9486492.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9129626,147.9486492"
     },
     {
       "id": "big-gold-pick-and-pan",
       "name": "The Big Gold Pick & Pan",
       "category": "attraction",
       "description": "The Big Gold Pick and Pan. The attractions map labels this Big Pick and Pan. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1007,7 +1145,13 @@
         "phone": "02 6343 2059",
         "email": "info@visitweddin.com.au",
         "website": "https://www.visitweddin.com.au"
-      }
+      },
+      "coordinates": {
+        "latitude": -33.896240299999995,
+        "longitude": 148.1552264
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cThe Big Gold Pick & Pan, 31 Tyagong St, Grenfell\u201d. Google returned The Big Pick and Pan, The Big Pick and Pan, West St, Grenfell NSW 2810 at -33.896240299999995, 148.1552264.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.896240299999995,148.1552264"
     },
     {
       "id": "the-night-sky",
@@ -1035,7 +1179,7 @@
       "name": "Wallangreen Sculpture Garden",
       "category": "park",
       "description": "Wallangreen Sculpture Garden, with unique sculptures set amongst a country garden. The attractions map says booking is required. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1050,7 +1194,13 @@
         "email": "fitchs@bigpond.net.au",
         "website": "https://www.visitweddin.com.au"
       },
-      "openingHours": "Booking required"
+      "openingHours": "Booking required",
+      "coordinates": {
+        "latitude": -33.894096,
+        "longitude": 148.17206
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cWallangreen Sculpture Garden, 19 Fitches Ln, Grenfell\u201d. Google returned Wallangreen Sculpture Garden, Wallangreen Sculpture Garden, 19 Fitches Ln, Grenfell NSW 2810 at -33.894096, 148.17206.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.894096,148.17206"
     },
     {
       "id": "sporting-hall-of-fame",
@@ -1156,7 +1306,7 @@
       "name": "Blamey Park",
       "category": "park",
       "description": "Blamey Park in Quandialla, listed with toilets and BBQ facilities. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1170,14 +1320,20 @@
       "amenities": [
         "toilets",
         "BBQ facilities"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.0099644,
+        "longitude": 147.7936277
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBlamey Park Quandialla NSW\u201d. Google returned Blamey Park, Blamey Park, Quandialla NSW 2721 at -34.0099644, 147.7936277.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.0099644,147.7936277"
     },
     {
       "id": "holy-camp",
       "name": "Holy Camp",
       "category": "park",
       "description": "Holy Camp is on the eastern side of the Weddin Mountains National Park, nestled under mugga ironbarks and black pines. Visitors can picnic or bush camp. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1192,14 +1348,20 @@
       "amenities": [
         "picnic",
         "bush camping"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8978833,
+        "longitude": 148.003185
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cHoly Camp, Grenfell NSW, Australia\u201d. Google returned Holy Camp, Holy Camp, Holy Camp Road, Grenfell NSW 2810 at -33.8978833, 148.003185.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8978833,148.003185"
     },
     {
       "id": "ben-hall-campground",
       "name": "Ben Hall's campground",
       "category": "park",
       "description": "Formal camping area on the western side of the Weddin Mountains National Park at the Ben Hall's campground. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1212,7 +1374,13 @@
       ],
       "amenities": [
         "formal camping area"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.9065083,
+        "longitude": 147.950425
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBen Hall's campground, Grenfell NSW, Australia\u201d. Google returned Ben Halls campground, Ben Halls campground, Berthas Gully Walking Track, Piney Range NSW 2810 at -33.9065083, 147.950425.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9065083,147.950425"
     },
     {
       "id": "hipcamp-ben-hall-creek",
@@ -1260,7 +1428,7 @@
       "name": "Henry Lawson bench seat statue",
       "category": "heritage",
       "description": "Start of the Grenfell Town Walk: turn right towards the roundabout and cross Main Street to the Henry Lawson bench seat statue. The history page places the statue of Henry on the corner of Main and Forbes Streets. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1274,7 +1442,13 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8938795,
+        "longitude": 148.16124159999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cHenry Lawson statue Grenfell NSW\u201d. Google returned Henry Lawson statue, Henry Lawson statue, 85 Main St, Grenfell NSW 2810 at -33.8938795, 148.16124159999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8938795,148.16124159999998"
     },
     {
       "id": "old-butcher-shop-schweitzer-lane",
@@ -1302,7 +1476,7 @@
       "name": "Uniting Church, Grenfell",
       "category": "heritage",
       "description": "The town walk reaches the Uniting Church, then turns left into Camp Street (Mid Western Highway). Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1316,14 +1490,20 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.894447299999996,
+        "longitude": 148.1603308
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cUniting Church, Grenfell, Grenfell NSW, Australia\u201d. Google returned Grenfell Uniting Church, Grenfell Uniting Church, 14 Forbes St, Grenfell NSW 2810 at -33.894447299999996, 148.1603308.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.894447299999996,148.1603308"
     },
     {
       "id": "grenfell-court-house",
       "name": "Grenfell Court House",
       "category": "heritage",
       "description": "Looking across Camp Street, the Court House was erected in 1873. This replaced the original Court House erected in 1867 following the discovery of gold. A Court House was thought necessary with the influx of prospectors. The rapidly growing settlement needed a Court of Petty Sessions. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1337,7 +1517,13 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8952793,
+        "longitude": 148.1605846
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Court House, Grenfell NSW, Australia\u201d. Google returned Grenfell Court House, Grenfell Court House, 61 Camp St, Grenfell NSW 2810 at -33.8952793, 148.1605846.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8952793,148.1605846"
     },
     {
       "id": "white-mile-marker-church-street",
@@ -1365,7 +1551,7 @@
       "name": "Anglican Church, Grenfell",
       "category": "heritage",
       "description": "Continue along Church Street noting the impressive Anglican Church, then retrace steps back to Camp Street. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1379,14 +1565,20 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.896395,
+        "longitude": 148.16104579999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cAnglican Church, Grenfell, Grenfell NSW, Australia\u201d. Google returned Holy Trinity Anglican Church, Holy Trinity Anglican Church, 19 Middle St, Grenfell NSW 2810 at -33.896395, 148.16104579999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.896395,148.16104579999998"
     },
     {
       "id": "pah-i-association-office",
       "name": "Grenfell PAH&I Association office",
       "category": "heritage",
       "description": "The quaint Grenfell Pastoral Agricultural Horticultural and Industrial Association office of the Grenfell Show, first held in 1876. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1400,14 +1592,20 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8952841,
+        "longitude": 148.161663
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell P.A.H.I Association Grenfell\u201d. Google returned Grenfell P.A.H&I Association, Grenfell P.A.H&I Association, 65 Camp St, Grenfell NSW 2810 at -33.8952841, 148.161663.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8952841,148.161663"
     },
     {
       "id": "grenfell-fire-station",
       "name": "Grenfell Fire Station",
       "category": "heritage",
       "description": "Grenfell Fire Station, constructed in 1929. The original doors are no longer used due to the width of modern fire engines. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1421,7 +1619,13 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.895264499999996,
+        "longitude": 148.1618603
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Fire Station, Grenfell NSW, Australia\u201d. Google returned Fire and Rescue NSW Grenfell Fire Station, Fire and Rescue NSW Grenfell Fire Station, 69 Camp St, Grenfell NSW 2810 at -33.895264499999996, 148.1618603.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.895264499999996,148.1618603"
     },
     {
       "id": "grenfell-cenotaph",
@@ -1470,7 +1674,7 @@
       "name": "Miner's cottage, 92 George Street",
       "category": "heritage",
       "description": "A perfectly preserved example of a miner's cottage at No. 92 George Street. The guide notes it is a private residence. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1484,7 +1688,13 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8932369,
+        "longitude": 148.1623479
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cMiner's cottage, 92 George Street, Grenfell NSW, Australia\u201d. Google returned s cottage/92 George St, s cottage/92 George St, Grenfell NSW 2810 at -33.8932369, 148.1623479.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8932369,148.1623479"
     },
     {
       "id": "oddfellows-hall-grenfell",
@@ -1617,7 +1827,7 @@
       "name": "The Cordial Factory",
       "category": "heritage",
       "description": "Two buildings known today as The Cordial Factory, currently a live music venue. They were originally established in the 1900s by the Bradley Bros as stables and a timber sales store. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1631,14 +1841,20 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893536,
+        "longitude": 148.15784639999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cThe Cordial Factory, Grenfell NSW, Australia\u201d. Google returned The Cordial Factory, The Cordial Factory, 18 George St, Grenfell NSW 2810 at -33.893536, 148.15784639999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893536,148.15784639999998"
     },
     {
       "id": "grenfell-caravan-park",
       "name": "Grenfell Caravan Park",
       "category": "accommodation",
       "description": "Grenfell Caravan Park is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1655,14 +1871,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8917907,
+        "longitude": 148.1518209
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Caravan Park, 10 Grafton St, Grenfell\u201d. Google returned Grenfell Caravan Park, Grenfell Caravan Park, 12 Grafton St, Grenfell NSW 2810 at -33.8917907, 148.1518209.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8917907,148.1518209"
     },
     {
       "id": "grenfell-hall",
       "name": "Grenfell Hall",
       "category": "accommodation",
       "description": "Grenfell Hall is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1679,14 +1901,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8980556,
+        "longitude": 148.16166669999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Hall, 7 Weddin St, Grenfell\u201d. Google returned Grenfell Hall, Grenfell Hall, 7 Weddin St, Grenfell NSW 2810 at -33.8980556, 148.16166669999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8980556,148.16166669999998"
     },
     {
       "id": "grenfell-motel",
       "name": "Grenfell Motel",
       "category": "accommodation",
       "description": "Grenfell Motel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1701,14 +1929,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8933503,
+        "longitude": 148.1604853
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Motel, 84 Main St, Grenfell\u201d. Google returned Grenfell Motel, Grenfell Motel, 84 Main St, Grenfell NSW 2810 at -33.8933503, 148.1604853.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8933503,148.1604853"
     },
     {
       "id": "grenfell-showgrounds",
       "name": "Grenfell Showgrounds",
       "category": "accommodation",
       "description": "Grenfell Showgrounds is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1723,7 +1957,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8888282,
+        "longitude": 148.1575317
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Showgrounds, 16 North St, Grenfell\u201d. Google returned Grenfell Showgrounds, Grenfell Showgrounds, 16 North St, Grenfell NSW 2810 at -33.8888282, 148.1575317.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8888282,148.1575317"
     },
     {
       "id": "lonsdale-willowcroft",
@@ -1752,7 +1992,7 @@
       "name": "Number 8 Quality Accommodation",
       "category": "accommodation",
       "description": "Number 8 Quality Accommodation is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1767,14 +2007,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8942003,
+        "longitude": 148.1604094
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cNumber 8 Quality Accommodation, 8 Forbes St, Grenfell\u201d. Google returned Number Eight-Quality Accommodation, Number Eight-Quality Accommodation, 8 Forbes St, Grenfell NSW 2810 at -33.8942003, 148.1604094.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8942003,148.1604094"
     },
     {
       "id": "strayleaves-guest-accommodation",
       "name": "Strayleaves Guest Accommodation",
       "category": "accommodation",
       "description": "Strayleaves Guest Accommodation is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1789,7 +2035,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.896337599999995,
+        "longitude": 148.1628711
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cStrayleaves Guest Accommodation, 12 Weddin St, Grenfell\u201d. Google returned Strayleaves Elegant Accommodation, Strayleaves Elegant Accommodation, 12 Weddin St, Grenfell NSW 2810 at -33.896337599999995, 148.1628711.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.896337599999995,148.1628711"
     },
     {
       "id": "wheatfield-cottage",
@@ -1844,7 +2096,7 @@
       "name": "Albion Hotel",
       "category": "food",
       "description": "Albion Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1861,14 +2113,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893677,
+        "longitude": 148.162401
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cAlbion Hotel, 118 Main St, Grenfell\u201d. Google returned Albion Hotel, Albion Hotel, 118 Main St, Grenfell NSW 2810 at -33.893677, 148.162401.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893677,148.162401"
     },
     {
       "id": "criterion-hotel",
       "name": "Criterion Hotel",
       "category": "food",
       "description": "Criterion Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1883,14 +2141,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8935162,
+        "longitude": 148.1611035
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCriterion Hotel, 104 Main St, Grenfell\u201d. Google returned Criterion Hotel Grenfell, Criterion Hotel Grenfell, 104 Main St, Grenfell NSW 2810 at -33.8935162, 148.1611035.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8935162,148.1611035"
     },
     {
       "id": "farm-and-fable",
       "name": "Farm & Fable",
       "category": "food",
       "description": "Farm & Fable is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1905,14 +2169,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939837,
+        "longitude": 148.159607
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cFarm & Fable, 47 Main St, Grenfell\u201d. Google returned The Conron Coffee Store, Formally Farm & Fable, The Conron Coffee Store, Formally Farm & Fable, 49 Main St, Grenfell NSW 2810 at -33.8939837, 148.159607.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939837,148.159607"
     },
     {
       "id": "friesta-cafe",
       "name": "Friesta Caf\u00e9",
       "category": "food",
       "description": "Friesta Caf\u00e9 is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1926,14 +2196,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8957949,
+        "longitude": 148.1652329
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cFriesta Caf\u00e9, 83 Camp St, Grenfell\u201d. Google returned Grenfell Local Fuel And Cafe (Friesta cafe and Restaurant ), Grenfell Local Fuel And Cafe (Friesta cafe and Restaurant ), 83 Camp St, Grenfell NSW 2810 at -33.8957949, 148.1652329.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8957949,148.1652329"
     },
     {
       "id": "grenfell-bowling-club",
       "name": "Grenfell Bowling Club",
       "category": "food",
       "description": "Grenfell Bowling Club is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1950,14 +2226,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.891056999999996,
+        "longitude": 148.161506
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Bowling Club, Cross St, Grenfell\u201d. Google returned Grenfell Bowling Club, Grenfell Bowling Club, Cross St, Grenfell NSW 2810 at -33.891056999999996, 148.161506.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.891056999999996,148.161506"
     },
     {
       "id": "grenfell-country-club",
       "name": "Grenfell Country Club",
       "category": "food",
       "description": "Grenfell Country Club is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1972,14 +2254,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8817373,
+        "longitude": 148.16384259999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Country Club, 165 Gooloogong Rd, Grenfell\u201d. Google returned Grenfell Country Club, Grenfell Country Club, Gooloogong Rd, Grenfell NSW 2810 at -33.8817373, 148.16384259999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8817373,148.16384259999998"
     },
     {
       "id": "happy-inn-chinese-restaurant",
       "name": "Happy Inn Chinese Restaurant",
       "category": "food",
       "description": "Happy Inn Chinese Restaurant is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -1993,14 +2281,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8940949,
+        "longitude": 148.1590109
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cHappy Inn Chinese Restaurant, 27 Main St, Grenfell\u201d. Google returned Happy Inn Chinese Restaurant, Happy Inn Chinese Restaurant, 27 Main St, Grenfell NSW 2810 at -33.8940949, 148.1590109.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8940949,148.1590109"
     },
     {
       "id": "micks-local-bakery",
       "name": "Mick's Local Bakery",
       "category": "food",
       "description": "Mick's Local Bakery is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2015,14 +2309,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8935652,
+        "longitude": 148.16199459999999
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cMick's Local Bakery, 130 Main St, Grenfell\u201d. Google returned Mick's Local Bakery Grenfell, Mick's Local Bakery Grenfell, 130 Main St, Grenfell NSW 2810 at -33.8935652, 148.16199459999999.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8935652,148.16199459999999"
     },
     {
       "id": "neds-cafe",
       "name": "Neds Caf\u00e9",
       "category": "food",
       "description": "Neds Caf\u00e9 is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2036,7 +2336,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8938941,
+        "longitude": 148.1612994
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cNeds Caf\u00e9, 87 Main St, Grenfell\u201d. Google returned Neds Takeaway, Neds Takeaway, 87 Main St, Grenfell NSW 2810 at -33.8938941, 148.1612994.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8938941,148.1612994"
     },
     {
       "id": "railway-hotel",
@@ -2091,7 +2397,7 @@
       "name": "Royal Hotel",
       "category": "food",
       "description": "Royal Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2108,7 +2414,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8933259,
+        "longitude": 148.1598622
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cRoyal Hotel, 78 Main St, Grenfell\u201d. Google returned Grenfell Royal Hotel, Grenfell Royal Hotel, Main St, Grenfell NSW 2810 at -33.8933259, 148.1598622.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8933259,148.1598622"
     },
     {
       "id": "south-west-cafe",
@@ -2139,7 +2451,7 @@
       "name": "Spannerman Automotive & Espresso",
       "category": "food",
       "description": "Spannerman Automotive & Espresso is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2154,14 +2466,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8948252,
+        "longitude": 148.1582469
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cSpannerman Automotive & Espresso, 43 Camp St, Grenfell\u201d. Google returned Spannerman Espresso & Automotive, Spannerman Espresso & Automotive, 43 Camp St, Grenfell NSW 2810 at -33.8948252, 148.1582469.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8948252,148.1582469"
     },
     {
       "id": "unwind",
       "name": "Unwind",
       "category": "food",
       "description": "Unwind is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2175,7 +2493,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939619,
+        "longitude": 148.1626365
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cUnwind, 150-152 Main St, Grenfell\u201d. Google returned Unwind, Unwind, 150 Burrangong St, Grenfell NSW 2810 at -33.8939619, 148.1626365.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939619,148.1626365"
     },
     {
       "id": "bendigo-bank-agency",
@@ -2206,7 +2530,7 @@
       "name": "Grenfell Post Shop",
       "category": "service",
       "description": "Grenfell Post Shop is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2227,14 +2551,20 @@
       ],
       "trailIds": [
         "grenfell-town-walk"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8952095,
+        "longitude": 148.16141389999999
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Post Shop, 63 Camp St, Grenfell\u201d. Google returned Australia Post - Grenfell Post Office, Australia Post - Grenfell Post Office, 63 Camp St, Grenfell NSW 2810 at -33.8952095, 148.16141389999999.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8952095,148.16141389999999"
     },
     {
       "id": "best-automotive-services",
       "name": "Best Automotive Services",
       "category": "service",
       "description": "Best Automotive Services is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2249,14 +2579,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8941161,
+        "longitude": 148.15845
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBest Automotive Services, 9 Main St, Grenfell\u201d. Google returned Best Automotive, Best Automotive, 11 Main St, Grenfell NSW 2810 at -33.8941161, 148.15845.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8941161,148.15845"
     },
     {
       "id": "croshers-mechanical",
       "name": "Crosher's Mechanical",
       "category": "service",
       "description": "Crosher's Mechanical is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2271,14 +2607,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8937794,
+        "longitude": 148.1574163
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCrosher's Mechanical, 2 George St, Grenfell\u201d. Google returned CROSHER\u2019S Mechanical, CROSHER\u2019S Mechanical, 2 George St, Grenfell NSW 2810 at -33.8937794, 148.1574163.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8937794,148.1574163"
     },
     {
       "id": "goodyear-autocare-grenfell",
       "name": "Goodyear Autocare Grenfell",
       "category": "service",
       "description": "Goodyear Autocare Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2295,14 +2637,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8949354,
+        "longitude": 148.1580458
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGoodyear Autocare Grenfell, 41 Camp St, Grenfell\u201d. Google returned Goodyear Autocare Grenfell, Goodyear Autocare Grenfell, 41 Camp St, Grenfell NSW 2810 at -33.8949354, 148.1580458.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8949354,148.1580458"
     },
     {
       "id": "hardys-garage",
       "name": "Hardy's Garage",
       "category": "service",
       "description": "Hardy's Garage is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2317,14 +2665,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8973601,
+        "longitude": 148.1560413
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cHardy's Garage, 24 West St, Grenfell\u201d. Google returned Hardy's Garage, Hardy's Garage, 24 West St, Grenfell NSW 2810 at -33.8973601, 148.1560413.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8973601,148.1560413"
     },
     {
       "id": "paceys-repairs",
       "name": "Pacey's Repairs",
       "category": "service",
       "description": "Pacey's Repairs is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2339,14 +2693,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.9013682,
+        "longitude": 148.1481619
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cPacey's Repairs, 1B South St, Grenfell\u201d. Google returned Pacey's Repairs, Pacey's Repairs, 8 Phil Aston Pl, Grenfell NSW 2810 at -33.9013682, 148.1481619.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9013682,148.1481619"
     },
     {
       "id": "lachlan-fertilizers-rural-plus-fuel",
       "name": "Lachlan Fertilizers Rural Plus Fuel",
       "category": "service",
       "description": "Lachlan Fertilizers Rural Plus Fuel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2361,14 +2721,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8940659,
+        "longitude": 148.156739
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cLachlan Fertilizers Rural Plus Fuel, 37 Alexandra St, Grenfell\u201d. Google returned Lachlan Fertilizers Rural, Lachlan Fertilizers Rural, Alexandra St, Grenfell NSW 2810 at -33.8940659, 148.156739.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8940659,148.156739"
     },
     {
       "id": "metro-service-station",
       "name": "Metro Service Station",
       "category": "service",
       "description": "Metro Service Station is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2383,14 +2749,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.895433499999996,
+        "longitude": 148.1630974
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cMetro Grenfell 75 Camp St\u201d. Google returned Metro Grenfell, Metro Grenfell, 75 Camp St, Grenfell NSW 2810 at -33.895433499999996, 148.1630974.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.895433499999996,148.1630974"
     },
     {
       "id": "shell-grenfell",
       "name": "Shell Grenfell",
       "category": "service",
       "description": "Shell Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2404,7 +2776,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8957072,
+        "longitude": 148.16522329999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cShell Grenfell, NSW, Australia\u201d. Google returned Shell, Shell, 83 Camp St, Grenfell NSW 2810 at -33.8957072, 148.16522329999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8957072,148.16522329999998"
     },
     {
       "id": "south-west-fuel",
@@ -2433,7 +2811,7 @@
       "name": "Grenfell Hospital & Multipurpose Health Service",
       "category": "service",
       "description": "Grenfell Hospital & Multipurpose Health Service is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2447,14 +2825,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.894393199999996,
+        "longitude": 148.1674571
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Multi-Purpose Health Service 21 Sullivan St\u201d. Google returned Grenfell Multi-Purpose Health Service, Grenfell Multi-Purpose Health Service, 80-96 Cowra Rd, Grenfell NSW 2810 at -33.894393199999996, 148.1674571.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.894393199999996,148.1674571"
     },
     {
       "id": "grenfell-pharmacy",
       "name": "Grenfell Pharmacy",
       "category": "service",
       "description": "Grenfell Pharmacy is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2469,14 +2853,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939303,
+        "longitude": 148.1616922
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Pharmacy, 105 Main St, Grenfell\u201d. Google returned The Grenfell Pharmacy, The Grenfell Pharmacy, 105 Main St, Grenfell NSW 2810 at -33.8939303, 148.1616922.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939303,148.1616922"
     },
     {
       "id": "main-street-medical-services",
       "name": "Main Street Medical Services",
       "category": "service",
       "description": "Main Street Medical Services is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2490,14 +2880,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939117,
+        "longitude": 148.1623013
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cMain Street Medical Services, 156 Main St, Grenfell\u201d. Google returned Main Street Medical Services, Main Street Medical Services, 156 Main St, Grenfell NSW 2810 at -33.8939117, 148.1623013.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939117,148.1623013"
     },
     {
       "id": "medcirc-grenfell",
       "name": "MedCIRC Grenfell",
       "category": "service",
       "description": "MedCIRC Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2511,14 +2907,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.897211299999995,
+        "longitude": 148.1619313
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cMedCIRC Grenfell, 3 Weddin St, Grenfell\u201d. Google returned MedCIRC -Grenfell, MedCIRC -Grenfell, 3 Weddin St, Grenfell NSW 2810 at -33.897211299999995, 148.1619313.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.897211299999995,148.1619313"
     },
     {
       "id": "coronation-collectables",
       "name": "Coronation Collectables",
       "category": "shop",
       "description": "Coronation Collectables is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2535,14 +2937,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893962699999996,
+        "longitude": 148.1618512
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCoronation Collectables, 107 Main St, Grenfell\u201d. Google returned Coronation Collectables, Coronation Collectables, 107 Main St, Grenfell NSW 2810 at -33.893962699999996, 148.1618512.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893962699999996,148.1618512"
     },
     {
       "id": "frazer-and-bradley-newsagency",
       "name": "Frazer and Bradley - Grenfell Newsagency",
       "category": "shop",
       "description": "Frazer and Bradley - Grenfell Newsagency is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2556,14 +2964,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8935856,
+        "longitude": 148.1588443
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cFrazer and Bradley - Grenfell Newsagency, 42 Main St, Grenfell\u201d. Google returned Frazer & Bradley (incl. Grenfell Newsagency), Frazer & Bradley (incl. Grenfell Newsagency), 42 Main St, Grenfell NSW 2810 at -33.8935856, 148.1588443.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8935856,148.1588443"
     },
     {
       "id": "grenfell-shoes",
       "name": "Grenfell Shoes",
       "category": "shop",
       "description": "Grenfell Shoes is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2580,14 +2994,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8938489,
+        "longitude": 148.16254849999999
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Shoes, 148 Main St, Grenfell\u201d. Google returned Grenfell Shoes, Grenfell Shoes, 148 Main St, Grenfell NSW 2810 at -33.8938489, 148.16254849999999.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8938489,148.16254849999999"
     },
     {
       "id": "gunyah-craft-shop",
       "name": "Gunyah Craft Shop",
       "category": "shop",
       "description": "Gunyah Craft Shop is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2601,14 +3021,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893548599999995,
+        "longitude": 148.1592048
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGunyah Craft Shop, 50 Main St, Grenfell\u201d. Google returned Grenfell Gunyah Craft Shop, Grenfell Gunyah Craft Shop, 50 Main St, Grenfell NSW 2810 at -33.893548599999995, 148.1592048.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893548599999995,148.1592048"
     },
     {
       "id": "jan-parletts-country-experience",
       "name": "Jan Parlett's Country Experience",
       "category": "shop",
       "description": "Jan Parlett's Country Experience is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2623,14 +3049,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939643,
+        "longitude": 148.1592153
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cJan Parlett's Country Experience, 29 Main St, Grenfell\u201d. Google returned Jan Parlett's Country Experience, Jan Parlett's Country Experience, The Exchange Hotel Complex, Main Street, Grenfell NSW 2810 at -33.8939643, 148.1592153.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939643,148.1592153"
     },
     {
       "id": "louisas-locker",
       "name": "Louisa's Locker",
       "category": "shop",
       "description": "Louisa's Locker is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2645,7 +3077,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8935009,
+        "longitude": 148.1608924
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cLouisa's Locker, 100 Main St, Grenfell\u201d. Google returned Louisa's Locker, Louisa's Locker, 100 Main St, Grenfell NSW 2810 at -33.8935009, 148.1608924.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8935009,148.1608924"
     },
     {
       "id": "byrne-plumbing-supplies",
@@ -2694,7 +3132,7 @@
       "name": "Oliver's Hardware",
       "category": "shop",
       "description": "Oliver's Hardware is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2709,14 +3147,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.9003144,
+        "longitude": 148.1514176
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cOliver's Hardware, 78 George St, Grenfell\u201d. Google returned Olivers Hardware & Building Supplies, Olivers Hardware & Building Supplies, 1 Davies Pl, Grenfell NSW 2810 at -33.9003144, 148.1514176.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9003144,148.1514176"
     },
     {
       "id": "salvation-army-shop",
       "name": "Salvation Army Shop",
       "category": "shop",
       "description": "Salvation Army Shop is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2730,14 +3174,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8935406,
+        "longitude": 148.1592489
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cSalvation Army Shop, 54 Main St, Grenfell\u201d. Google returned Salvation Army Op Shop Grenfell, Salvation Army Op Shop Grenfell, 54 Main St, Grenfell NSW 2810 at -33.8935406, 148.1592489.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8935406,148.1592489"
     },
     {
       "id": "scope-clothing",
       "name": "Scope Clothing",
       "category": "shop",
       "description": "Scope Clothing is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2752,14 +3202,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939922,
+        "longitude": 148.1620175
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cScope Clothing, 115 Main St, Grenfell\u201d. Google returned Scope Clothing, Scope Clothing, 111 Main St, Grenfell NSW 2810 at -33.8939922, 148.1620175.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939922,148.1620175"
     },
     {
       "id": "the-natural-home",
       "name": "The Natural Home",
       "category": "shop",
       "description": "The Natural Home is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2774,14 +3230,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893336,
+        "longitude": 148.1595514
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cThe Natural Home, 66 Main St, Grenfell\u201d. Google returned The Natural Home Grenfell, The Natural Home Grenfell, 66 Main St, Grenfell NSW 2810 at -33.893336, 148.1595514.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893336,148.1595514"
     },
     {
       "id": "the-tin-cupboard",
       "name": "The Tin Cupboard",
       "category": "shop",
       "description": "The Tin Cupboard is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2798,14 +3260,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939538,
+        "longitude": 148.1614266
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cThe Tin Cupboard, 93 Main St, Grenfell\u201d. Google returned The Tin Cupboard, The Tin Cupboard, 93 Main St, Grenfell NSW 2810 at -33.8939538, 148.1614266.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939538,148.1614266"
     },
     {
       "id": "aston-and-joyce",
       "name": "Aston & Joyce",
       "category": "service",
       "description": "Aston & Joyce is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2822,7 +3290,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893572999999996,
+        "longitude": 148.1618081
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cAston & Joyce, 124 Main St, Grenfell\u201d. Google returned Aston & Joyce PTY LTD, Aston & Joyce PTY LTD, 124 Main St, Grenfell NSW 2810 at -33.893572999999996, 148.1618081.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893572999999996,148.1618081"
     },
     {
       "id": "fire-police-ambulance",
@@ -2850,7 +3324,7 @@
       "name": "Grenfell Aquatic Centre",
       "category": "practical",
       "description": "Grenfell Aquatic Centre is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2867,7 +3341,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.892003599999995,
+        "longitude": 148.1607769
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Aquatic Centre, Forbes St & Melyra St, Grenfell\u201d. Google returned Grenfell Aquatic Centre, Grenfell Aquatic Centre, Forbes St & Melyra Street, Grenfell NSW 2810 at -33.892003599999995, 148.1607769.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.892003599999995,148.1607769"
     },
     {
       "id": "grenfell-internet-centre",
@@ -2917,7 +3397,7 @@
       "name": "Grenfell Public Library",
       "category": "practical",
       "description": "Grenfell Public Library is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2934,7 +3414,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8932505,
+        "longitude": 148.16069249999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Public Library, 88 Main St, Grenfell\u201d. Google returned Grenfell Public Library, Grenfell Public Library, 88 Main St, Grenfell NSW 2810 at -33.8932505, 148.16069249999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8932505,148.16069249999998"
     },
     {
       "id": "grenfell-taxi-service",
@@ -2962,7 +3448,7 @@
       "name": "Lachlan Valley Vets",
       "category": "service",
       "description": "Lachlan Valley Vets is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -2979,14 +3465,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.9002617,
+        "longitude": 148.1484774
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cLachlan Valley Vets, 2 Phil Aston Pl, Grenfell\u201d. Google returned Lachlan Valley Vets, Lachlan Valley Vets, 2 Phil Aston Pl, Grenfell NSW 2810 at -33.9002617, 148.1484774.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9002617,148.1484774"
     },
     {
       "id": "raine-and-horne",
       "name": "Raine & Horne",
       "category": "service",
       "description": "Raine & Horne is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3003,14 +3495,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939425,
+        "longitude": 148.1613553
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cRaine & Horne, 89 Main St, Grenfell\u201d. Google returned Raine & Horne Grenfell Real Estate Agents, Raine & Horne Grenfell Real Estate Agents, 89 Main St, Grenfell NSW 2810 at -33.8939425, 148.1613553.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939425,148.1613553"
     },
     {
       "id": "weddin-community-transport",
       "name": "Weddin Community Transport Service - TAXI",
       "category": "service",
       "description": "Weddin Community Transport Service - TAXI is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3025,7 +3523,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8944352,
+        "longitude": 148.1634437
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cWeddin Community Transport Service - TAXI, 14 Short St, Grenfell\u201d. Google returned Coast and Country Community Services - Weddin Community Transport, Coast and Country Community Services - Weddin Community Transport, 14 Short St, Grenfell NSW 2810 at -33.8944352, 148.1634437.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8944352,148.1634437"
     },
     {
       "id": "wires-weddin",
@@ -3055,7 +3559,7 @@
       "name": "Grenfell Meat Barn",
       "category": "shop",
       "description": "Grenfell Meat Barn is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3072,14 +3576,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.894056,
+        "longitude": 148.16267299999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Meat Barn, 154 Burrangong St, Grenfell\u201d. Google returned Grenfell Meat Barn, Grenfell Meat Barn, 154 Burrangong St, Grenfell NSW 2810 at -33.894056, 148.16267299999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.894056,148.16267299999998"
     },
     {
       "id": "mawhoods-iga-plus-liquor",
       "name": "Mawhood's IGA Grenfell Plus Liquor",
       "category": "shop",
       "description": "Mawhood's IGA Grenfell Plus Liquor is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3095,14 +3605,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893461099999996,
+        "longitude": 148.161546
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cMawhood's IGA Grenfell Plus Liquor, 110 Main St, Grenfell\u201d. Google returned Mawhoods IGA Grenfell Plus Liquor, Mawhoods IGA Grenfell Plus Liquor, 110 Main St, Grenfell NSW 2810 at -33.893461099999996, 148.161546.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893461099999996,148.161546"
     },
     {
       "id": "anoint",
       "name": "Anoint",
       "category": "service",
       "description": "Anoint is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3119,14 +3635,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.895505299999996,
+        "longitude": 148.1637508
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cAnoint, 176 Burrangong St, Grenfell\u201d. Google returned ANOINT, ANOINT, 176 Burrangong St, Grenfell NSW 2810 at -33.895505299999996, 148.1637508.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.895505299999996,148.1637508"
     },
     {
       "id": "beauty-spot",
       "name": "Beauty Spot",
       "category": "service",
       "description": "Beauty Spot is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3140,7 +3662,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.894241,
+        "longitude": 148.1614965
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBeauty Spot, 99 Main St, Grenfell\u201d. Google returned Beauty Spot Grenfell, Beauty Spot Grenfell, 99 Main St, Grenfell NSW 2810 at -33.894241, 148.1614965.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.894241,148.1614965"
     },
     {
       "id": "carolyn-shaws-hair-at-home",
@@ -3169,7 +3697,7 @@
       "name": "Chiropractic Life Grenfell",
       "category": "service",
       "description": "Chiropractic Life Grenfell is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3186,14 +3714,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.893898799999995,
+        "longitude": 148.1598874
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cChiropractic Life Grenfell, 59 Main St, Grenfell\u201d. Google returned Chiropractic Life Grenfell, Chiropractic Life Grenfell, 59 Main St, Grenfell NSW 2810 at -33.893898799999995, 148.1598874.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.893898799999995,148.1598874"
     },
     {
       "id": "emmas-massage-therapy",
       "name": "Emma's Massage Therapy",
       "category": "service",
       "description": "Emma's Massage Therapy is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3210,14 +3744,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.890078599999995,
+        "longitude": 148.1563593
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cEmma's Massage Therapy Grenfell NSW\u201d. Google returned Emma\u2019s Massage Therapy, Emma\u2019s Massage Therapy, 11 North St, Grenfell NSW 2810 at -33.890078599999995, 148.1563593.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.890078599999995,148.1563593"
     },
     {
       "id": "grenfell-acupuncture-massage",
       "name": "Grenfell Acupuncture & Massage",
       "category": "service",
       "description": "Grenfell Acupuncture & Massage is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3232,14 +3772,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.9014531,
+        "longitude": 148.1605981
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cGrenfell Acupuncture & Massage, 39 South St, Grenfell\u201d. Google returned Grenfell Acupuncture & Massage, Grenfell Acupuncture & Massage, 39 South St, Grenfell NSW 2810 at -33.9014531, 148.1605981.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9014531,148.1605981"
     },
     {
       "id": "hair-by-kate-and-co",
       "name": "Hair by Kate & Co",
       "category": "service",
       "description": "Hair by Kate & Co is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3253,14 +3799,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8939829,
+        "longitude": 148.161991
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cHair by Kate & Co, 111 Main St, Grenfell\u201d. Google returned Hair by Kate & Co, Hair by Kate & Co, 111 Main St, Grenfell NSW 2810 at -33.8939829, 148.161991.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8939829,148.161991"
     },
     {
       "id": "mane-street-hair-design",
       "name": "Mane Street Hair Design",
       "category": "service",
       "description": "Mane Street Hair Design is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3274,14 +3826,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8938263,
+        "longitude": 148.1581755
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cMane Street Hair Design, 16 Main St, Grenfell\u201d. Google returned Mane St Hair Design, Mane St Hair Design, 16 Main St, Grenfell NSW 2810 at -33.8938263, 148.1581755.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8938263,148.1581755"
     },
     {
       "id": "vavoom-hair-studio",
       "name": "Vavoom Hair Studio",
       "category": "service",
       "description": "Vavoom Hair Studio is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3296,14 +3854,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.8934542,
+        "longitude": 148.159418
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cVavoom Hair Studio, 62 Main St, Grenfell\u201d. Google returned Vavoom Hair Studio, Vavoom Hair Studio, 64 Main St, Grenfell NSW 2810 at -33.8934542, 148.159418.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.8934542,148.159418"
     },
     {
       "id": "royal-hotel-caragabal",
       "name": "Royal Hotel, Caragabal",
       "category": "food",
       "description": "Royal Hotel, Caragabal is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3318,7 +3882,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.843925399999996,
+        "longitude": 147.74337979999999
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cRoyal Hotel, Caragabal, Caragabal NSW, Australia\u201d. Google returned Royal Hotel, Royal Hotel, 36-42 Wyalong St, Caragabal NSW 2810 at -33.843925399999996, 147.74337979999999.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.843925399999996,147.74337979999999"
     },
     {
       "id": "greenethorpe-cafe",
@@ -3347,7 +3917,7 @@
       "name": "Shamrock Hotel",
       "category": "food",
       "description": "Shamrock Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3361,14 +3931,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.9968633,
+        "longitude": 148.4035599
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201c2 Collon St, Greenethorpe, NSW, Australia\u201d. Google returned Shamrock Hotel Greenethorpe at -33.9968633, 148.4035599.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.9968633,148.4035599"
     },
     {
       "id": "bland-hotel",
       "name": "Bland Hotel",
       "category": "accommodation",
       "description": "Bland Hotel is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3382,14 +3958,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.0107231,
+        "longitude": 147.7934417
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBland Hotel, 4 Second St, Quandialla\u201d. Google returned Bland Hotel, Bland Hotel, 4 Second St, Quandialla NSW 2721 at -34.0107231, 147.7934417.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.0107231,147.7934417"
     },
     {
       "id": "quandialla-bowling-club",
       "name": "Quandialla Bowling Club",
       "category": "food",
       "description": "Quandialla Bowling Club is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3403,14 +3985,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.009023,
+        "longitude": 147.790564
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cQuandialla Bowling Club, 1341 Bland Rd, Quandialla\u201d. Google returned Quandialla Bowling Club, Quandialla Bowling Club, 1341 Bland Rd, Quandialla NSW 2721 at -34.009023, 147.790564.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.009023,147.790564"
     },
     {
       "id": "quandialla-pool",
       "name": "Quandialla Pool",
       "category": "practical",
       "description": "Quandialla Pool is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3425,14 +4013,20 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.0098351,
+        "longitude": 147.7931567
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cQuandialla Pool, Second St, Quandialla\u201d. Google returned Quandialla Swimming Pool, Quandialla Swimming Pool, Quandialla NSW 2721 at -34.0098351, 147.7931567.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.0098351,147.7931567"
     },
     {
       "id": "quandialla-post-office",
       "name": "Quandialla Post Office",
       "category": "service",
       "description": "Quandialla Post Office is listed in the 2023 visitor guide business directory. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3446,7 +4040,13 @@
       },
       "tags": [
         "business-directory"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.011089399999996,
+        "longitude": 147.793222
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cQuandialla Post Office, 14 Second St, Quandialla\u201d. Google returned Australia Post - Quandialla Post Office, Australia Post - Quandialla Post Office, Lot 14 Second St, Quandialla NSW 2721 at -34.011089399999996, 147.793222.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.011089399999996,147.793222"
     },
     {
       "id": "quandialla-showground",
@@ -3475,7 +4075,7 @@
       "name": "Bathurst Visitor Information Centre",
       "category": "day-trip",
       "description": "Bathurst Visitor Information Centre is listed on the visitor guide day trips page. Bathurst is listed as a 2 hour day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3492,14 +4092,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.4186668,
+        "longitude": 149.586821
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBathurst Visitor Information Centre, 1 Kendall Ave, Bathurst NSW 2795\u201d. Google returned Bathurst Visitor Information Centre, Bathurst Visitor Information Centre, 1 Kendall Ave, Bathurst NSW 2795 at -33.4186668, 149.586821.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.4186668,149.586821"
     },
     {
       "id": "west-wyalong-visitor-information-centre",
       "name": "West Wyalong Visitor Information Centre",
       "category": "day-trip",
       "description": "West Wyalong Visitor Information Centre is listed on the visitor guide day trips page. West Wyalong is listed as a 1 hour 15 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3516,14 +4122,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.924438099999996,
+        "longitude": 147.2036762
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cWest Wyalong Visitor Information Centre, 6 Shire St, West Wyalong NSW 2671\u201d. Google returned West Wyalong Visitor Centre, West Wyalong Visitor Centre, 6 Shire St, West Wyalong NSW 2671 at -33.924438099999996, 147.2036762.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.924438099999996,147.2036762"
     },
     {
       "id": "blayney-visitor-information-centre",
       "name": "Blayney Visitor Information Centre",
       "category": "day-trip",
       "description": "Blayney Visitor Information Centre is listed on the visitor guide day trips page. Blayney is listed as a 1 hour 30 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3540,14 +4152,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.5298292,
+        "longitude": 149.2555215
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cBlayney Visitor Information Centre, 97 Adelaide St, Blayney NSW 2799\u201d. Google returned Blayney Visitor Information Center, Blayney Visitor Information Center, 97 Adelaide St, Blayney NSW 2799 at -33.5298292, 149.2555215.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.5298292,149.2555215"
     },
     {
       "id": "cabonne-visitor-information-centre",
       "name": "Cabonne Visitor Information Centre",
       "category": "day-trip",
       "description": "Cabonne Visitor Information Centre is listed on the visitor guide day trips page. Canowindra is listed as a 55 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3564,14 +4182,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.5621644,
+        "longitude": 148.6601294
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCabonne Visitor Information Centre, Canowindra NSW, Australia\u201d. Google returned Canowindra Visitor Information Centre, Canowindra Visitor Information Centre, 129 Gaskill St, Canowindra NSW 2804 at -33.5621644, 148.6601294.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.5621644,148.6601294"
     },
     {
       "id": "cootamundra-visitor-information-centre",
       "name": "Cootamundra Visitor Information Centre",
       "category": "day-trip",
       "description": "Cootamundra Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3588,14 +4212,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.6413809,
+        "longitude": 148.0277954
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCootamundra Visitor Information Centre, 76 Hovell St, Cootamundra NSW 2590\u201d. Google returned Cootamundra Visitor Information Centre, Cootamundra Visitor Information Centre, 18 Wallendoon St, Cootamundra NSW 2590 at -34.6413809, 148.0277954.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.6413809,148.0277954"
     },
     {
       "id": "cowra-visitor-information-centre",
       "name": "Cowra Visitor Information Centre",
       "category": "day-trip",
       "description": "Cowra Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3612,14 +4242,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.835203,
+        "longitude": 148.68057779999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cCowra Visitor Information Centre, Cnr Mid-Western Hwy & Olympic Hwy, Cowra NSW 2794\u201d. Google returned Cowra Visitor Information Centre, Cowra Visitor Information Centre, Mid Western Hwy, Cowra NSW 2794 at -33.835203, 148.68057779999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.835203,148.68057779999998"
     },
     {
       "id": "forbes-visitor-information-centre",
       "name": "Forbes Visitor Information Centre",
       "category": "day-trip",
       "description": "Forbes Visitor Information Centre is listed on the visitor guide day trips page. Forbes is listed as a 45 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3636,14 +4272,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.395200599999995,
+        "longitude": 147.99861909999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cForbes Visitor Information Centre, Forbes NSW, Australia\u201d. Google returned Forbes Visitor Information Centre, Forbes Visitor Information Centre, Lachlan Vintage Village, 46 Mary St, Forbes NSW 2871 at -33.395200599999995, 147.99861909999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.395200599999995,147.99861909999998"
     },
     {
       "id": "young-visitor-information-centre",
       "name": "Young Visitor Information Centre",
       "category": "day-trip",
       "description": "Young Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3660,14 +4302,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.3113362,
+        "longitude": 148.2968984
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cYoung Visitor Information Centre, Old Railway Station, Lovell St, Young NSW 2594\u201d. Google returned Young & Hilltops Region Information Centre, Young & Hilltops Region Information Centre, Lovell St, Young NSW 2594 at -34.3113362, 148.2968984.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.3113362,148.2968984"
     },
     {
       "id": "oberon-visitor-information-centre",
       "name": "Oberon Visitor Information Centre",
       "category": "day-trip",
       "description": "Oberon Visitor Information Centre is listed on the visitor guide day trips page. Oberon is listed as a 2 hour 40 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3684,14 +4332,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.7088317,
+        "longitude": 149.85791849999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cOberon Visitor Information Centre, 48 Ross St, Oberon NSW 2787\u201d. Google returned Oberon Visitor Information Centre - Oberon, Oberon Visitor Information Centre - Oberon, 48 Ross St, Oberon NSW 2787 at -33.7088317, 149.85791849999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.7088317,149.85791849999998"
     },
     {
       "id": "orange-visitor-information-centre",
       "name": "Orange Visitor Information Centre",
       "category": "day-trip",
       "description": "Orange Visitor Information Centre is listed on the visitor guide day trips page. Orange is listed as a 1 hour 40 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3708,14 +4362,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.2816848,
+        "longitude": 149.10322589999998
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cOrange Visitor Information Centre, 151 Byng St, Orange NSW 2800\u201d. Google returned Orange Visitor Information Centre, Orange Visitor Information Centre, 151 Byng St, Orange NSW 2800 at -33.2816848, 149.10322589999998.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.2816848,149.10322589999998"
     },
     {
       "id": "parkes-visitor-information-centre",
       "name": "Parkes Visitor Information Centre",
       "category": "day-trip",
       "description": "Parkes Visitor Information Centre is listed on the visitor guide day trips page. Parkes is listed as a 1 hour 25 minute day trip. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3732,14 +4392,20 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -33.1197772,
+        "longitude": 148.1761674
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cParkes Visitor Information Centre, Parkes NSW, Australia\u201d. Google returned Parkes Visitor Information Centre, Parkes Visitor Information Centre, 66-78 Peak Hill Rd, Parkes NSW 2870 at -33.1197772, 148.1761674.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-33.1197772,148.1761674"
     },
     {
       "id": "temora-visitor-information-centre",
       "name": "Temora Visitor Information Centre",
       "category": "day-trip",
       "description": "Temora Visitor Information Centre is listed on the visitor guide day trips page. Source: 2023 Weddin Mountains Region Visitor Guide, Weddin Shire Council. PDF: https://visitweddin.com.au/wp-content/uploads/2023/02/Weddin-Mountains-Region_Visitor-Guide_Links_Spread.pdf.",
-      "geometryStatus": "unlocated",
+      "geometryStatus": "verified",
       "lastUpdated": "2023-02-27",
       "contentStatus": "client-supplied",
       "accessibility": {
@@ -3756,7 +4422,13 @@
       },
       "tags": [
         "day-trip"
-      ]
+      ],
+      "coordinates": {
+        "latitude": -34.4570578,
+        "longitude": 147.5347062
+      },
+      "coordinateSource": "Google Maps lookup on 22 December 2026 for query \u201cTemora Visitor Information Centre, 29 Junee Road, Temora NSW 2666\u201d. Google returned Temora Visitor Information Centre, Temora Visitor Information Centre, 29 Junee Rd, Temora NSW 2666 at -34.4570578, 147.5347062.",
+      "navigationUrl": "https://www.google.com/maps/search/?api=1&query=-34.4570578,147.5347062"
     },
     {
       "id": "lake-cargelligo-vic",

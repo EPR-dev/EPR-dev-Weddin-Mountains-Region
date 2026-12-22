@@ -28,9 +28,12 @@ export function LocationDetail({
         </a>
       </p>
       <h2>{location.name}</h2>
-      <p className="banner" role="status">
-        This place is {location.contentStatus}. It is not a real client listing.
-      </p>
+      {location.contentStatus === "fictional" ||
+      location.contentStatus === "illustrative" ? (
+        <p className="banner" role="status">
+          This place is {location.contentStatus}. It is not a real client listing.
+        </p>
+      ) : null}
       <p className="detail-description">{location.description}</p>
       {onToggleFavourite ? (
         <p>
@@ -59,6 +62,12 @@ export function LocationDetail({
               : "Not supplied"}
           </dd>
         </div>
+        {location.coordinateSource ? (
+          <div>
+            <dt>Coordinate source</dt>
+            <dd>{location.coordinateSource}</dd>
+          </div>
+        ) : null}
         {location.address ? (
           <div>
             <dt>Address</dt>

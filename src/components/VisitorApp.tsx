@@ -11,7 +11,11 @@ import {
   readFavourites,
   toggleFavourite,
 } from "../modules/favourites/favourites-store.ts";
-import { mapUnavailableReason } from "../modules/map/basemap.ts";
+import {
+  hasRegionalGoogleMap,
+  mapUnavailableReason,
+} from "../modules/map/basemap.ts";
+import { GoogleRegionalMap } from "../modules/map/GoogleRegionalMap.tsx";
 import { MapPhotoHeader } from "../modules/map/MapPhotoHeader.tsx";
 import { HealthPage } from "../modules/health/HealthPage.tsx";
 import {
@@ -112,6 +116,7 @@ export function VisitorApp({
   );
   const availableCategories = uniqueCategories(locations.locations);
   const unavailable = mapUnavailableReason(config);
+  const regionalGoogleMap = hasRegionalGoogleMap(config);
   const demonstration =
     config.contentStatus === "fictional" || config.contentStatus === "illustrative";
   const showDirectory =
@@ -196,7 +201,15 @@ export function VisitorApp({
       <a className="skip-link" href="#main">
         Skip to content
       </a>
-      <div className="app-shell">
+      <div className={regionalGoogleMap ? "app-shell map-backed" : "app-shell"}>
+        {regionalGoogleMap ? (
+          <GoogleRegionalMap
+            config={config}
+            locations={locations.locations}
+            selectedId={selectedId}
+            onSelect={openLocation}
+          />
+        ) : null}
         <header className="site-header">
           <div className="brand-lockup">
             <img
@@ -205,7 +218,7 @@ export function VisitorApp({
               alt={config.branding.logoAlt}
             />
             <div>
-              <p className="muted">Legend & Layer Core</p>
+              <p className="muted">{config.project.clientOrganisation}</p>
               <h1>{config.project.name}</h1>
             </div>
           </div>
@@ -596,23 +609,33 @@ export function VisitorApp({
                 ) : null}
               </section>
 
-              <section className="mapping-area" aria-label="Mapping">
-                <MapPhotoHeader photo={config.map.headerPhoto} />
-                {unavailable ? (
+              {regionalGoogleMap ? (
+                <section className="mapping-area" aria-label="Mapping">
                   <p className="banner" role="status">
-                    {unavailable}
+                    Place pins use coordinates returned by Google Maps. Listings
+                    that could not be matched stay off the map. Use search and
+                    the location list to find every place.
                   </p>
-                ) : (
-                  <Suspense fallback={<p>Loading map.</p>}>
-                    <LocationMap
-                      config={config}
-                      locations={filtered}
-                      selectedId={selectedId}
-                      onSelect={openLocation}
-                    />
-                  </Suspense>
-                )}
-              </section>
+                </section>
+              ) : (
+                <section className="mapping-area" aria-label="Mapping">
+                  <MapPhotoHeader photo={config.map.headerPhoto} />
+                  {unavailable ? (
+                    <p className="banner" role="status">
+                      {unavailable}
+                    </p>
+                  ) : (
+                    <Suspense fallback={<p>Loading map.</p>}>
+                      <LocationMap
+                        config={config}
+                        locations={filtered}
+                        selectedId={selectedId}
+                        onSelect={openLocation}
+                      />
+                    </Suspense>
+                  )}
+                </section>
+              )}
 
               <section aria-labelledby="list-heading">
                 <h2 id="list-heading">Location list</h2>

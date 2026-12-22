@@ -193,6 +193,26 @@ export const projectConfigSchema = z
       attributionRequired: z.boolean(),
       offlineTilesPermitted: z.boolean(),
       developmentOnly: z.boolean(),
+      regionalView: z
+        .strictObject({
+          latitude: z.number().gte(-90).lte(90),
+          longitude: z.number().gte(-180).lte(180),
+          zoom: z.number().int().gte(0).lte(21),
+          source: z
+            .string()
+            .min(1, "Name the published source for the regional map centre and zoom."),
+        })
+        .superRefine((value, ctx) => {
+          if (value.longitude === 0 && value.latitude === 0) {
+            ctx.addIssue({
+              code: "custom",
+              message:
+                "Coordinates 0,0 are rejected. Supply a published regional centre; do not use a placeholder.",
+            });
+          }
+        })
+        .nullable()
+        .optional(),
       headerPhoto: z.discriminatedUnion("status", [
         z.strictObject({
           status: z.literal("supplied"),
@@ -270,8 +290,11 @@ export const projectConfigSchema = z
       });
     }
 
+    const regionalGoogleView =
+      config.map.providerId === "google-maps" && Boolean(config.map.regionalView);
+
     if (config.geography.status === "unlocated") {
-      if (config.features.interactiveMap) {
+      if (config.features.interactiveMap && !regionalGoogleView) {
         ctx.addIssue({
           code: "custom",
           path: ["features", "interactiveMap"],
@@ -295,6 +318,38 @@ export const projectConfigSchema = z
         path: ["map", "providerId"],
         message: "Interactive map requires a map provider.",
       });
+    }
+
+    if (config.map.providerId === "google-maps") {
+      if (!config.map.regionalView) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["map", "regionalView"],
+          message:
+            "Google Maps requires a published regional centre, zoom, and source citation.",
+        });
+      }
+      if (!config.map.attributionHtml) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["map", "attributionHtml"],
+          message: "Google Maps requires visible attribution HTML.",
+        });
+      }
+      if (!config.map.attributionRequired) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["map", "attributionRequired"],
+          message: "Attribution must remain required for Google Maps.",
+        });
+      }
+      if (config.map.offlineTilesPermitted || config.offline.allowBasemapDownload) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["offline", "allowBasemapDownload"],
+          message: "Google Maps tiles must not be offered as an offline basemap.",
+        });
+      }
     }
 
     if (config.map.tileUrl && !config.map.attributionHtml) {

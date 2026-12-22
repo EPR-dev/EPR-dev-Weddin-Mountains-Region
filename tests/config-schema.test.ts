@@ -25,6 +25,11 @@ describe("project configuration schema", () => {
     }
   });
 
+  it("accepts the Weddin regional Google map while places stay unlocated", () => {
+    const result = projectConfigSchema.safeParse(readExample("project.config.json"));
+    expect(result.success).toBe(true);
+  });
+
   it("rejects an interactive map when geography is unlocated", () => {
     const config = readExample(
       "examples/heritage-walking-trail/project.config.json",

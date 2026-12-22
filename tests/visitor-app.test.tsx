@@ -46,6 +46,32 @@ describe("visitor app", () => {
     expect(screen.getByRole("link", { name: "Back to places" })).toBeInTheDocument();
   });
 
+  it("shows the Weddin dashboard map with client branding", () => {
+    window.history.pushState({}, "", "/");
+    renderVisitor("project.config.json");
+
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Weddin Mountains Region" }),
+    ).toBeInTheDocument();
+    expect(screen.getAllByText("Weddin Shire Council").length).toBeGreaterThan(0);
+    expect(screen.queryByText("Legend & Layer Core")).not.toBeInTheDocument();
+    expect(
+      screen.getByTitle("Google map of Weddin Mountains Region, NSW"),
+    ).toBeInTheDocument();
+    expect(screen.getByLabelText("Search places")).toBeInTheDocument();
+    expect(
+      screen.getAllByText(/place pins use coordinates returned by Google Maps/i)
+        .length,
+    ).toBeGreaterThan(0);
+    expect(screen.getByText(/112 place pins from Google Maps/i)).toBeInTheDocument();
+    expect(
+      screen.queryByText(/VITE_GOOGLE_MAPS_KEY/i),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByText(/not a real client listing/i),
+    ).not.toBeInTheDocument();
+  });
+
   it("filters the list by category", async () => {
     const user = userEvent.setup();
     window.history.pushState({}, "", "/places");

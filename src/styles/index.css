@@ -397,3 +397,163 @@ textarea {
     animation: none !important;
   }
 }
+
+.app-shell.map-backed {
+  position: relative;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.map-backed .google-regional-map {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.map-backed .google-map-stage {
+  position: absolute;
+  inset: 0;
+}
+
+.map-backed .google-map-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: saturate(0.72) contrast(1.04) brightness(1.02);
+}
+
+.map-backed .google-map-pin {
+  position: absolute;
+  z-index: 5;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin: 0;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 999px 999px 999px 0;
+  background: var(--ll-colour-primary);
+  transform: translate(-50%, -100%) rotate(-45deg);
+  box-shadow: 0 1px 4px color-mix(in srgb, var(--ll-colour-text) 35%, transparent);
+}
+
+.map-backed .google-map-pin.selected {
+  background: var(--ll-colour-accent);
+  outline: 3px solid var(--ll-colour-focus);
+}
+
+.map-backed .google-map-zoom {
+  position: absolute;
+  top: 7.6rem;
+  right: var(--ll-space-4);
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ll-space-2);
+}
+
+.map-backed .google-map-zoom button {
+  min-height: var(--ll-touch-target);
+  padding: var(--ll-space-2) var(--ll-space-3);
+  border: 1px solid var(--ll-colour-primary);
+  border-radius: var(--ll-radius);
+  background: color-mix(in srgb, var(--ll-colour-surface) 94%, transparent);
+  color: var(--ll-colour-text);
+  font: inherit;
+}
+
+.map-backed .map-grade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      90% 70% at 50% 40%,
+      color-mix(in srgb, var(--ll-colour-surface) 18%, transparent) 16%,
+      color-mix(in srgb, var(--ll-colour-text) 18%, transparent) 100%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--ll-colour-secondary) 22%, transparent),
+      transparent 32%,
+      color-mix(in srgb, var(--ll-colour-primary) 12%, transparent)
+    );
+}
+
+.map-backed .map-caption {
+  position: absolute;
+  left: var(--ll-space-4);
+  top: 7.6rem;
+  right: auto;
+  z-index: 7;
+  max-width: min(22rem, calc(100% - 11rem));
+  margin: 0;
+  padding: var(--ll-space-2) var(--ll-space-3);
+  border-radius: var(--ll-radius);
+  background: color-mix(in srgb, var(--ll-colour-surface) 92%, transparent);
+  color: var(--ll-colour-text);
+  font-size: 0.85rem;
+}
+
+.map-backed .site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  margin: 0;
+  padding: var(--ll-space-3) var(--ll-space-5);
+  border-top: 0.35rem solid var(--ll-colour-secondary);
+  background: var(--ll-colour-surface);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--ll-colour-text) 12%, transparent);
+}
+
+.map-backed .site-header h1 {
+  margin: 0;
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+}
+
+.map-backed main {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  max-height: 34vh;
+  overflow: auto;
+  padding: var(--ll-space-4) var(--ll-space-5) var(--ll-space-5);
+  background: color-mix(in srgb, var(--ll-colour-background) 94%, transparent);
+  box-shadow: 0 -0.6rem 1.4rem color-mix(in srgb, var(--ll-colour-text) 12%, transparent);
+}
+
+.map-backed .skip-link {
+  z-index: 40;
+}
+
+@media (max-width: 40rem) {
+  .map-backed .site-header {
+    padding: var(--ll-space-3) var(--ll-space-4);
+  }
+
+  .map-backed .google-map-zoom {
+    top: 9.6rem;
+    right: var(--ll-space-3);
+  }
+
+  .map-backed .map-caption {
+    left: var(--ll-space-3);
+    top: 9.6rem;
+    right: auto;
+    max-width: calc(100% - 10.5rem);
+    font-size: 0.78rem;
+  }
+
+  .map-backed main {
+    max-height: 38vh;
+    padding: var(--ll-space-3) var(--ll-space-4) var(--ll-space-4);
+  }
+}

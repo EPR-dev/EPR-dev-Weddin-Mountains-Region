@@ -1,0 +1,279 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import type { LocationRecord } from "../../config/location-schema.ts";
+import type { ProjectConfig } from "../../config/schema.ts";
+import {
+  googleMapsEmbedUrl,
+  googleMapsOpenUrl,
+  readGoogleMapsKey,
+} from "./google-maps.ts";
+import {
+  isOnScreen,
+  projectToPixel,
+  type MapCamera,
+} from "./google-projection.ts";
+
+type GoogleRegionalMapProps = {
+  config: ProjectConfig;
+  locations: LocationRecord[];
+  selectedId: string | null;
+  onSelect: (id: string) => void;
+};
+
+type GoogleMapsNamespace = {
+  Map: new (
+    element: HTMLElement,
+    options: Record<string, unknown>,
+  ) => {
+    setCenter: (value: { lat: number; lng: number }) => void;
+    setZoom: (value: number) => void;
+  };
+  Marker: new (options: Record<string, unknown>) => {
+    addListener: (event: string, handler: () => void) => void;
+    setMap: (map: unknown) => void;
+  };
+};
+
+declare global {
+  interface Window {
+    google?: { maps?: GoogleMapsNamespace };
+    __weddinGoogleMapsPromise?: Promise<GoogleMapsNamespace>;
+  }
+}
+
+function loadGoogleMaps(apiKey: string): Promise<GoogleMapsNamespace> {
+  if (window.google?.maps) {
+    return Promise.resolve(window.google.maps);
+  }
+  if (!window.__weddinGoogleMapsPromise) {
+    window.__weddinGoogleMapsPromise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(apiKey)}`;
+      script.async = true;
+      script.onload = () => {
+        if (window.google?.maps) {
+          resolve(window.google.maps);
+          return;
+        }
+        reject(new Error("Google Maps JavaScript API loaded without a maps namespace."));
+      };
+      script.onerror = () => {
+        reject(new Error("Google Maps JavaScript API failed to load."));
+      };
+      document.head.appendChild(script);
+    });
+  }
+  return window.__weddinGoogleMapsPromise;
+}
+
+function verifiedPins(locations: LocationRecord[]): LocationRecord[] {
+  return locations.filter(
+    (location) => location.geometryStatus === "verified" && location.coordinates,
+  );
+}
+
+export function GoogleRegionalMap({
+  config,
+  locations,
+  selectedId,
+  onSelect,
+}: GoogleRegionalMapProps) {
+  const view = config.map.regionalView;
+  const apiKey = readGoogleMapsKey();
+  const pins = useMemo(() => verifiedPins(locations), [locations]);
+  const mapNodeRef = useRef<HTMLDivElement | null>(null);
+  const stageRef = useRef<HTMLDivElement | null>(null);
+  const [camera, setCamera] = useState<MapCamera | null>(
+    view
+      ? { latitude: view.latitude, longitude: view.longitude, zoom: view.zoom }
+      : null,
+  );
+  const [stageSize, setStageSize] = useState({ width: 0, height: 0 });
+  const [jsReady, setJsReady] = useState(false);
+  const [jsFailed, setJsFailed] = useState(false);
+
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) {
+      return;
+    }
+    const update = () => {
+      setStageSize({ width: stage.clientWidth, height: stage.clientHeight });
+    };
+    update();
+    if (typeof ResizeObserver === "undefined") {
+      return;
+    }
+    const observer = new ResizeObserver(update);
+    observer.observe(stage);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!apiKey || !view || !mapNodeRef.current) {
+      return;
+    }
+    let cancelled = false;
+    const markers: Array<{ setMap: (map: unknown) => void }> = [];
+
+    void loadGoogleMaps(apiKey)
+      .then((maps) => {
+        if (cancelled || !mapNodeRef.current) {
+          return;
+        }
+        const map = new maps.Map(mapNodeRef.current, {
+          center: { lat: view.latitude, lng: view.longitude },
+          zoom: view.zoom,
+          mapTypeControl: false,
+          streetViewControl: false,
+          fullscreenControl: true,
+        });
+        for (const location of pins) {
+          if (!location.coordinates) {
+            continue;
+          }
+          const marker = new maps.Marker({
+            map,
+            position: {
+              lat: location.coordinates.latitude,
+              lng: location.coordinates.longitude,
+            },
+            title: location.name,
+          });
+          marker.addListener("click", () => {
+            onSelect(location.id);
+          });
+          markers.push(marker);
+        }
+        setJsReady(true);
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setJsFailed(true);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+      for (const marker of markers) {
+        marker.setMap(null);
+      }
+    };
+  }, [apiKey, onSelect, pins, view]);
+
+  if (!view || !camera) {
+    return null;
+  }
+
+  const embedUrl = googleMapsEmbedUrl(
+    { ...view, latitude: camera.latitude, longitude: camera.longitude, zoom: camera.zoom },
+    apiKey && jsFailed ? apiKey : "",
+  );
+  const openUrl = googleMapsOpenUrl(view);
+  const useJsMap = Boolean(apiKey) && !jsFailed;
+  const showProjectedPins = !useJsMap && stageSize.width > 0 && stageSize.height > 0;
+
+  return (
+    <section className="google-regional-map" aria-label="Regional map">
+      <div className="google-map-stage" ref={stageRef}>
+        {useJsMap ? (
+          <div
+            ref={mapNodeRef}
+            className="google-map-frame"
+            role="region"
+            aria-label={`Google map of ${config.project.region}`}
+          />
+        ) : (
+          <iframe
+            className="google-map-frame"
+            title={`Google map of ${config.project.region}`}
+            src={embedUrl}
+            loading="eager"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        )}
+        {showProjectedPins
+          ? pins.map((location) => {
+              if (!location.coordinates) {
+                return null;
+              }
+              const point = projectToPixel(
+                location.coordinates.latitude,
+                location.coordinates.longitude,
+                camera,
+                stageSize.width,
+                stageSize.height,
+              );
+              if (!isOnScreen(point, stageSize.width, stageSize.height)) {
+                return null;
+              }
+              return (
+                <button
+                  key={location.id}
+                  type="button"
+                  className={
+                    selectedId === location.id
+                      ? "google-map-pin selected"
+                      : "google-map-pin"
+                  }
+                  style={{ left: `${point.x}px`, top: `${point.y}px` }}
+                  aria-label={location.name}
+                  onClick={() => {
+                    onSelect(location.id);
+                  }}
+                />
+              );
+            })
+          : null}
+      </div>
+      <div className="map-grade" aria-hidden="true" />
+      <div className="google-map-zoom">
+        <button
+          type="button"
+          onClick={() => {
+            setCamera((current) =>
+              current ? { ...current, zoom: Math.min(current.zoom + 1, 18) } : current,
+            );
+          }}
+        >
+          Zoom in
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setCamera((current) =>
+              current ? { ...current, zoom: Math.max(current.zoom - 1, 6) } : current,
+            );
+          }}
+        >
+          Zoom out
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setCamera({
+              latitude: view.latitude,
+              longitude: view.longitude,
+              zoom: view.zoom,
+            });
+          }}
+        >
+          Reset map view
+        </button>
+      </div>
+      <p className="map-caption">
+        {pins.length} place pin{pins.length === 1 ? "" : "s"} from Google Maps.{" "}
+        <a href={openUrl} rel="noreferrer">
+          Open this view in Google Maps
+        </a>
+        . {config.map.attributionHtml}
+        {apiKey && !jsFailed && !jsReady
+          ? " Loading the Google Maps JavaScript API."
+          : null}
+        {apiKey && jsFailed
+          ? " The Maps JavaScript API did not load, so the embed map is shown instead."
+          : null}
+      </p>
+    </section>
+  );
+}

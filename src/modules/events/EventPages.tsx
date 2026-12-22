@@ -103,9 +103,12 @@ export function EventDetail({ event, timeZone, onNavigate }: EventDetailProps) {
         </a>
       </p>
       <h2>{event.name}</h2>
-      <p className="banner" role="status">
-        This event is {event.contentStatus}. It is not a real client event.
-      </p>
+      {event.contentStatus === "fictional" ||
+      event.contentStatus === "illustrative" ? (
+        <p className="banner" role="status">
+          This event is {event.contentStatus}. It is not a real client event.
+        </p>
+      ) : null}
       {event.status !== "scheduled" ? (
         <p className="banner" role="status">
           Event status: {statusLabel(event.status)}.
