@@ -2,7 +2,7 @@
 
 First visitor-experience shell for the Weddin Mountains Region, built with Legend & Layer Core.
 
-This repository copies the Legend & Layer framework and points it at a client configuration. Framework modules are unchanged. Places, the Grenfell Town Walk, and practical visitor information come from the 2023 Weddin Mountains Region Visitor Guide.
+This repository copies the Legend & Layer framework and points it at a client configuration. Places, the Grenfell Town Walk, and practical visitor information come from the 2023 Weddin Mountains Region Visitor Guide. The dashboard uses a Google Maps base map with Weddin branding overlaid.
 
 The dashboard shows a regional Google base map centred on the published Weddin Shire coordinates. Place pins use coordinates returned by Google Maps lookups of the visitor-guide listings. Listings that could not be matched stay off the map. Use the place list, search, filters, and trail stop list.
 
