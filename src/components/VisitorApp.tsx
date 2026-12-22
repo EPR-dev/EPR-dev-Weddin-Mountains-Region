@@ -662,7 +662,9 @@ export function VisitorApp({
                                   borderColor: style.colour,
                                   color: "#fff",
                                 }
-                              : { borderColor: style.colour }
+                              : {
+                                  borderColor: `color-mix(in srgb, ${style.colour} 55%, transparent)`,
+                                }
                           }
                           onClick={() => {
                             setCategories((current) =>
